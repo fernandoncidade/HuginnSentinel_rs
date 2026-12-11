@@ -1,0 +1,12 @@
+AVVISO SU DIRITTO D'AUTORE E SEGNO DISTINTIVO IN USO
+===================================================
+
+Copyright (C) 2025-2026 Fernando Nillsson Cidade. Tutti i diritti riservati (All Rights Reserved) su documentazione, testi istituzionali e identità visiva.
+
+Il codice sorgente di Huginn Sentinel è distribuito sotto licenza GNU Affero General Public License versione 3 (GNU AGPLv3), ferma restando l'irrevocabilità per le versioni precedentemente pubblicate ai sensi della Sezione 2 della AGPLv3.
+
+In via prospettica, i manuali (docs/, MANUAL.md), i testi istituzionali, i materiali editoriali e gli elementi di identità visiva restano di proprietà intellettuale esclusiva di Fernando Nillsson Cidade ai sensi della legge sul diritto d'autore (Legge n. 9.610/1998) con tutti i diritti riservati, senza concessione di riutilizzo editoriale o identificativo per fork di terzi.
+
+Tutte le librerie, i crate Rust e i font di terze parti (egui, eframe, epaint_default_fonts, rusqlite, notify, windows-sys, icu_*, zlib-rs, libbz2-rs-sys, clipboard-win, zstd, tiny-skia, crossbeam-channel, ecc.) appartengono ai rispettivi autori e sono utilizzati secondo le rispettive licenze originali (MIT, Apache-2.0, BSD-2-Clause, BSD-3-Clause, OFL-1.1, Ubuntu-font-1.0, Unicode-3.0, BSL-1.0, Zlib, bzip2-1.0.6, ISC, CC0-1.0 e Pubblico Dominio/SQLite3), come riportato in NOTICES.
+
+Il nome "Huginn Sentinel" e le relative icone costituiscono Segni Distintivi in Uso appartenenti a Fernando Nillsson Cidade, tutelati contro la concorrenza sleale ai sensi della Legge brasiliana sulla proprietà industriale (Legge n. 9.279/1996, Art. 195) e della Sezione 7(e) della GNU AGPLv3. È vietato l'uso non autorizzato del nome o del logo per identificare o promuovere opere derivate o build di terzi senza preventiva autorizzazione scritta.

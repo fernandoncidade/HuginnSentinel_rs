@@ -1,0 +1,99 @@
+COMMERCIAL LICENSING AND MICROSOFT STORE DISTRIBUTION TERMS — HUGINN SENTINEL
+Version 2026.12.1.0, December 1, 2026
+Author and Copyright Holder: Fernando Nillsson Cidade (Independent Developer, Natural Person)
+Official Support Channel: linceu_lighthouse@outlook.com
+Official Commercial Distribution Channel: Microsoft Store
+
+================================================================================
+1. OWNERSHIP AND DEVELOPMENT NATURE
+================================================================================
+
+1.1. Huginn Sentinel is an intellectual work exclusively owned by Fernando Nillsson Cidade,
+     an independent natural person developer, protected by Brazilian Software Law (Law No.
+     9.609/1998), Copyright Law (Law No. 9.610/1998), and unfair competition / distinctive
+     sign protections (Law No. 9.279/1996).
+
+1.2. The developer acts strictly as a natural person and does not constitute a financial
+     institution or commercial corporate entity. No direct interest charges, late fees, or
+     parallel off-platform invoicing are issued by the author.
+
+================================================================================
+2. MICROSOFT STORE DISTRIBUTION & REPLACEMENT OF SALT (ADA SECTION 4.i)
+================================================================================
+
+2.1. Official commercialization of the compiled binary edition of Huginn Sentinel takes
+     place primarily through the Microsoft Store digital marketplace.
+
+2.2. Payment processing, taxes, refunds, currency conversions, and device entitlement
+     management across compatible Windows devices linked to your Microsoft account are
+     operated by Microsoft Corporation under the App Developer Agreement (ADA Section 6).
+     Software license terms are governed solely by Huginn Sentinel's complete Commercial
+     EULA, which expressly supersedes and replaces the Microsoft Store Standard
+     Application License Terms (SALT — ADA Section 4.i).
+
+2.3. Purchasing through the Microsoft Store grants the right to use the application under
+     the Commercial EULA, including Store-delivered updates and exemption from GNU AGPLv3
+     copyleft obligations for internal business or personal use.
+
+================================================================================
+3. COEXISTENCE WITH THE OPEN SOURCE EDITION (GNU AGPLv3)
+================================================================================
+
+3.1. Commercial distribution on the Microsoft Store coexists with public source code
+     availability on GitHub under the GNU Affero General Public License v3 (AGPLv3).
+
+3.2. Users and developers who choose not to acquire the commercial Microsoft Store edition
+     retain full legal rights to inspect, audit, compile, and run the source code free of
+     charge under the reciprocal copyleft terms of GNU AGPLv3, subject to the reservation
+     of trademarks, distinctive branding, and editorial documentation under AGPLv3 Section
+     7(e). The author bears zero liability for third-party forks or modified builds.
+
+================================================================================
+4. TECHNICAL VALIDITY PERIOD, SUPPORT & UPDATES (LAW NO. 9.609/1998)
+================================================================================
+
+4.1. Pursuant to Articles 7 and 8 of Brazilian Law No. 9.609/1998, a twelve (12) month
+     technical validity period applies from acquisition or release date of the commercial
+     version, covering corrective updates and official email support
+     (linceu_lighthouse@outlook.com), without prejudice to mandatory statutory conformity
+     and security update periods applicable to consumers (Brazilian CDC and EU Directive
+     2019/770).
+
+4.2. SUPPORT CHANNEL BOUNDARIES:
+     - NO telephone support is provided;
+     - NO remote access to user workstations or servers is provided;
+     - NO 24/7 continuous commercial SLA is offered;
+     - Support is handled on a reasonable best-effort basis.
+
+================================================================================
+5. PRIVACY, DATA CONTROLLER ROLE (LGPD/GDPR) & PLATFORM DATA (ADA SECTION 9.b)
+================================================================================
+
+5.1. Huginn Sentinel follows a strict Local-First model (zero built-in app telemetry). The
+     user or organization is the sole Data Controller (GDPR Art. 4(7); LGPD Art. 5, VI)
+     for any personal data present in file names, paths, or metadata audited locally.
+
+5.2. Store purchase/billing records and optional Windows/Store crash or diagnostic reports
+     (App Analytics / Error Reporting Data — ADA Section 9.b) follow user Windows privacy
+     settings and Microsoft's Privacy Statement; the developer accesses only aggregated,
+     anonymized metrics in Partner Center.
+
+================================================================================
+6. PHYSICAL QUARANTINE, B2B CAP & MANDATORY SAFEGUARD CLAUSE (BRAZIL & EU)
+================================================================================
+
+6.1. QUARANTINE & TECHNICAL SCOPE: The quarantine action physically moves the selected file
+     to %LOCALAPPDATA%\HuginnSentinel\quarantine\ (.quar), guarded by safety locks and
+     two-step manual UI confirmation. Users must manually review and confirm actions and
+     keep prior backups. Huginn Sentinel DOES NOT replace certified antivirus/EDR and DOES
+     NOT constitute an official forensic chain of custody (Brazilian CPP Arts. 158-A–158-F).
+
+6.2. B2B CAP & IMPERATIVE SAFEGUARD CLAUSE: Exclusively in equal-footing B2B commercial
+     contracts (Brazilian Civil Code Art. 421-A), except for willful misconduct or gross
+     negligence, liability is capped at the amount paid on the Microsoft Store over the
+     preceding 12 months. Nothing herein excludes or limits non-waivable statutory rights
+     under Brazilian CDC (Arts. 14, 18, 24, 25, 26 II, 46, 49, 51 I, 101 I), Civil Code
+     Art. 424, German BGB § 309 Nr. 7, French Code de la consommation Art. R.212-1(6),
+     Italian Codice del Consumo Arts. 33/36, Spanish TRLGDCU Art. 86, EU Directives
+     2019/770 and 2024/2853 Art. 15, and Brussels I-bis Regulation Arts. 17–19 (consumer
+     domicile forum).

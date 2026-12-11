@@ -1,0 +1,164 @@
+CONTRATO DE LICENÇA DE USUÁRIO FINAL (EULA) — HUGINN SENTINEL
+Versão 2026.12.1.0, 1 de dezembro de 2026
+Autor e Desenvolvedor: Fernando Nillsson Cidade (Pessoa Física)
+Contato Oficial de Suporte: linceu_lighthouse@outlook.com
+
+================================================================================
+1. MODELO DE DUPLO LICENCIAMENTO (DUAL-LICENSING FRAMEWORK)
+================================================================================
+
+O projeto HUGINN SENTINEL é distribuído sob um modelo transparente de Duplo Licenciamento:
+
+A. EDIÇÃO DE CÓDIGO ABERTO (COMUNITÁRIA - GNU AGPLv3):
+   O código-fonte deste software é publicado sob os termos da GNU Affero General Public
+   License versão 3 (AGPLv3). Qualquer pessoa tem a liberdade de estudar, auditar,
+   modificar, compilar e redistribuir o código-fonte, desde que mantenha a mesma licença
+   AGPLv3, respeite os avisos de copyright de terceiros e observe a reserva dos ativos
+   institucionais, marcas e documentação editorial prevista na Seção 7(e) da AGPLv3.
+
+B. EDIÇÃO COMERCIAL E BINÁRIOS OFICIAIS (MICROSOFT STORE & DISTRIBUIÇÃO AUTORIZADA):
+   O presente EULA aplica-se exclusivamente aos usuários finais que adquirem ou
+   instalam as versões compiladas (binários) oficiais disponibilizadas comercialmente
+   através da Microsoft Store ou por autorização comercial expressa do titular.
+
+================================================================================
+2. CONCESSÃO DE LICENÇA COMERCIAL E SUBSTITUIÇÃO DO SALT (ADA SEÇÃO 4.i)
+================================================================================
+
+2.1. SUBSTITUIÇÃO EXPRESSA DO SALT: Nos termos da Seção 4.i do Microsoft Store App
+     Developer Agreement (ADA), este EULA integral substitui expressamente os Termos
+     Padrão de Licença de Aplicativo da Microsoft Store (Standard Application License
+     Terms — SALT). Ao adquirir, instalar ou executar o binário oficial do Huginn
+     Sentinel via Microsoft Store, você adere aos termos deste EULA e da Política de
+     Privacidade associada.
+
+2.2. CONCESSÃO DE USO: O Licenciador (Fernando Nillsson Cidade) concede a você (pessoa
+     física ou jurídica) uma licença comercial, não exclusiva e intransferível, para uso
+     pessoal ou corporativo interno nos dispositivos Windows compatíveis vinculados à sua
+     conta Microsoft, observadas as políticas de distribuição da Microsoft Store.
+
+2.3. ISENÇÃO DE COPYLEFT PARA O BINÁRIO COMERCIAL:
+     A utilização do executável binário oficial adquirido comercialmente na Microsoft Store
+     isenta o usuário das obrigações de disponibilização de código-fonte previstas na
+     Seção 13 da GNU AGPLv3 para suas operações e fluxos internos.
+
+2.4. PRESERVAÇÃO DOS DIREITOS OPEN SOURCE:
+     Nada neste EULA restringe, anula ou revoga os direitos de terceiros de obterem,
+     compilarem e utilizarem o código-fonte disponível publicamente no repositório oficial
+     sob os termos e condições da GNU AGPLv3.
+
+================================================================================
+3. PRAZO DE VALIDADE TÉCNICA, ATUALIZAÇÕES E SUPORTE (LEI Nº 9.609/1998)
+================================================================================
+
+3.1. PRAZO DE VALIDADE TÉCNICA: Em estrita observância aos artigos 7º e 8º da Lei de
+     Software Brasileira (Lei nº 9.609/1998), o Licenciador assegura o prazo de validade
+     técnica de 12 (doze) meses para a versão comercial adquirida na Microsoft Store,
+     contados da data de aquisição ou da publicação da respectiva versão, assegurando
+     durante esse período o funcionamento conforme a documentação e a prestação dos
+     serviços técnicos complementares previstos na Seção 3.2.
+
+3.2. SUPORTE TÉCNICO E ATUALIZAÇÕES: O suporte técnico e esclarecimentos operacionais são
+     prestados pelo desenvolvedor (pessoa física independente) no regime de melhor
+     esforço (best-effort basis), exclusivamente via e-mail: linceu_lighthouse@outlook.com.
+     Não estão incluídos suporte telefônico, consultoria forense presencial, SLA contínuo
+     em tempo integral nem acesso remoto. Atualizações corretivas e melhorias de segurança
+     são disponibilizadas através da Microsoft Store, observados também os prazos legais
+     imperativos aplicáveis aos consumidores (incluindo a Diretiva (UE) 2019/770 e o CDC).
+
+================================================================================
+4. QUARENTENA FÍSICA (.QUAR), CONTROLE DO USUÁRIO E LIMITES TÉCNICOS
+================================================================================
+
+4.1. QUARENTENA DE ARQUIVOS E DESLOCAMENTO FÍSICO: A função de quarentena do Huginn
+     Sentinel desloca fisicamente o arquivo selecionado da sua localização original para
+     a pasta isolada local (%LOCALAPPDATA%\HuginnSentinel\quarantine\) sob a extensão
+     inerte ".quar", mantendo registro de rastreio SHA-256 na base local. Embora o
+     aplicativo aplique travas de segurança contra diretórios críticos do Windows, arquivos
+     internos do aplicativo e arquivos ou bancos de dados em uso, e exija dupla
+     confirmação explícita em duas etapas na interface gráfica, o usuário reconhece o
+     risco de indisponibilidade de softwares, serviços ou sistemas operacionais em caso
+     de falso positivo sobre arquivos essenciais.
+
+4.2. OBRIGAÇÕES DO USUÁRIO: O usuário compromete-se a revisar o caminho completo antes
+     de confirmar manualmente cada operação de quarentena ou restauração, a manter cópias
+     de segurança (backups) prévias e atualizadas de dados críticos, e a utilizar o
+     software exclusivamente em equipamentos, redes e diretórios próprios ou para os
+     quais possua autorização formal do respectivo titular (vedado o uso ilícito nos
+     termos da Lei nº 12.737/2012 e do CFAA — 18 U.S.C. § 1030).
+
+4.3. NÃO SUBSTITUIÇÃO DE ANTIVÍRUS/EDR E CADEIA DE CUSTÓDIA: O Huginn Sentinel é uma
+     ferramenta técnica local de apoio ao monitoramento de integridade de arquivos. O
+     software NÃO substitui soluções certificadas de antivírus ou EDR, NÃO confere por si
+     só certificação regulatória (como ISO/IEC 27001 ou SOC 2) e NÃO constitui por si só
+     cadeia de custódia pericial oficial nos termos dos arts. 158-A a 158-F do Código de
+     Processo Penal brasileiro.
+
+4.4. COMPILAÇÕES DE TERCEIROS E USO INDEVIDO: O titular não responde por uso ilícito,
+     negligente ou não autorizado pelo usuário, nem por compilações modificadas,
+     empacotamentos ou forks produzidos por terceiros a partir do código-fonte GNU AGPLv3
+     (AGPLv3 Seções 7(c), 7(e), 15 e 16).
+
+================================================================================
+5. PRIVACIDADE, CONTROLADORIA E RELATÓRIOS DA PLATAFORMA (ADA SEÇÃO 9.b)
+================================================================================
+
+5.1. PRIVACIDADE LOCAL (LOCAL-FIRST): O Huginn Sentinel processa e armazena eventos,
+     metadados, hashes SHA-256 e quarentena exclusivamente no dispositivo local do usuário,
+     sem implementar telemetria própria ou conexões de rede externas.
+
+5.2. CONTROLADORIA EXCLUSIVA DO USUÁRIO: O usuário ou organização contratante é o único
+     Controlador de Dados (LGPD Art. 5º, VI; GDPR Art. 4(7)) quanto a quaisquer dados
+     pessoais próprios ou de terceiros contidos em nomes de arquivos, caminhos ou
+     metadados existentes nos diretórios selecionados localmente para auditoria.
+
+5.3. DADOS DA PLATAFORMA MICROSOFT STORE (ADA SEÇÃO 9.b): Quando adquirido ou executado
+     a partir da Microsoft Store, a Microsoft Corporation pode coletar dados de instalação,
+     telemetria de loja e relatórios de erro da plataforma (App Analytics / Error
+     Reporting Data), conforme as configurações de privacidade do Windows e a Política de
+     Privacidade da Microsoft. O desenvolvedor acessa apenas métricas agregadas/anonimizadas
+     no Partner Center para fins exclusivos de diagnóstico e estabilidade técnica.
+
+================================================================================
+6. LIMITAÇÃO CONTRATUAL B2B E SALVAGUARDA DE NORMAS IMPERATIVAS (BRASIL E UE)
+================================================================================
+
+6.1. ESCOPO B2B PARITÁRIO (CC ART. 421-A): Exclusivamente nas contratações empresariais
+     paritárias entre profissionais ou pessoas jurídicas fora de relação de consumo (Código
+     Civil brasileiro, art. 421-A), salvo hipóteses de dolo ou culpa grave, o Licenciador
+     não responde por lucros cessantes ou danos indiretos e a responsabilidade total
+     contratual limita-se estritamente ao valor efetivamente pago pela licença comercial
+     nos 12 (doze) meses anteriores ao evento.
+
+6.2. CLÁUSULA DE SALVAGUARDA IMPERATIVA (BRASIL E UNIÃO EUROPEIA): Nenhuma disposição deste
+     EULA exclui, restringe, limita ou reduz direitos, garantias legais, prazos de
+     arrependimento ou responsabilidades irrenunciáveis previstos na legislação protetiva
+     imperativa aplicável ao usuário consumidor ou lesado, em especial:
+     - BRASIL: Código de Defesa do Consumidor (Lei nº 8.078/1990 — Arts. 14, 18, 20, 24,
+       25, 26 II [90 dias], 46, 49 [7 dias], 51 I/IV e 101 I), Código Civil Art. 424 e
+       Lei nº 9.609/1998 Arts. 7º e 8º;
+     - ALEMANHA: BGB §§ 305, 307 (Kardinalpflichten) e § 309 Nr. 7 (responsabilidade por
+       dolo, culpa grave — grobe Fahrlassigkeit — e lesão à vida, integridade física ou
+       saúde);
+     - FRANÇA: Code de la consommation Art. R.212-1(6);
+     - ITÁLIA: Codice del Consumo (D.Lgs. 206/2005) Arts. 33 e 36;
+     - ESPANHA: Texto Refundido de la Ley General para la Defensa de los Consumidores y
+       Usuarios (TRLGDCU) Art. 86;
+     - UNIÃO EUROPEIA: Diretiva 2011/83/UE (direito de retratação de 14 dias), Diretiva
+       (UE) 2019/770 (garantia de conformidade e atualizações de segurança por 2 anos) e
+       Diretiva (UE) 2024/2853 Art. 15 (responsabilidade objetiva por software defeituoso).
+
+================================================================================
+7. LEGISLAÇÃO APLICÁVEL E FORO PROTETIVO
+================================================================================
+
+7.1. LEI APLICÁVEL: Este contrato é regido pela legislação da República Federativa do
+     Brasil (Lei nº 9.609/1998, Lei nº 9.610/1998, Lei nº 10.406/2002, Lei nº 12.965/2014
+     e Lei nº 13.709/2018), ressalvada a aplicação imperativa das leis nacionais de
+     proteção ao consumidor do país de residência habitual do consumidor (Regulamento
+     Roma I Art. 6 e CDC brasileiro).
+
+7.2. FORO: Para relações estritamente empresariais B2B, elege-se o foro da comarca do
+     domicílio do Licenciador. Para consumidores no Brasil e na União Europeia, fica
+     integralmente resguardado o foro competente do domicílio do consumidor nos termos do
+     Art. 101, I do CDC e dos Arts. 17 a 19 do Regulamento Bruxelas I-bis (UE) nº 1215/2012.

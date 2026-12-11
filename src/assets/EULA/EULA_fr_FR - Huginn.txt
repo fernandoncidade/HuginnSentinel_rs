@@ -1,0 +1,155 @@
+CONTRAT DE LICENCE UTILISATEUR FINAL (CLUF / EULA) — HUGINN SENTINEL
+Version 2026.12.1.0, 1 décembre 2026
+Auteur et Développeur : Fernando Nillsson Cidade (Personne Physique)
+Contact Officiel d'Assistance : linceu_lighthouse@outlook.com
+
+================================================================================
+1. MODÈLE DE DOUBLE LICENCE (DUAL-LICENSING FRAMEWORK)
+================================================================================
+
+Le projet HUGINN SENTINEL est distribué selon un modèle transparent de Double Licence :
+
+A. ÉDITION OPEN SOURCE (COMMUNAUTAIRE - GNU AGPLv3) :
+   Le code source complet de ce logiciel est publié sous les termes de la licence GNU
+   Affero General Public License version 3 (AGPLv3). Chacun est libre d'étudier,
+   auditer, modifier, compiler et redistribuer le code source, sous réserve de conserver
+   la licence AGPLv3, les mentions de droit d'auteur des tiers et la réserve des actifs
+   institutionnels, marques et documentations éditoriales (Section 7(e) de l'AGPLv3).
+
+B. ÉDITION COMMERCIALE ET BINAIRES OFFICIELS (MICROSOFT STORE & DISTRIBUTION AUTORISÉE) :
+   Le présent CLUF (EULA) s'applique exclusivement aux utilisateurs finaux qui acquièrent
+   ou installent les versions compilées (binaires) officielles commercialisées via le
+   Microsoft Store ou par autorisation commerciale expresse du titulaire.
+
+================================================================================
+2. OCTROI DE LICENCE COMMERCIALE ET REMPLACEMENT DU SALT (ADA SECTION 4.i)
+================================================================================
+
+2.1. REMPLACEMENT EXPRÈS DU SALT : Conformément à la Section 4.i du Microsoft Store App
+     Developer Agreement (ADA), le présent CLUF complet remplace expressément les
+     conditions standard SALT (Standard Application License Terms) du Microsoft Store. En
+     acquérant, installant ou exécutant le binaire officiel via le Microsoft Store, vous
+     acceptez le présent CLUF et la Politique de Confidentialité associée.
+
+2.2. CONCESSION D'UTILISATION : Le Concédant (Fernando Nillsson Cidade) vous concède
+     (personne physique ou morale) une licence commerciale non exclusive et incessible pour
+     un usage personnel ou interne sur les appareils Windows compatibles liés à votre
+     compte Microsoft, selon les règles du Microsoft Store.
+
+2.3. EXEMPTION DE COPYLEFT POUR LE BINAIRE COMMERCIAL :
+     L'utilisation du binaire officiel acquis commercialement sur le Microsoft Store
+     dispense l'utilisateur des obligations de divulgation du code source prévues à la
+     Section 13 de la GNU AGPLv3 pour ses opérations internes.
+
+2.4. PRÉSERVATION DES DROITS OPEN SOURCE :
+     Rien dans le présent contrat ne restreint ou ne révoque les droits des tiers
+     d'obtenir, de compiler et d'utiliser le code source public du dépôt officiel selon la
+     licence GNU AGPLv3.
+
+================================================================================
+3. DURÉE DE VALIDITÉ TECHNIQUE, MISES À JOUR ET ASSISTANCE (LOI Nº 9.609/1998)
+================================================================================
+
+3.1. DURÉE DE VALIDITÉ TECHNIQUE : Conformément aux articles 7 et 8 de la Loi brésilienne
+     sur les logiciels (Loi nº 9.609/1998), le Concédant garantit une durée de validité
+     technique de 12 (douze) mois pour la version commerciale acquise sur le Microsoft
+     Store, à compter de la date d'acquisition ou de publication de la version, assurant
+     durant cette période le fonctionnement conforme à la documentation et les services
+     techniques décrits à la Section 3.2.
+
+3.2. ASSISTANCE TECHNIQUE ET MISES À JOUR : L'assistance technique est fournie par le
+     développeur (personne physique indépendante) selon une obligation de moyens
+     (best-effort), exclusivement par e-mail : linceu_lighthouse@outlook.com. Aucune
+     assistance téléphonique, expertise sur site, SLA continu ni prise en main à distance
+     n'est inclus. Les mises à jour correctives et de sécurité sont fournies via le
+     Microsoft Store, sans préjudice des garanties légales impératives applicables aux
+     consommateurs (notamment Directive (UE) 2019/770 et CDC).
+
+================================================================================
+4. QUARANTAINE PHYSIQUE (.QUAR), CONTRÔLE UTILISATEUR ET LIMITES TECHNIQUES
+================================================================================
+
+4.1. QUARANTAINE ET DÉPLACEMENT PHYSIQUE DE FICHIERS : La fonction de quarantaine de
+     Huginn Sentinel déplace physiquement le fichier sélectionné vers le répertoire local
+     isolé (%LOCALAPPDATA%\HuginnSentinel\quarantine\) sous l'extension inerte « .quar »,
+     avec enregistrement de son empreinte SHA-256 dans la base locale. Bien que le
+     logiciel intègre des verrous protégeant les dossiers critiques Windows, les fichiers
+     internes de l'application et les bases de données ou fichiers en cours d'utilisation,
+     et exige une double confirmation manuelle en deux étapes dans l'interface,
+     l'utilisateur reconnaît le risque d'indisponibilité de logiciels ou du système en cas
+     de faux positif sur un fichier critique.
+
+4.2. OBLIGATIONS DE L'UTILISATEUR : L'utilisateur s'engage à vérifier le chemin complet
+     avant de confirmer manuellement toute mise en quarantaine ou restauration, à conserver
+     des sauvegardes préalables de ses données importantes et à n'utiliser le logiciel que
+     sur des systèmes lui appartenant ou formellement autorisés par leur propriétaire (tout
+     usage illicite étant prohibé — Loi nº 12.737/2012 ; CFAA 18 U.S.C. § 1030).
+
+4.3. ABSENCE DE SUBSTITUTION ANTIVIRUS/EDR ET CHAÎNE DE TRAÇABILITÉ PÉNALE : Huginn
+     Sentinel est un utilitaire technique local d'aide à la surveillance d'intégrité des
+     fichiers. Il NE remplace pas un antivirus ou EDR certifié, ne confère aucune
+     certification réglementaire (ISO/IEC 27001, SOC 2) et NE constitue pas à lui seul une
+     chaîne de traçabilité médico-légale officielle (CPP brésilien Arts. 158-A à 158-F).
+
+4.4. COMPILATIONS TIERCES ET USAGE ABUSIF : Le titulaire décline toute responsabilité en
+     cas d'usage illicite, négligent ou non autorisé, ainsi que pour toute compilation
+     modifiée ou fork tiers issu du code GNU AGPLv3 (AGPLv3 Sections 7(c), 7(e), 15 et 16).
+
+================================================================================
+5. CONFIDENTIALITÉ, RESPONSABLE DE TRAITEMENT ET RAPPORTS PLATEFORME (ADA 9.b)
+================================================================================
+
+5.1. CONFIDENTIALITÉ LOCALE (LOCAL-FIRST) : Huginn Sentinel traite et stocke les
+     événements, métadonnées, empreintes SHA-256 et quarantaines exclusivement en local sur
+     l'appareil de l'utilisateur, sans aucune télémétrie applicative ni connexion sortante.
+
+5.2. UTILISATEUR EN QUALITÉ DE RESPONSABLE DE TRAITEMENT : L'utilisateur ou l'organisation
+     est l'unique Responsable de Traitement (RGPD Art. 4(7) ; LGPD Art. 5, VI) pour toute
+     donnée à caractère personnel présente dans les noms de fichiers, chemins ou
+     métadonnées des répertoires audités localement.
+
+5.3. DONNÉES DE LA PLATEFORME MICROSOFT STORE (ADA SECTION 9.b) : Lors de l'acquisition ou
+     de l'exécution via le Microsoft Store, Microsoft Corporation peut collecter des
+     données d'installation et rapports d'erreurs système (App Analytics / Error Reporting
+     Data) conformément aux paramètres Windows de l'utilisateur et à la Déclaration de
+     confidentialité Microsoft. Le développeur n'accède qu'à des données agrégées et
+     anonymisées dans Partner Center pour la correction d'anomalies et la stabilité.
+
+================================================================================
+6. PLAFOND B2B ET CLAUSE DE SAUVEGARDE IMPÉRATIVE (FRANCE, UE ET BRÉSIL)
+================================================================================
+
+6.1. CONTRATS B2B PARITAIRES (CODE CIVIL BRÉSILIEN ART. 421-A) : Exclusivement dans les
+     relations commerciales B2B entre professionnels hors droit de la consommation, sauf
+     faute intentionnelle ou faute lourde, la responsabilité contractuelle totale du
+     Concédant est plafonnée au montant effectivement payé pour la licence au cours des
+     12 derniers mois, à l'exclusion des dommages indirects ou pertes d'exploitation.
+
+6.2. CLAUSE DE SAUVEGARDE IMPÉRATIVE (FRANCE, UNION EUROPÉENNE ET BRÉSIL) : Aucune clause
+     du présent contrat n'a pour objet ou pour effet d'exclure, de limiter ou de réduire
+     les droits légaux, garanties ou responsabilités d'ordre public reconnus aux
+     consommateurs ou victimes par les dispositions impératives applicables, notamment :
+     - FRANCE : Code de la consommation Art. R.212-1(6) et dispositions légales sur les
+       garanties de conformité et le droit de rétractation ;
+     - UNION EUROPÉENNE : Directive 2011/83/UE (14 jours), Directive (UE) 2019/770
+       (conformité et mises à jour de sécurité pendant 2 ans) et Directive (UE) 2024/2853
+       Art. 15 (responsabilité sans faute du fait des logiciels défectueux) ;
+     - ALLEMAGNE, ITALIE ET ESPAGNE : BGB §§ 305, 307 et 309 Nr. 7 ; Codice del Consumo
+       Arts. 33 et 36 ; TRLGDCU Art. 86 ;
+     - BRÉSIL : CDC (Loi 8.078/1990 — Arts. 14, 18, 20, 24, 25, 26 II [90 jours], 46, 49
+       [7 jours], 51 I/IV et 101 I), Code civil Art. 424 et Loi nº 9.609/1998 Arts. 7 et 8.
+
+================================================================================
+7. DROIT APPLICABLE ET JURIDICTION COMPÉTENTE
+================================================================================
+
+7.1. DROIT APPLICABLE : Le présent contrat est régi par le droit brésilien (Lois nº
+     9.609/1998, 9.610/1998, 10.406/2002, 12.965/2014 et 13.709/2018), sous réserve de
+     l'application impérative des règles protectrices du pays de résidence habituelle du
+     consommateur (Règlement Rome I Art. 6 et CDC brésilien).
+
+7.2. JURIDICTION : Pour les contrats strictement B2B, compétence est attribuée aux
+     tribunaux du domicile du Concédant. Pour les consommateurs en France, dans l'Union
+     européenne et au Brésil, le for du domicile du consommateur demeure pleinement garanti
+     en application des Arts. 17 à 19 du Règlement Bruxelles I-bis (UE) nº 1215/2012 et
+     de l'Art. 101, I du CDC brésilien.

@@ -1,0 +1,161 @@
+END USER LICENSE AGREEMENT (EULA) — HUGINN SENTINEL
+Version 2026.12.1.0, December 1, 2026
+Author and Developer: Fernando Nillsson Cidade (Natural Person)
+Official Support Contact: linceu_lighthouse@outlook.com
+
+================================================================================
+1. DUAL-LICENSING FRAMEWORK
+================================================================================
+
+The HUGINN SENTINEL project is distributed under a transparent Dual-Licensing model:
+
+A. OPEN SOURCE EDITION (COMMUNITY - GNU AGPLv3):
+   The source code of this software is published under the terms of the GNU Affero General
+   Public License version 3 (AGPLv3). Anyone is free to study, audit, modify, compile,
+   and redistribute the source code, provided they preserve the same AGPLv3 license,
+   retain third-party copyright notices, and respect the reservation of institutional
+   materials, trademarks, and editorial documentation under Section 7(e) of AGPLv3.
+
+B. COMMERCIAL EDITION AND OFFICIAL BINARIES (MICROSOFT STORE & AUTHORIZED DISTRIBUTION):
+   This EULA applies exclusively to end users who acquire or install the official compiled
+   versions (binaries) made available commercially through the Microsoft Store or under
+   express commercial authorization from the copyright holder.
+
+================================================================================
+2. COMMERCIAL LICENSE GRANT & REPLACEMENT OF SALT (ADA SECTION 4.i)
+================================================================================
+
+2.1. EXPRESS REPLACEMENT OF SALT: Pursuant to Section 4.i of the Microsoft Store App
+     Developer Agreement (ADA), this complete EULA expressly supersedes and replaces the
+     Microsoft Store Standard Application License Terms (SALT). By purchasing,
+     installing, or running the official Huginn Sentinel binary via the Microsoft Store,
+     you agree to this EULA and the accompanying Privacy Policy.
+
+2.2. LICENSE GRANT: The Licensor (Fernando Nillsson Cidade) grants you (an individual or
+     legal entity) a non-exclusive, non-transferable commercial license for personal or
+     internal corporate use on compatible Windows devices linked to your Microsoft
+     account, subject to Microsoft Store distribution policies.
+
+2.3. COPYLEFT EXEMPTION FOR THE COMMERCIAL BINARY:
+     Use of the official commercial binary executable acquired via the Microsoft Store
+     exempts the user from the source-code disclosure obligations of GNU AGPLv3 Section 13
+     for internal operations and workflows.
+
+2.4. PRESERVATION OF OPEN SOURCE RIGHTS:
+     Nothing in this EULA restricts, voids, or revokes the rights of third parties to
+     obtain, compile, and use the publicly available source code in the official
+     repository under the terms and conditions of the GNU AGPLv3.
+
+================================================================================
+3. TECHNICAL VALIDITY PERIOD, UPDATES & SUPPORT (BRAZILIAN LAW NO. 9.609/1998)
+================================================================================
+
+3.1. TECHNICAL VALIDITY PERIOD: Pursuant to Articles 7 and 8 of the Brazilian Software
+     Law (Law No. 9.609/1998), the Licensor guarantees a technical validity period of
+     twelve (12) months for the commercial version acquired from the Microsoft Store,
+     counted from the date of acquisition or publication of the respective release,
+     ensuring operation in accordance with documentation and complementary technical
+     support services under Section 3.2 during that period.
+
+3.2. TECHNICAL SUPPORT & UPDATES: Technical support and operational guidance are provided
+     by the developer (independent natural person) on a reasonable best-effort basis,
+     exclusively via official email: linceu_lighthouse@outlook.com. Phone support, on-site
+     forensic consulting, 24/7 commercial SLAs, and remote desktop access are excluded.
+     Corrective and security updates are delivered through the Microsoft Store, while
+     preserving mandatory statutory conformity periods applicable to consumers (including
+     EU Directive 2019/770 and Brazilian CDC).
+
+================================================================================
+4. PHYSICAL QUARANTINE (.QUAR), USER CONTROL & TECHNICAL BOUNDARIES
+================================================================================
+
+4.1. FILE QUARANTINE AND PHYSICAL RELOCATION: Huginn Sentinel's quarantine function
+     physically moves the selected file from its original location to the local isolated
+     vault (%LOCALAPPDATA%\HuginnSentinel\quarantine\) under an inert ".quar" extension,
+     recording its SHA-256 verification metadata in the local database. Although the
+     software enforces safety locks protecting critical Windows directories, internal
+     application files, and active/in-use databases or locked files, and requires explicit
+     two-step manual confirmation in the graphical interface, the user acknowledges the
+     risk of software, service, or operating system unavailability in the event of a
+     heuristic false positive involving essential files.
+
+4.2. USER OBLIGATIONS: The user agrees to verify the full file path before manually
+     confirming any quarantine or restore action, to maintain prior up-to-date backups of
+     critical data, and to operate the software strictly on devices, networks, and
+     directories owned by the user or formally authorized by the rightful owner (illicit
+     or unauthorized use is strictly prohibited under Brazilian Law No. 12.737/2012 and
+     the U.S. CFAA — 18 U.S.C. § 1030).
+
+4.3. NOT AN ANTIVIRUS/EDR OR OFFICIAL FORENSIC CUSTODY SUBSTITUTE: Huginn Sentinel is a
+     local technical utility assisting with file integrity monitoring. The software DOES
+     NOT replace certified antivirus or EDR solutions, does not by itself confer formal
+     regulatory certification (such as ISO/IEC 27001 or SOC 2), and DOES NOT by itself
+     constitute an official judicial/forensic chain of custody (Brazilian Code of Criminal
+     Procedure Arts. 158-A to 158-F).
+
+4.4. THIRD-PARTY BUILDS & MISUSE: The copyright holder assumes no liability for unlawful,
+     negligent, or unauthorized use by the user, nor for modified compilations, packages,
+     or forks created by third parties from the GNU AGPLv3 source code (AGPLv3 Sections
+     7(c), 7(e), 15, and 16).
+
+================================================================================
+5. PRIVACY, CONTROLLER ROLE & PLATFORM ERROR REPORTING (ADA SECTION 9.b)
+================================================================================
+
+5.1. LOCAL-FIRST PRIVACY: Huginn Sentinel processes and stores events, metadata, SHA-256
+     hashes, and quarantined files exclusively on the user's local device, implementing
+     zero built-in telemetry and zero outbound application network connections.
+
+5.2. USER AS SOLE DATA CONTROLLER: The user or customer organization acts as the sole Data
+     Controller (GDPR Art. 4(7); LGPD Art. 5, VI) regarding any personal data of employees
+     or third parties present in file names, paths, or metadata within locally audited
+     directories.
+
+5.3. MICROSOFT STORE PLATFORM DATA (ADA SECTION 9.b): When acquired or run via the
+     Microsoft Store, Microsoft Corporation may collect installation telemetry, Store
+     diagnostics, and platform crash/error reports (App Analytics / Error Reporting Data)
+     according to your Windows privacy settings and the Microsoft Privacy Statement. The
+     developer accesses only aggregated/anonymized metrics in Partner Center solely to
+     diagnose crashes and improve software stability.
+
+================================================================================
+6. B2B LIABILITY CAP & MANDATORY CONSUMER/PRODUCT SAFEGUARD CLAUSE (BRAZIL & EU)
+================================================================================
+
+6.1. PARITARY B2B CONTRACTS (BRAZILIAN CIVIL CODE ART. 421-A): Exclusively in business-to-
+     business (B2B) contracts entered into on equal footing outside consumer relations
+     (Brazilian Civil Code Art. 421-A), except in cases of willful misconduct or gross
+     negligence, the Licensor shall not be liable for lost profits or indirect damages,
+     and aggregate contractual liability is strictly limited to the amount effectively paid
+     for the commercial license during the twelve (12) months preceding the claim.
+
+6.2. MANDATORY STATUTORY SAFEGUARD CLAUSE (BRAZIL & EUROPEAN UNION): Nothing in this EULA
+     excludes, restricts, limits, or waives statutory rights, legal warranties,
+     withdrawal rights, or non-waivable liabilities granted to consumers or injured parties
+     under mandatory applicable law, including in particular:
+     - BRAZIL: Consumer Protection Code (CDC — Law No. 8.078/1990, Arts. 14, 18, 20, 24,
+       25, 26 II [90 days], 46, 49 [7 days], 51 I/IV, and 101 I), Civil Code Art. 424, and
+       Software Law No. 9.609/1998 Arts. 7 and 8;
+     - GERMANY: BGB §§ 305, 307 (Kardinalpflichten) and § 309 Nr. 7 (liability for intent,
+       gross negligence — grobe Fahrlassigkeit — and injury to life, body, or health);
+     - FRANCE: Code de la consommation Art. R.212-1(6);
+     - ITALY: Codice del Consumo (D.Lgs. 206/2005) Arts. 33 and 36;
+     - SPAIN: TRLGDCU Art. 86;
+     - EUROPEAN UNION: Directive 2011/83/EU (14-day right of withdrawal), Directive (EU)
+       2019/770 (2-year statutory conformity and security updates), and Directive (EU)
+       2024/2853 Art. 15 (strict liability for defective software).
+
+================================================================================
+7. GOVERNING LAW & PROTECTIVE JURISDICTION
+================================================================================
+
+7.1. GOVERNING LAW: This agreement is governed primarily by the laws of the Federative
+     Republic of Brazil (Law No. 9.609/1998, Law No. 9.610/1998, Law No. 10.406/2002,
+     Law No. 12.965/2014, and Law No. 13.709/2018), without prejudice to mandatory
+     consumer protection rules of the consumer's country of habitual residence (Rome I
+     Regulation Art. 6 and Brazilian CDC).
+
+7.2. JURISDICTION: For strictly B2B commercial relationships, disputes are submitted to the
+     courts of the Licensor's domicile. For consumers in Brazil and the European Union,
+     the mandatory jurisdiction of the consumer's domicile is expressly preserved under
+     Brazilian CDC Art. 101, I and Brussels I-bis Regulation (EU) No 1215/2012 Arts. 17–19.

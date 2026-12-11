@@ -1,0 +1,62 @@
+Politique de Confidentialité de Huginn Sentinel
+Dernière mise à jour: 1 décembre 2026
+Version: 2026.12.1.0
+
+Votre vie privée est fondamentale pour nous. Cette Politique de Confidentialité explique quelles informations Huginn Sentinel (« Logiciel ») traite localement, votre rôle exclusif de Responsable de Traitement et le fonctionnement des rapports d'erreurs de la plateforme Microsoft Store.
+
+En utilisant Huginn Sentinel, vous acceptez les pratiques décrites ci-dessous.
+
+1. Principe Fondamental : Confidentialité Locale (Local-First)
+
+Huginn Sentinel repose sur le principe de confidentialité souveraine locale. Tous les événements, métadonnées, empreintes SHA-256, références d'intégrité et fichiers en quarantaine sont traités et stockés exclusivement sur votre appareil local. Le logiciel n'établit aucune connexion réseau sortante et ne transmet aucune donnée auditée au développeur ni à des tiers.
+
+2. Données Traitées Localement par le Logiciel
+
+Pour fonctionner localement, le Logiciel traite sur votre poste :
+- Données de Surveillance et d'Audit : Métadonnées des fichiers et dossiers dans les répertoires que vous sélectionnez (noms, chemins, horodatages, tailles, attributs Win32, signatures Authenticode, entropie et empreintes SHA-256/SHA-1/MD5).
+- Quarantaine et Référence : Fichiers isolés sous l'extension « .quar » dans %LOCALAPPDATA%\HuginnSentinel\quarantine\ et bases SQLite dans %LOCALAPPDATA%\HuginnSentinel\security\.
+- Préférences et Consentement : Paramètres d'interface, langue active et enregistrement local d'acceptation des conditions (legal_acceptance.json) dans %LOCALAPPDATA%\HuginnSentinel\.
+- Journaux Techniques Locaux : Logs de diagnostic enregistrés uniquement sur votre disque local.
+
+3. Utilisateur en Qualité de Seul Responsable de Traitement (RGPD Art. 4(7) / LGPD Art. 5, VI)
+
+Lorsque vous ou votre organisation utilisez Huginn Sentinel pour auditer des répertoires contenant des noms de personnes, documents internes ou données personnelles de tiers, VOUS (ou votre organisation) êtes l'unique Responsable de Traitement au sens du RGPD (Art. 4(7)) et de la LGPD (Art. 5, VI).
+
+Le développeur (Fernando Nillsson Cidade) n'a aucun accès ni visibilité sur vos fichiers ou bases SQLite locales et n'effectue aucun transfert international de données.
+
+4. Finalité du Traitement Local
+
+Les données locales servent exclusivement à :
+- Surveiller les modifications du système de fichiers et exécuter les analyses demandées ;
+- Évaluer les heuristiques locales (SEC-R01 à SEC-R06) et afficher les graphiques GPU ;
+- Permettre le filtrage, la quarantaine confirmée et l'exportation locale sous votre contrôle exclusif.
+
+5. Distribution Microsoft Store et Rapports d'Erreurs (ADA Section 9.b / Politique 10.5.1)
+
+L'exécutable Huginn Sentinel n'intègre aucune télémétrie applicative propre, aucun traceur publicitaire ni envoi automatique de fichiers.
+
+Toutefois, lors de l'acquisition ou de l'exécution via le Microsoft Store sous Windows :
+- Microsoft Corporation peut collecter des données techniques d'installation, de licence et des rapports d'erreurs système (App Analytics / Error Reporting Data) conformément à vos paramètres Windows et à la Déclaration de confidentialité Microsoft (https://privacy.microsoft.com).
+- Le développeur n'a accès dans Partner Center qu'à des statistiques agrégées/anonymisées et journaux de plantage fournis par Windows Error Reporting aux seules fins de correction de bugs et de stabilité (ADA Section 9.b).
+
+6. Stockage, Contrôle Total et Droits (RGPD Arts. 15–17)
+
+Vous gardez un contrôle absolu sur %LOCALAPPDATA%\HuginnSentinel\ :
+- Choisir les dossiers surveillés et arrêter la surveillance à tout moment ;
+- Purger sélectivement la table, la base d'événements ou la base de sécurité via le Système de Nettoyage ;
+- Supprimer manuellement le dossier local après désinstallation.
+
+En cas de contact volontaire par e-mail (linceu_lighthouse@outlook.com), vos coordonnées ne servent qu'à répondre à votre demande.
+
+7. Protection des Mineurs
+
+Huginn Sentinel est un utilitaire technique destiné aux professionnels et adultes, et ne vise pas les enfants de moins de 13 ans (ou l'âge légal applicable au titre de l'Art. 8 du RGPD).
+
+8. Mises à Jour et URL Canonique
+
+La version publique officielle de cette Politique est maintenue dans docs/privacy-policy.md du dépôt officiel.
+
+9. Contact Confidentialité
+
+Fernando Nillsson Cidade
+E-mail : linceu_lighthouse@outlook.com

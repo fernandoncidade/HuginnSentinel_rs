@@ -1,0 +1,159 @@
+ENDNUTZER-LIZENZVEREINBARUNG (EULA) — HUGINN SENTINEL
+Version 2026.12.1.0, 1. Dezember 2026
+Urheber und Entwickler: Fernando Nillsson Cidade (Natürliche Person)
+Offizieller Supportkontakt: linceu_lighthouse@outlook.com
+
+================================================================================
+1. MODELL DER DOPPELTEN LIZENZIERUNG (DUAL-LICENSING FRAMEWORK)
+================================================================================
+
+Das Projekt HUGINN SENTINEL wird nach einem transparenten Dual-Licensing-Modell vertrieben:
+
+A. OPEN-SOURCE-EDITION (COMMUNITY - GNU AGPLv3):
+   Der vollständige Quellcode dieser Software wird unter der GNU Affero General Public
+   License Version 3 (AGPLv3) veröffentlicht. Jede Person darf den Quellcode studieren,
+   prüfen, ändern, kompilieren und weiterverbreiten, sofern dieselbe AGPLv3-Lizenz und
+   Urheberrechtshinweise beibehalten sowie der Vorbehalt institutioneller Texte, Marken
+   und redaktioneller Dokumentationen gemäß Abschnitt 7(e) AGPLv3 beachtet werden.
+
+B. KOMMERZIELLE EDITION UND OFFIZIELLE BINÄRDATEIEN (MICROSOFT STORE):
+   Diese EULA gilt ausschließlich für Endnutzer, die offizielle kompilierte Versionen
+   (Binärdateien) über den Microsoft Store oder mit ausdrücklicher kommerzieller
+   Genehmigung des Rechteinhabers erwerben oder installieren.
+
+================================================================================
+2. EINRÄUMUNG DER KOMMERZIELLEN LIZENZ & ERSETZUNG DER SALT (ADA ABSCHNITT 4.i)
+================================================================================
+
+2.1. AUSDRÜCKLICHE ERSETZUNG DER SALT: Gemäß Abschnitt 4.i des Microsoft Store App
+     Developer Agreement (ADA) ersetzt diese vollständige EULA ausdrücklich die
+     Standard Application License Terms (SALT) des Microsoft Stores. Durch Erwerb,
+     Installation oder Ausführung der offiziellen Binärdatei über den Microsoft Store
+     stimmen Sie dieser EULA und der zugehörigen Datenschutzrichtlinie zu.
+
+2.2. NUTZUNGSRECHT: Der Lizenzgeber (Fernando Nillsson Cidade) räumt Ihnen (natürliche oder
+     juristische Person) ein nicht ausschließliches, nicht übertragbares kommerzielles
+     Nutzungsrecht für den persönlichen oder unternehmensinternen Gebrauch auf kompatiblen
+     Windows-Geräten Ihres Microsoft-Kontos gemäß den Microsoft Store-Richtlinien ein.
+
+2.3. COPYLEFT-BEFREIUNG FÜR DAS KOMMERZIELLE BINÄRPAKET:
+     Die Nutzung der offiziell über den Microsoft Store erworbenen kommerziellen
+     Binärdatei befreit den Nutzer von den Offenlegungspflichten nach Abschnitt 13 der
+     GNU AGPLv3 für interne betriebliche Abläufe.
+
+2.4. WAHRUNG DER OPEN-SOURCE-RECHTE:
+     Nichts in dieser EULA beschränkt, annulliert oder widerruft die Rechte Dritter, den
+     öffentlichen Quellcode im offiziellen Repository unter der GNU AGPLv3 zu beziehen, zu
+     kompilieren und zu nutzen.
+
+================================================================================
+3. TECHNISCHE GÜLTIGKEITSDAUER, UPDATES & SUPPORT (BRAS. GESETZ NR. 9.609/1998)
+================================================================================
+
+3.1. TECHNISCHE GÜLTIGKEITSDAUER: Gemäß den Artikeln 7 und 8 des brasilianischen
+     Softwaregesetzes (Gesetz Nr. 9.609/1998) gewährleistet der Lizenzgeber eine
+     technische Gültigkeitsdauer von 12 (zwölf) Monaten für die im Microsoft Store
+     erworbene kommerzielle Version ab Erwerb oder Veröffentlichung dieser Version,
+     einschließlich dokumentationsgemäßer Funktion und der technischen Unterstützung gemäß
+     Abschnitt 3.2.
+
+3.2. TECHNISCHER SUPPORT & UPDATES: Technischer Support wird durch den Entwickler
+     (unabhängige natürliche Person) nach bestem Bemühen (best-effort) ausschließlich per
+     E-Mail geleistet: linceu_lighthouse@outlook.com. Telefonsupport, Vor-Ort-Forensik,
+     24/7-SLA oder Fernzugriff sind nicht enthalten. Fehlerbehebungen und
+     Sicherheitsupdates werden über den Microsoft Store bereitgestellt, unbeschadet
+     zwingender gesetzlicher Verbraucherrechte (einschließlich Richtlinie (EU) 2019/770
+     und brasilianischem CDC).
+
+================================================================================
+4. PHYSISCHE QUARANTÄNE (.QUAR), NUTZERKONTROLLE & TECHNISCHE GRENZEN
+================================================================================
+
+4.1. DATEIQUARANTÄNE UND PHYSISCHE VERSCHIEBUNG: Die Quarantänefunktion von Huginn
+     Sentinel verschiebt die ausgewählte Datei physisch von ihrem ursprünglichen
+     Speicherort in den lokalen isolierten Tresor (%LOCALAPPDATA%\HuginnSentinel\
+     quarantine\) unter der inerten Endung „.quar“ und protokolliert den SHA-256-Hash in
+     der lokalen Datenbank. Obwohl das Programm Schutzsperren für kritische Windows-
+     Systemordner, interne App-Dateien sowie geöffnete/aktive Datenbanken und Dateien
+     durchsetzt und in der Benutzeroberfläche eine zweistufige manuelle Bestätigung
+     verlangt, erkennt der Nutzer das Risiko eines Ausfalls von Programmen oder Systemen
+     bei einem Fehlalarm (False Positive) auf wesentlichen Dateien an.
+
+4.2. PFLICHTEN DES NUTZERS: Der Nutzer verpflichtet sich, vor jeder manuellen Bestätigung
+     einer Quarantäne oder Wiederherstellung den vollständigen Dateipfad zu prüfen,
+     vorherige aktuelle Sicherungskopien (Backups) kritischer Daten vorzuhalten und die
+     Software ausschließlich auf eigenen oder formell autorisierten Geräten/Netzwerken zu
+     betreiben (jede rechtswidrige Nutzung ist untersagt — Gesetz Nr. 12.737/2012;
+     CFAA 18 U.S.C. § 1030).
+
+4.3. KEIN ERSATZ FÜR ANTIVIRUS/EDR ODER FORENSISCHE BEWEISMITTELKETTE: Huginn Sentinel ist
+     ein lokales technisches Hilfsprogramm zur Dateiintegritätsüberwachung. Es ersetzt
+     KEINE zertifizierte Antivirus- oder EDR-Lösung, verleiht keine formale
+     Zertifizierung (ISO/IEC 27001, SOC 2) und begründet für sich allein KEINE amtliche
+     forensische Beweismittelkette (brasilianische StPO Artt. 158-A bis 158-F).
+
+4.4. DRITTANBIETER-BUILDS & MISSBRAUCH: Der Rechteinhaber haftet nicht für rechtswidrige,
+     fahrlässige oder unbefugte Nutzung sowie nicht für von Dritten modifizierte Builds
+     oder Forks des GNU-AGPLv3-Quellcodes (AGPLv3 Abschnitte 7(c), 7(e), 15 und 16).
+
+================================================================================
+5. DATENSCHUTZ, VERANTWORTLICHER & PLATTFORMBERICHTE (ADA ABSCHNITT 9.b)
+================================================================================
+
+5.1. LOKALE DATENVERARBEITUNG (LOCAL-FIRST): Huginn Sentinel verarbeitet und speichert
+     Ereignisse, Metadaten, SHA-256-Hashes und Quarantäneobjekte ausschließlich lokal auf
+     dem Gerät des Nutzers, ohne eigene Telemetrie oder ausgehende Netzwerkverbindungen.
+
+5.2. NUTZER ALS ALLEINIGER VERANTWORTLICHER: Der Nutzer bzw. das Unternehmen handelt als
+     alleiniger Verantwortlicher (DSGVO Art. 4 Nr. 7; LGPD Art. 5 VI) für sämtliche
+     personenbezogenen Daten, die in Dateinamen, Pfaden oder Metadaten der lokal
+     überwachten Verzeichnisse enthalten sind.
+
+5.3. MICROSOFT STORE-PLATTFORMDATEN (ADA ABSCHNITT 9.b): Bei Bezug oder Ausführung über
+     den Microsoft Store kann die Microsoft Corporation Installations-, Diagnose- und
+     Plattform-Fehlerberichtsdaten (App Analytics / Error Reporting Data) gemäß den
+     Windows-Datenschutzeinstellungen und der Microsoft-Datenschutzerklärung erheben. Der
+     Entwickler erhält im Partner Center ausschließlich aggregierte/anonymisierte Kennzahlen
+     zur Fehleranalyse und Stabilitätsverbesserung.
+
+================================================================================
+6. B2B-HAFTUNGSBEGRENZUNG & ZWINGENDE SCHUTZKLAUSEL (DEUTSCHLAND, EU & BRASILIEN)
+================================================================================
+
+6.1. PARITÄTISCHER B2B-VERKEHR (BRAS. ZGB ART. 421-A): Ausschließlich in gleichrangigen
+     unternehmerischen B2B-Verträgen außerhalb von Verbrauchergeschäften ist, außer bei
+     Vorsatz oder grober Fahrlässigkeit, die vertragliche Gesamthaftung des Lizenzgebers
+     auf das in den vorangegangenen 12 Monaten tatsächlich gezahlte Lizenzentgelt
+     beschränkt; mittelbare Schäden und entgangener Gewinn sind insoweit ausgeschlossen.
+
+6.2. ZWINGENDE GESETZLICHE SCHUTZKLAUSEL (DEUTSCHLAND, EU & BRASILIEN): Keine Bestimmung
+     dieser EULA schließt zwingende gesetzliche Rechte, Gewährleistungsansprüche,
+     Widerrufsrechte oder unabdingbare Haftungstatbestände aus oder schränkt diese ein,
+     insbesondere nicht:
+     - DEUTSCHLAND: BGB §§ 305 (Einbeziehung), 307 (Kardinalpflichten) und insbesondere
+       § 309 Nr. 7 BGB (unbeschränkte Haftung bei Vorsatz, grober Fahrlässigkeit sowie bei
+       Verletzung von Leben, Körper oder Gesundheit);
+     - EUROPÄISCHE UNION: Richtlinie 2011/83/EU (14-tägiges Widerrufsrecht), Richtlinie
+       (EU) 2019/770 (2 Jahre Vertragsmäßigkeit und Sicherheitsupdates) sowie Richtlinie
+       (EU) 2024/2853 Art. 15 (verschuldensunabhängige Produkthaftung für fehlerhafte
+       Software);
+     - FRANKREICH, ITALIEN & SPANIEN: Code de la consommation Art. R.212-1(6); Codice del
+       Consumo Artt. 33 und 36; TRLGDCU Art. 86;
+     - BRASILIEN: Verbraucherschutzgesetz CDC (Gesetz Nr. 8.078/1990 — Artt. 14, 18, 20,
+       24, 25, 26 II [90 Tage], 46, 49 [7 Tage], 51 I/IV, 101 I), CC Art. 424 sowie
+       Gesetz Nr. 9.609/1998 Artt. 7 und 8.
+
+================================================================================
+7. ANWENDBARES RECHT & VERBRAUCHERSCHUTZGERICHTSSTAND
+================================================================================
+
+7.1. ANWENDBARES RECHT: Dieser Vertrag unterliegt dem Recht der Föderativen Republik
+     Brasilien (Gesetze Nr. 9.609/1998, 9.610/1998, 10.406/2002, 12.965/2014 und
+     13.709/2018), unbeschadet der zwingenden Verbraucherschutzvorschriften des Staates, in
+     dem der Verbraucher seinen gewöhnlichen Aufenthalt hat (Rom-I-Verordnung Art. 6 und
+     brasilianisches CDC).
+
+7.2. GERICHTSSTAND: Im reinen B2B-Geschäftsverkehr ist Gerichtsstand der Wohnsitz des
+     Lizenzgebers. Für Verbraucher in Deutschland, der Europäischen Union und Brasilien
+     bleibt der zwingende Gerichtsstand am Wohnsitz des Verbrauchers gemäß Artt. 17–19
+     Brüssel-Ia-Verordnung (EU) Nr. 1215/2012 sowie Art. 101 I CDC ausdrücklich gewahrt.

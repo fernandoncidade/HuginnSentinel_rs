@@ -1,0 +1,90 @@
+TÉRMINOS DE LICENCIAMIENTO COMERCIAL Y DISTRIBUCIÓN MICROSOFT STORE — HUGINN SENTINEL
+Versión 2026.12.1.0, 1 de diciembre de 2026
+Autor y Titular: Fernando Nillsson Cidade (Desarrollador Independiente, Persona Física)
+Canal Oficial de Atención: linceu_lighthouse@outlook.com
+Canal Oficial de Distribución Comercial: Microsoft Store
+
+================================================================================
+1. TITULARIDAD Y NATURALEZA DEL DESARROLLO
+================================================================================
+
+1.1. El software Huginn Sentinel es una obra intelectual de titularidad exclusiva de
+     Fernando Nillsson Cidade, desarrollador independiente persona física, protegida por
+     la Ley de Software brasileña (Ley nº 9.609/1998), la Ley de Derechos de Autor (Ley nº
+     9.610/1998) y las normas de signos distintivos (Ley nº 9.279/1996).
+
+1.2. El desarrollador actúa como persona física y no constituye entidad financiera ni
+     sociedad mercantil. No emite facturación directa paralela ni recargos por mora.
+
+================================================================================
+2. DISTRIBUCIÓN EN MICROSOFT STORE Y SUSTITUCIÓN DEL SALT (ADA SECCIÓN 4.i)
+================================================================================
+
+2.1. La comercialización oficial de la edición binaria compilada de Huginn Sentinel se
+     realiza prioritariamente mediante Microsoft Store.
+
+2.2. El procesamiento de pagos, impuestos, reembolsos, divisas y gestión de licencias de
+     dispositivo corresponden a Microsoft Corporation conforme al ADA (Sección 6). El uso
+     del binario comercial se rige íntegramente por el EULA Comercial propio de Huginn
+     Sentinel, el cual sustituye expresamente a los Términos Estándar SALT (ADA 4.i).
+
+2.3. La adquisición en Microsoft Store otorga el derecho de uso conforme al EULA comercial,
+     incluyendo actualizaciones de la tienda y exención de copyleft de la GNU AGPLv3 para
+     uso interno.
+
+================================================================================
+3. CONVIVENCIA CON LA EDICIÓN OPEN SOURCE (GNU AGPLv3)
+================================================================================
+
+3.1. La distribución comercial en Microsoft Store coexiste con la publicación del código
+     fuente en GitHub bajo la licencia GNU Affero General Public License v3.
+
+3.2. Quienes no adquieran la edición comercial pueden obtener, auditar y compilar el código
+     fuente gratuitamente bajo las obligaciones recíprocas de la GNU AGPLv3 y la reserva de
+     marcas, iconos y documentación editorial prevista en su Sección 7(e). El titular no
+     responde por compilaciones modificadas o forks de terceros.
+
+================================================================================
+4. VALIDEZ TÉCNICA, SOPORTE Y ACTUALIZACIONES (LEY Nº 9.609/1998)
+================================================================================
+
+4.1. Conforme a los artículos 7 y 8 de la Ley nº 9.609/1998, se fija un plazo de validez
+     técnica de 12 (doce) meses desde la adquisición o publicación de la versión comercial,
+     con actualizaciones correctivas y soporte por correo electrónico
+     (linceu_lighthouse@outlook.com), sin perjuicio de los plazos imperativos legales de
+     conformidad y actualizaciones de seguridad para consumidores (Directiva (UE) 2019/770,
+     TRLGDCU y CDC).
+
+4.2. LÍMITES DEL CANAL DE SOPORTE:
+     - NO se presta soporte telefónico ni acceso remoto a equipos del usuario;
+     - NO existe compromiso de SLA continuo 24/7; atención en régimen best-effort.
+
+================================================================================
+5. PRIVACIDAD, RESPONSABLE (RGPD/LGPD) E INFORMES DE LA TIENDA (ADA 9.b)
+================================================================================
+
+5.1. Huginn Sentinel opera en modelo Local-First sin telemetría propia. El usuario o
+     cliente es el único Responsable del Tratamiento (RGPD Art. 4(7); LGPD Art. 5, VI) de
+     cualquier dato personal contenido en rutas o metadatos auditados localmente.
+
+5.2. Los datos de facturación y eventuales informes de errores/analítica de la plataforma
+     Windows/Store (App Analytics / Error Reporting Data — ADA Sección 9.b) se rigen por
+     la configuración de Windows del usuario y la Declaración de Privacidad de Microsoft.
+
+================================================================================
+6. CUARENTENA FÍSICA, LÍMITE B2B Y SALVAGUARDA IMPERATIVA (ESPAÑA, UE Y BRASIL)
+================================================================================
+
+6.1. CUARENTENA Y ALCANCE TÉCNICO: La cuarentena traslada físicamente el archivo a
+     %LOCALAPPDATA%\HuginnSentinel\quarantine\ (.quar), tras bloqueos preventivos y doble
+     confirmación manual en dos pasos. El usuario debe confirmar manualmente cada acción y
+     mantener copias de seguridad previas. Huginn Sentinel NO sustituye antivirus/EDR
+     certificado ni constituye cadena de custodia pericial oficial (CPP Arts. 158-A–158-F).
+
+6.2. LÍMITE B2B Y CLÁUSULA DE SALVAGUARDA: Exclusivamente en contratos empresariales B2B
+     paritarios (CC Brasil Art. 421-A), salvo dolo o culpa grave, la responsabilidad se
+     limita al importe pagado en Microsoft Store en los últimos 12 meses. Ninguna cláusula
+     excluye o reduce derechos irrenunciables bajo TRLGDCU Art. 86 (España), Directivas
+     (UE) 2011/83, 2019/770 y 2024/2853 Art. 15, Reglamento Bruselas I-bis Arts. 17–19
+     (fuero del consumidor), BGB § 309 Nr. 7, Code de la consommation Art. R.212-1(6),
+     Codice del Consumo Arts. 33/36 y CDC brasileño.

@@ -1,0 +1,62 @@
+Política de Privacidade do Huginn Sentinel
+Última atualização: 1 de dezembro de 2026
+Versão: 2026.12.1.0
+
+A sua privacidade é fundamental para nós. Esta Política de Privacidade explica quais informações o Huginn Sentinel ("Software") processa localmente, qual o papel jurídico do usuário como Controlador de Dados e como funcionam os relatórios da plataforma quando distribuído pela Microsoft Store.
+
+Ao utilizar o Huginn Sentinel, você declara ciência e concordância com as práticas aqui descritas.
+
+1. Princípio Fundamental: Privacidade Local (Local-First)
+
+O Huginn Sentinel foi projetado com a privacidade soberana como pilar central. Todas as informações, eventos de sistema de arquivos, hashes SHA-256, linhas de base e arquivos isolados em quarentena são processados e armazenados exclusivamente no seu dispositivo local. O aplicativo em si não realiza conexões de rede externas nem transmite dados de auditoria ao desenvolvedor ou a servidores de terceiros.
+
+2. Dados Processados Localmente pelo Software
+
+Para executar suas funções no seu computador, o Software lê e processa localmente:
+- Dados de Monitoramento e Auditoria: Metadados dos arquivos e pastas nos diretórios que você escolhe monitorar ou escanear (nomes, caminhos completos, datas de criação/modificação/acesso, tamanhos, atributos Win32, assinaturas Authenticode, entropia e hashes SHA-256/SHA-1/MD5).
+- Quarentena e Baseline: Cópias/arquivos isolados com extensão ".quar" em %LOCALAPPDATA%\HuginnSentinel\quarantine\ e snapshots em %LOCALAPPDATA%\HuginnSentinel\security\.
+- Preferências e Aceite Legal: Configurações locais da interface, colunas, idioma e registro local de aceite dos termos (legal_acceptance.json) em %LOCALAPPDATA%\HuginnSentinel\.
+- Logs Técnicos Locais: Registros de depuração e erro gravados apenas em disco local para suporte técnico voluntário, se o usuário decidir compartilhá-los manualmente por e-mail.
+
+3. Controladoria Exclusiva do Usuário (LGPD Art. 5º, VI / GDPR Art. 4(7))
+
+Quando você ou sua organização utiliza o Huginn Sentinel para auditar diretórios de trabalho, servidores ou estações que contenham nomes de pessoas, documentos corporativos ou dados pessoais de terceiros, VOCÊ (ou sua organização) é exclusivamente o Controlador de Dados nos termos da LGPD (Lei nº 13.709/2018, Art. 5º, VI) e do GDPR (Regulamento UE 2016/679, Art. 4(7)).
+
+O desenvolvedor (Fernando Nillsson Cidade) não tem acesso, posse, controle ou visibilidade sobre quaisquer arquivos, metadados ou bancos SQLite locais processados no ambiente do usuário, não atuando como operador de nuvem nem realizando transferência internacional de dados.
+
+4. Finalidade do Uso das Informações Locais
+
+As informações processadas localmente destinam-se exclusivamente a:
+- Monitorar alterações em tempo real e realizar varreduras determinísticas solicitadas por você;
+- Avaliar heurísticas de segurança locais (regras SEC-R01 a SEC-R06) e exibir gráficos na GPU;
+- Permitir filtragem, pesquisa, quarentena controlada e exportação local (CSV, JSON, XML, HTML, TXT, ZIP) sob seu comando expresso.
+
+5. Distribuição via Microsoft Store e Relatórios de Erro (ADA Seção 9.b / Store Policy 10.5.1)
+
+O binário do Huginn Sentinel não implementa telemetria própria, rastreadores de uso, SDKs de publicidade nem envio automático de arquivos.
+
+Contudo, quando adquirido, instalado ou executado através da Microsoft Store no Windows:
+- A Microsoft Corporation pode coletar dados técnicos de instalação, licenciamento, telemetria de plataforma e relatórios de falhas/erros do sistema operacional (App Analytics / Error Reporting Data), conforme as configurações de privacidade do Windows definidas por você e a Política de Privacidade da Microsoft (https://privacy.microsoft.com).
+- O desenvolvedor pode acessar no Microsoft Partner Center exclusivamente métricas agregadas e anonimizadas de instalações, falhas de execução (crash dumps/stack traces fornecidos pelo Windows Error Reporting) e estabilidade técnica, com a finalidade estrita de corrigir defeitos e manter a compatibilidade do aplicativo (ADA Seção 9.b).
+
+6. Armazenamento, Controle Total e Direitos do Titular (LGPD Art. 18 / GDPR Arts. 15–17)
+
+Você mantém controle absoluto sobre todos os dados locais armazenados em %LOCALAPPDATA%\HuginnSentinel\ (subpastas events\, security\, quarantine\ e arquivos JSON):
+- Escolher quais diretórios monitorar e iniciar/parar a qualquer momento;
+- Exportar registros ou excluir seletivamente a tabela, o banco de eventos ou o banco de segurança diretamente pelo Sistema de Limpeza na interface;
+- Remover manualmente a pasta %LOCALAPPDATA%\HuginnSentinel\ após a desinstalação para eliminação completa de históricos locais.
+
+Se você entrar em contato voluntariamente por e-mail (linceu_lighthouse@outlook.com), os dados da mensagem serão utilizados apenas para responder à solicitação de suporte, podendo você requerer sua exclusão a qualquer momento.
+
+7. Privacidade de Crianças e Adolescentes
+
+O Huginn Sentinel é uma ferramenta técnica de auditoria e segurança destinada a usuários adultos e profissionais de TI, não sendo direcionado a crianças menores de 13 anos (ou idade mínima aplicável no país do usuário sob o GDPR Art. 8º e LGPD Art. 14).
+
+8. Alterações nesta Política e URL Oficial
+
+Esta Política de Privacidade pode ser atualizada para refletir melhorias técnicas ou exigências legais. A versão pública oficial encontra-se espelhada no repositório em docs/privacy-policy.md.
+
+9. Contato Oficial de Privacidade
+
+Fernando Nillsson Cidade
+E-mail: linceu_lighthouse@outlook.com

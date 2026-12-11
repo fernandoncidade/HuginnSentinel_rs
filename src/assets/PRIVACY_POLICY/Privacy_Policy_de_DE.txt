@@ -1,0 +1,62 @@
+Datenschutzrichtlinie für Huginn Sentinel
+Letzte Aktualisierung: 1. Dezember 2026
+Version: 2026.12.1.0
+
+Ihre Privatsphäre ist für uns von grundlegender Bedeutung. Diese Datenschutzrichtlinie erläutert, welche Informationen Huginn Sentinel („Software“) lokal verarbeitet, Ihre alleinige Rolle als Verantwortlicher und wie Plattform-Fehlerberichte bei Vertrieb über den Microsoft Store funktionieren.
+
+Durch die Nutzung von Huginn Sentinel erklären Sie sich mit den nachstehenden Grundsätzen einverstanden.
+
+1. Grundprinzip: Lokale Datensouveränität (Local-First)
+
+Huginn Sentinel basiert konsequent auf lokaler Datensouveränität. Sämtliche Ereignisprotokolle, Dateimetadaten, SHA-256-Hashes, Baselines und Quarantäneobjekte werden ausschließlich lokal auf Ihrem Gerät verarbeitet und gespeichert. Die Anwendung selbst baut keine ausgehenden Netzwerkverbindungen auf und überträgt keine Prüfdaten an den Entwickler oder Dritte.
+
+2. Lokal von der Software verarbeitete Informationen
+
+Für den Betrieb verarbeitet die Software ausschließlich lokal:
+- Dateiüberwachungs- und Auditdaten: Metadaten der von Ihnen zur Überwachung oder Prüfung gewählten Verzeichnisse (Dateinamen, Pfade, Zeitstempel, Größen, Win32-Attribute, Authenticode-Status, Entropie sowie SHA-256/SHA-1/MD5-Hashes).
+- Quarantäne & Baseline: Isolierte Dateien mit Endung „.quar“ in %LOCALAPPDATA%\HuginnSentinel\quarantine\ sowie Datenbanken in %LOCALAPPDATA%\HuginnSentinel\security\.
+- Einstellungen & Zustimmungsnachweis: UI-Präferenzen, Sprache und lokaler Nachweis der Vertragsannahme (legal_acceptance.json) in %LOCALAPPDATA%\HuginnSentinel\.
+- Lokale Diagnoseprotokolle: Technische Fehlerprotokolle ausschließlich auf Ihrem lokalen Datenträger.
+
+3. Nutzer als alleiniger Verantwortlicher (DSGVO Art. 4 Nr. 7 / LGPD Art. 5 VI)
+
+Sofern Sie oder Ihr Unternehmen Huginn Sentinel zur Prüfung von Verzeichnissen oder Systemen einsetzen, die Namen, Geschäftsunterlagen oder personenbezogene Daten Dritter enthalten, handeln SIE (bzw. Ihr Unternehmen) als alleiniger Verantwortlicher im Sinne von Art. 4 Nr. 7 DSGVO und Art. 5 VI LGPD.
+
+Der Entwickler (Fernando Nillsson Cidade) hat keinerlei Zugriff auf oder Einsicht in Ihre lokalen Dateien oder SQLite-Datenbanken und veranlasst keine Drittlandübermittlung.
+
+4. Zweck der lokalen Verarbeitung
+
+Die lokal verarbeiteten Informationen dienen ausschließlich dazu:
+- Dateiänderungen und von Ihnen ausgelöste Scans deterministisch zu erfassen;
+- Lokale Sicherheitsregeln (SEC-R01 bis SEC-R06) auszuwerten und GPU-Diagramme darzustellen;
+- Filterung, manuell bestätigte Quarantäne und lokale Exporte unter Ihrer alleinigen Kontrolle zu ermöglichen.
+
+5. Microsoft Store-Vertrieb & Plattform-Fehlerberichte (ADA 9.b / Store Policy 10.5.1)
+
+Die Anwendung Huginn Sentinel enthält keine eigene Telemetrie, keine Werbe-SDKs und keinen automatischen Datei-Upload.
+
+Bei Bezug oder Ausführung über den Microsoft Store unter Windows gilt jedoch:
+- Microsoft Corporation kann Installations-, Lizenz-, Plattform- und Absturzdiagnosedaten (App Analytics / Error Reporting Data) gemäß Ihren Windows-Datenschutzeinstellungen und der Microsoft-Datenschutzerklärung (https://privacy.microsoft.com) erheben.
+- Der Entwickler erhält im Microsoft Partner Center ausschließlich aggregierte, anonymisierte Statistiken sowie Windows-Error-Reporting-Absturzberichte zur reinen Fehlerbehebung und Stabilitätsverbesserung (ADA Abschnitt 9.b).
+
+6. Speicherung, volle Kontrolle & Betroffenenrechte (DSGVO Artt. 15–17)
+
+Sie behalten die volle Kontrolle über alle lokalen Daten unter %LOCALAPPDATA%\HuginnSentinel\:
+- Auswahl der überwachten Ordner und jederzeitiges Starten/Stoppen;
+- Gezieltes Löschen von Tabelle, Ereignisdatenbank oder Sicherheitsdatenbank über das integrierte Bereinigungssystem;
+- Vollständige Entfernung des lokalen Datenordners nach der Deinstallation.
+
+Bei freiwilliger Kontaktaufnahme per E-Mail (linceu_lighthouse@outlook.com) werden Ihre Angaben ausschließlich zur Bearbeitung Ihrer Anfrage genutzt.
+
+7. Schutz von Kindern
+
+Huginn Sentinel ist ein technisches Sicherheits- und Prüftool für Erwachsene und IT-Fachkräfte und richtet sich nicht an Kinder unter 13 Jahren (bzw. das gemäß Art. 8 DSGVO geltende Mindestalter).
+
+8. Aktualisierungen & kanonische öffentliche URL
+
+Die kanonische öffentliche Fassung dieser Datenschutzrichtlinie wird unter docs/privacy-policy.md im offiziellen Repository bereitgestellt.
+
+9. Datenschutzkontakt
+
+Fernando Nillsson Cidade
+E-Mail: linceu_lighthouse@outlook.com

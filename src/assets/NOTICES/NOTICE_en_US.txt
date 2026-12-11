@@ -1,0 +1,623 @@
+Third-Party Dependencies, Embedded Fonts & Open-Source Licenses Notice
+
+This notice applies to the native Rust implementation of the Huginn Sentinel project (version 2026.12.1.0).
+It consolidates full third-party attribution for all 550 third-party crates audited in Cargo.lock (including all 308 third-party crates compiled into the Windows x86_64 MSVC release binaries), as well as embedded UI font assets.
+
+================================================================================
+1. DIRECT DEPENDENCIES AND CORE ENGINE COMPONENTS
+================================================================================
+- Rust Stdlib & Core Toolchain (MIT / Apache-2.0) — https://github.com/rust-lang/rust
+- egui & eframe v0.37.0 (MIT OR Apache-2.0) — https://github.com/emilk/egui
+- epaint_default_fonts v0.37.0 ((MIT OR Apache-2.0) AND OFL-1.1 AND Ubuntu-font-1.0) — https://github.com/emilk/egui
+- rusqlite v0.41.0 (MIT) + SQLite3 bundled (Public Domain) — https://github.com/rusqlite/rusqlite
+- notify v8.2.1 (CC0-1.0) — https://github.com/notify-rs/notify
+- crossbeam-channel v0.5.17 (MIT OR Apache-2.0) — https://github.com/crossbeam-rs/crossbeam
+- chrono v0.4.45 (MIT OR Apache-2.0) — https://github.com/chronotope/chrono
+- serde v1.0.229 & serde_json v1.0.154 (MIT OR Apache-2.0) — https://github.com/serde-rs/serde
+- quick-xml v0.42.0 (MIT) — https://github.com/tafia/quick-xml
+- image v0.25.10 (MIT OR Apache-2.0) — https://github.com/image-rs/image
+- sha2 v0.11.1, sha1 v0.11.0, md-5 v0.11.0, hex v0.4.3 (MIT OR Apache-2.0) — https://github.com/RustCrypto/hashes
+- rfd v0.17.2 (MIT) — https://github.com/PolyMeilex/rfd
+- windows-sys v0.61.2 (MIT OR Apache-2.0) — https://github.com/microsoft/windows-rs
+- uuid v1.10+ (MIT OR Apache-2.0) — https://github.com/uuid-rs/uuid
+- zip v9.1.2 (MIT) — https://github.com/zip-rs/zip
+- parking_lot v0.13.0 (MIT OR Apache-2.0) — https://github.com/Amanieu/parking_lot
+- winres v0.1 (build-dependency, MIT) — https://github.com/mxre/winres
+
+================================================================================
+2. EMBEDDED UI FONTS (epaint_default_fonts v0.37.0)
+================================================================================
+The egui/eframe graphical interface statically embeds typography assets requiring copyright and license retention:
+- Ubuntu-Light.ttf: Copyright Canonical Ltd. — Licensed under Ubuntu Font License 1.0 (Ubuntu-font-1.0).
+- Hack-Regular.ttf: Copyright 2018 Source Foundry Authors (MIT) and Bitstream Vera Sans Mono Copyright 2003 Bitstream Inc. (Bitstream Vera / DejaVu Public Domain), distributed under SIL Open Font License 1.1 (OFL-1.1).
+- NotoEmoji-Regular.ttf: Copyright Google Inc. — Licensed under SIL Open Font License 1.1 (OFL-1.1).
+- emoji-icon-font.ttf / egui-icons.ttf: Copyright (c) 2014 John Slegers — Licensed under MIT License.
+
+================================================================================
+3. PERMISSIVE LICENSE ELECTION & STATIC COMPILATION COMPLIANCE
+================================================================================
+Exhaustive inspection of Cargo.lock confirmed ZERO mandatory GPL, AGPL, or LGPL third-party dependencies:
+- self_cell v1.3.0 (Apache-2.0 OR GPL-2.0-only): Huginn Sentinel expressly elects the permissive Apache-2.0 license.
+- r-efi v5.3.0 / v6.0.0 (MIT OR Apache-2.0 OR LGPL-2.1-or-later): Huginn Sentinel expressly elects the permissive MIT / Apache-2.0 licenses.
+- rusqlite v0.41.0 (MIT) with feature 'bundled': Embeds SQLite3 dedicated to the Public Domain (https://www.sqlite.org/copyright.html).
+- All other multi-licensed crates (e.g., adler2, rustix, bytemuck, zerocopy, notify, raw-window-handle, miniz_oxide, walkdir): Used under their respective permissive options (MIT, Apache-2.0, BSD-2-Clause, BSD-3-Clause, Zlib, BSL-1.0, ISC, CC0-1.0, Unicode-3.0).
+- Multiplatform lockfile note: Items tagged [Lockfile-Multiplatform] (such as Linux/macOS/WASI-only or fuzzing crates) are neither compiled nor linked into the Windows x86_64 MSVC release binaries.
+
+================================================================================
+4. NATIVE MICROSOFT WINDOWS OS APIS
+================================================================================
+The binaries bind via windows-sys (MIT / Apache-2.0) to native Microsoft Windows OS APIs (ReadDirectoryChangesW, CreateFileW, WinVerifyTrust, CryptQueryObject, GetFileVersionInfoW) provided by the host operating system.
+
+================================================================================
+5. COMPLETE CARGO.LOCK THIRD-PARTY RUST CRATE INVENTORY (550 CRATES)
+================================================================================
+ - ab_glyph v0.2.32 [Lockfile-Multiplatform] | SPDX: Apache-2.0 | Authors/Copyright: Alex Butler | Source: https://github.com/alexheretic/ab-glyph
+ - ab_glyph_rasterizer v0.1.10 [Lockfile-Multiplatform] | SPDX: Apache-2.0 | Authors/Copyright: Alex Butler | Source: https://github.com/alexheretic/ab-glyph
+ - accesskit v0.25.2 [Win-x64-MSVC] | SPDX: MIT OR Apache-2.0 | Authors/Copyright: The AccessKit contributors | Source: https://github.com/AccessKit/accesskit
+ - accesskit_atspi_common v0.21.1 [Lockfile-Multiplatform] | SPDX: MIT OR Apache-2.0 | Authors/Copyright: The AccessKit contributors | Source: https://github.com/AccessKit/accesskit
+ - accesskit_consumer v0.39.2 [Win-x64-MSVC] | SPDX: MIT OR Apache-2.0 | Authors/Copyright: The AccessKit contributors | Source: https://github.com/AccessKit/accesskit
+ - accesskit_ios v0.2.2 [Lockfile-Multiplatform] | SPDX: MIT OR Apache-2.0 | Authors/Copyright: The AccessKit contributors | Source: https://github.com/AccessKit/accesskit
+ - accesskit_macos v0.27.2 [Lockfile-Multiplatform] | SPDX: MIT OR Apache-2.0 | Authors/Copyright: The AccessKit contributors | Source: https://github.com/AccessKit/accesskit
+ - accesskit_unix v0.24.1 [Lockfile-Multiplatform] | SPDX: MIT OR Apache-2.0 | Authors/Copyright: The AccessKit contributors | Source: https://github.com/AccessKit/accesskit
+ - accesskit_windows v0.35.2 [Win-x64-MSVC] | SPDX: MIT OR Apache-2.0 | Authors/Copyright: The AccessKit contributors | Source: https://github.com/AccessKit/accesskit
+ - accesskit_winit v0.34.2 [Win-x64-MSVC] | SPDX: Apache-2.0 | Authors/Copyright: The AccessKit contributors | Source: https://github.com/AccessKit/accesskit
+ - adler2 v2.0.1 [Win-x64-MSVC] | SPDX: 0BSD OR MIT OR Apache-2.0 | Authors/Copyright: Jonas Schievink, oyvindln | Source: https://github.com/oyvindln/adler2
+ - aes v0.9.3 [Win-x64-MSVC] | SPDX: MIT OR Apache-2.0 | Authors/Copyright: RustCrypto Developers | Source: https://github.com/RustCrypto/block-ciphers
+ - ahash v0.8.12 [Win-x64-MSVC] | SPDX: MIT OR Apache-2.0 | Authors/Copyright: Tom Kaitchuck | Source: https://github.com/tkaitchuck/ahash
+ - aligned v0.4.3 [Win-x64-MSVC] | SPDX: MIT OR Apache-2.0 | Authors/Copyright: Crate contributors (aligned) | Source: https://github.com/rust-embedded-community/aligned
+ - aligned-vec v0.6.4 [Win-x64-MSVC] | SPDX: MIT | Authors/Copyright: sarah <> | Source: https://github.com/sarah-ek/aligned-vec/
+ - allocator-api2 v0.2.21 [Win-x64-MSVC] | SPDX: MIT OR Apache-2.0 | Authors/Copyright: Zakarum | Source: https://github.com/zakarumych/allocator-api2
+ - android_system_properties v0.1.6 [Lockfile-Multiplatform] | SPDX: MIT OR Apache-2.0 | Authors/Copyright: Nicolas Silva | Source: https://github.com/nical/android_system_properties
+ - android-activity v0.6.1 [Lockfile-Multiplatform] | SPDX: MIT OR Apache-2.0 | Authors/Copyright: Crate contributors (android-activity) | Source: https://github.com/rust-mobile/android-activity
+ - android-properties v0.2.2 [Lockfile-Multiplatform] | SPDX: MIT | Authors/Copyright: Mikhail Lappo | Source: https://github.com/miklelappo/android-properties
+ - anyhow v1.0.104 [Win-x64-MSVC] | SPDX: MIT OR Apache-2.0 | Authors/Copyright: David Tolnay | Source: https://github.com/dtolnay/anyhow
+ - arbitrary v1.5.0 [Lockfile-Multiplatform] | SPDX: MIT OR Apache-2.0 | Authors/Copyright: The Rust-Fuzz Project Developers, Nick Fitzgerald, Manish Goregaokar, Simonas Kazl... | Source: https://github.com/rust-fuzz/arbitrary/
+ - arboard v3.7.0 [Win-x64-MSVC] | SPDX: MIT OR Apache-2.0 | Authors/Copyright: Crate contributors (arboard) | Source: https://github.com/1Password/arboard
+ - arg_enum_proc_macro v0.3.4 [Win-x64-MSVC] | SPDX: MIT | Authors/Copyright: Luca Barbato | Source: https://github.com/lu-zero/arg_enum_proc_macro
+ - arrayref v0.3.9 [Lockfile-Multiplatform] | SPDX: BSD-2-Clause | Authors/Copyright: David Roundy | Source: https://github.com/droundy/arrayref
+ - arrayvec v0.7.8 [Win-x64-MSVC] | SPDX: MIT OR Apache-2.0 | Authors/Copyright: bluss | Source: https://github.com/bluss/arrayvec
+ - ash v0.38.0+1.3.281 [Win-x64-MSVC] | SPDX: MIT OR Apache-2.0 | Authors/Copyright: Maik Klein, Benjamin Saunders, Marijn Suijten | Source: https://github.com/ash-rs/ash
+ - as-raw-xcb-connection v1.0.1 [Lockfile-Multiplatform] | SPDX: MIT OR Apache-2.0 | Authors/Copyright: Crate contributors (as-raw-xcb-connection) | Source: https://github.com/psychon/as-raw-xcb-connection
+ - as-slice v0.2.1 [Win-x64-MSVC] | SPDX: MIT OR Apache-2.0 | Authors/Copyright: Jorge Aparicio, Emil Fresk | Source: https://github.com/japaric/as-slice
+ - async-broadcast v0.7.2 [Lockfile-Multiplatform] | SPDX: MIT OR Apache-2.0 | Authors/Copyright: Stjepan Glavina, Yoshua Wuyts, Zeeshan Ali Khan | Source: https://github.com/smol-rs/async-broadcast
+ - async-channel v2.5.0 [Lockfile-Multiplatform] | SPDX: Apache-2.0 OR MIT | Authors/Copyright: Stjepan Glavina | Source: https://github.com/smol-rs/async-channel
+ - async-executor v1.14.0 [Lockfile-Multiplatform] | SPDX: Apache-2.0 OR MIT | Authors/Copyright: Stjepan Glavina, John Nunley | Source: https://github.com/smol-rs/async-executor
+ - async-io v2.6.0 [Lockfile-Multiplatform] | SPDX: Apache-2.0 OR MIT | Authors/Copyright: Stjepan Glavina | Source: https://github.com/smol-rs/async-io
+ - async-lock v3.4.2 [Lockfile-Multiplatform] | SPDX: Apache-2.0 OR MIT | Authors/Copyright: Stjepan Glavina | Source: https://github.com/smol-rs/async-lock
+ - async-process v2.5.0 [Lockfile-Multiplatform] | SPDX: Apache-2.0 OR MIT | Authors/Copyright: Stjepan Glavina | Source: https://github.com/smol-rs/async-process
+ - async-recursion v1.2.0 [Lockfile-Multiplatform] | SPDX: MIT OR Apache-2.0 | Authors/Copyright: Robert Usher | Source: https://github.com/dcchut/async-recursion
+ - async-signal v0.2.14 [Lockfile-Multiplatform] | SPDX: Apache-2.0 OR MIT | Authors/Copyright: John Nunley | Source: https://github.com/smol-rs/async-signal
+ - async-task v4.7.1 [Lockfile-Multiplatform] | SPDX: Apache-2.0 OR MIT | Authors/Copyright: Stjepan Glavina | Source: https://github.com/smol-rs/async-task
+ - async-trait v0.1.92 [Lockfile-Multiplatform] | SPDX: MIT OR Apache-2.0 | Authors/Copyright: David Tolnay | Source: https://github.com/dtolnay/async-trait
+ - atomic-waker v1.1.2 [Lockfile-Multiplatform] | SPDX: Apache-2.0 OR MIT | Authors/Copyright: Stjepan Glavina, Contributors to futures-rs | Source: https://github.com/smol-rs/atomic-waker
+ - atspi v0.29.0 [Lockfile-Multiplatform] | SPDX: Apache-2.0 OR MIT | Authors/Copyright: Alberto Tirla, DataTriny, Luuk van der Duim, Michael Connor Buchan, Tait Hoyem | Source: https://github.com/odilia-app/atspi
+ - atspi-common v0.13.0 [Lockfile-Multiplatform] | SPDX: Apache-2.0 OR MIT | Authors/Copyright: Crate contributors (atspi-common) | Source: https://github.com/odilia-app/atspi
+ - atspi-proxies v0.13.0 [Lockfile-Multiplatform] | SPDX: Apache-2.0 OR MIT | Authors/Copyright: Crate contributors (atspi-proxies) | Source: https://github.com/odilia-app/atspi
+ - autocfg v1.5.1 [Win-x64-MSVC] | SPDX: Apache-2.0 OR MIT | Authors/Copyright: Josh Stone | Source: https://github.com/cuviper/autocfg
+ - av1-grain v0.2.5 [Win-x64-MSVC] | SPDX: BSD-2-Clause | Authors/Copyright: Crate contributors (av1-grain) | Source: https://github.com/rust-av/av1-grain
+ - avif-serialize v0.8.9 [Win-x64-MSVC] | SPDX: BSD-3-Clause | Authors/Copyright: Kornel Lesiński | Source: https://github.com/kornelski/avif-serialize
+ - av-scenechange v0.14.1 [Win-x64-MSVC] | SPDX: MIT | Authors/Copyright: Josh Holmer | Source: https://github.com/rust-av/av-scenechange
+ - bit_field v0.10.3 [Win-x64-MSVC] | SPDX: Apache-2.0/MIT | Authors/Copyright: Philipp Oppermann | Source: https://github.com/phil-opp/rust-bit-field
+ - bitflags v1.3.2 [Lockfile-Multiplatform] | SPDX: MIT/Apache-2.0 | Authors/Copyright: The Rust Project Developers | Source: https://github.com/bitflags/bitflags
+ - bitflags v2.13.2 [Win-x64-MSVC] | SPDX: MIT OR Apache-2.0 | Authors/Copyright: The Rust Project Developers | Source: https://github.com/bitflags/bitflags
+ - bit-set v0.10.0 [Win-x64-MSVC] | SPDX: Apache-2.0 OR MIT | Authors/Copyright: Alexis Beingessner | Source: https://github.com/contain-rs/bit-set
+ - bitstream-io v4.10.0 [Win-x64-MSVC] | SPDX: MIT/Apache-2.0 | Authors/Copyright: Brian Langenberger | Source: https://github.com/tuffy/bitstream-io
+ - bit-vec v0.9.1 [Win-x64-MSVC] | SPDX: Apache-2.0 OR MIT | Authors/Copyright: Alexis Beingessner | Source: https://github.com/contain-rs/bit-vec
+ - block2 v0.5.1 [Lockfile-Multiplatform] | SPDX: MIT | Authors/Copyright: Steven Sheldon, Mads Marquart | Source: https://github.com/madsmtm/objc2
+ - block2 v0.6.2 [Lockfile-Multiplatform] | SPDX: MIT | Authors/Copyright: Mads Marquart | Source: https://github.com/madsmtm/objc2
+ - block-buffer v0.12.1 [Win-x64-MSVC] | SPDX: MIT OR Apache-2.0 | Authors/Copyright: RustCrypto Developers | Source: https://github.com/RustCrypto/utils
+ - blocking v1.7.0 [Lockfile-Multiplatform] | SPDX: Apache-2.0 OR MIT | Authors/Copyright: Crate contributors (blocking) | Source: https://github.com/smol-rs/blocking
+ - built v0.8.1 [Win-x64-MSVC] | SPDX: MIT | Authors/Copyright: Lukas Lueg | Source: https://github.com/lukaslueg/built
+ - bumpalo v3.20.3 [Win-x64-MSVC] | SPDX: MIT OR Apache-2.0 | Authors/Copyright: Nick Fitzgerald | Source: https://github.com/fitzgen/bumpalo
+ - bytemuck v1.25.2 [Win-x64-MSVC] | SPDX: Zlib OR Apache-2.0 OR MIT | Authors/Copyright: Lokathor | Source: https://github.com/Lokathor/bytemuck
+ - bytemuck_derive v1.12.1 [Win-x64-MSVC] | SPDX: Zlib OR Apache-2.0 OR MIT | Authors/Copyright: Lokathor | Source: https://github.com/Lokathor/bytemuck
+ - byteorder-lite v0.1.0 [Win-x64-MSVC] | SPDX: Unlicense OR MIT | Authors/Copyright: Crate contributors (byteorder-lite) | Source: https://github.com/image-rs/byteorder-lite
+ - bytes v1.12.1 [Lockfile-Multiplatform] | SPDX: MIT | Authors/Copyright: Carl Lerche, Sean McArthur | Source: https://github.com/tokio-rs/bytes
+ - bzip2 v0.6.1 [Win-x64-MSVC] | SPDX: MIT OR Apache-2.0 | Authors/Copyright: Crate contributors (bzip2) | Source: https://github.com/trifectatechfoundation/bzip2-rs
+ - calloop v0.13.0 [Lockfile-Multiplatform] | SPDX: MIT | Authors/Copyright: Elinor Berger | Source: https://github.com/Smithay/calloop
+ - calloop v0.14.5 [Lockfile-Multiplatform] | SPDX: MIT | Authors/Copyright: Elinor Berger | Source: https://github.com/Smithay/calloop
+ - calloop-wayland-source v0.3.0 [Lockfile-Multiplatform] | SPDX: MIT | Authors/Copyright: Kirill Chibisov | Source: https://github.com/smithay/calloop-wayland-source
+ - calloop-wayland-source v0.4.1 [Lockfile-Multiplatform] | SPDX: MIT | Authors/Copyright: Kirill Chibisov | Source: https://github.com/smithay/calloop-wayland-source
+ - cc v1.10.0 [Win-x64-MSVC] | SPDX: MIT OR Apache-2.0 | Authors/Copyright: Crate contributors (cc) | Source: https://github.com/rust-lang/cc-rs
+ - cfg_aliases v0.2.2 [Win-x64-MSVC] | SPDX: MIT | Authors/Copyright: Zicklag | Source: https://github.com/katharostech/cfg_aliases
+ - cfg-if v1.0.5 [Win-x64-MSVC] | SPDX: MIT OR Apache-2.0 | Authors/Copyright: Alex Crichton | Source: https://github.com/rust-lang/cfg-if
+ - cgl v0.3.2 [Lockfile-Multiplatform] | SPDX: MIT / Apache-2.0 | Authors/Copyright: The Servo Project Developers | Source: https://github.com/servo/cgl-rs
+ - chrono v0.4.45 [Win-x64-MSVC] | SPDX: MIT OR Apache-2.0 | Authors/Copyright: Crate contributors (chrono) | Source: https://github.com/chronotope/chrono
+ - cipher v0.5.2 [Win-x64-MSVC] | SPDX: MIT OR Apache-2.0 | Authors/Copyright: RustCrypto Developers | Source: https://github.com/RustCrypto/traits
+ - clipboard-win v5.4.3 [Win-x64-MSVC] | SPDX: BSL-1.0 | Authors/Copyright: Douman | Source: https://github.com/DoumanAsh/clipboard-win
+ - cmov v0.5.4 [Win-x64-MSVC] | SPDX: Apache-2.0 OR MIT | Authors/Copyright: RustCrypto Developers | Source: https://github.com/RustCrypto/utils
+ - codespan-reporting v0.13.1 [Win-x64-MSVC] | SPDX: Apache-2.0 | Authors/Copyright: Brendan Zabarauskas | Source: https://github.com/brendanzab/codespan
+ - color v0.3.3 [Win-x64-MSVC] | SPDX: Apache-2.0 OR MIT | Authors/Copyright: Crate contributors (color) | Source: https://github.com/linebender/color
+ - color_quant v1.1.0 [Win-x64-MSVC] | SPDX: MIT | Authors/Copyright: nwin | Source: https://github.com/image-rs/color_quant.git
+ - combine v4.6.9 [Lockfile-Multiplatform] | SPDX: MIT | Authors/Copyright: Markus Westerlind | Source: https://github.com/Marwes/combine
+ - concurrent-queue v2.5.0 [Lockfile-Multiplatform] | SPDX: Apache-2.0 OR MIT | Authors/Copyright: Stjepan Glavina, Taiki Endo, John Nunley | Source: https://github.com/smol-rs/concurrent-queue
+ - constant_time_eq v0.6.1 [Win-x64-MSVC] | SPDX: CC0-1.0 OR MIT-0 OR Apache-2.0 | Authors/Copyright: Cesar Eduardo Barros | Source: https://codeberg.org/cesarb/constant_time_eq
+ - const-oid v0.10.2 [Win-x64-MSVC] | SPDX: Apache-2.0 OR MIT | Authors/Copyright: RustCrypto Developers | Source: https://github.com/RustCrypto/formats
+ - core-foundation v0.9.4 [Lockfile-Multiplatform] | SPDX: MIT OR Apache-2.0 | Authors/Copyright: The Servo Project Developers | Source: https://github.com/servo/core-foundation-rs
+ - core-foundation-sys v0.8.7 [Lockfile-Multiplatform] | SPDX: MIT OR Apache-2.0 | Authors/Copyright: The Servo Project Developers | Source: https://github.com/servo/core-foundation-rs
+ - core-graphics v0.23.2 [Lockfile-Multiplatform] | SPDX: MIT OR Apache-2.0 | Authors/Copyright: The Servo Project Developers | Source: https://github.com/servo/core-foundation-rs
+ - core-graphics-types v0.1.3 [Lockfile-Multiplatform] | SPDX: MIT OR Apache-2.0 | Authors/Copyright: The Servo Project Developers | Source: https://github.com/servo/core-foundation-rs
+ - cpubits v0.1.1 [Win-x64-MSVC] | SPDX: MIT OR Apache-2.0 | Authors/Copyright: RustCrypto Developers | Source: https://github.com/RustCrypto/utils
+ - cpufeatures v0.3.1 [Win-x64-MSVC] | SPDX: MIT OR Apache-2.0 | Authors/Copyright: RustCrypto Developers | Source: https://github.com/RustCrypto/utils
+ - crc32fast v1.5.3 [Win-x64-MSVC] | SPDX: MIT OR Apache-2.0 | Authors/Copyright: Sam Rijs, Alex Crichton | Source: https://github.com/srijs/rust-crc32fast
+ - crossbeam-channel v0.5.17 [Win-x64-MSVC] | SPDX: MIT OR Apache-2.0 | Authors/Copyright: Crate contributors (crossbeam-channel) | Source: https://github.com/crossbeam-rs/crossbeam
+ - crossbeam-deque v0.8.8 [Win-x64-MSVC] | SPDX: MIT OR Apache-2.0 | Authors/Copyright: Crate contributors (crossbeam-deque) | Source: https://github.com/crossbeam-rs/crossbeam
+ - crossbeam-epoch v0.9.21 [Win-x64-MSVC] | SPDX: MIT OR Apache-2.0 | Authors/Copyright: Crate contributors (crossbeam-epoch) | Source: https://github.com/crossbeam-rs/crossbeam
+ - crossbeam-utils v0.8.23 [Win-x64-MSVC] | SPDX: MIT OR Apache-2.0 | Authors/Copyright: Crate contributors (crossbeam-utils) | Source: https://github.com/crossbeam-rs/crossbeam
+ - crunchy v0.2.4 [Lockfile-Multiplatform] | SPDX: MIT | Authors/Copyright: Eira Fransham | Source: https://github.com/eira-fransham/crunchy
+ - crypto-common v0.2.2 [Win-x64-MSVC] | SPDX: MIT OR Apache-2.0 | Authors/Copyright: RustCrypto Developers | Source: https://github.com/RustCrypto/traits
+ - ctutils v0.4.6 [Win-x64-MSVC] | SPDX: Apache-2.0 OR MIT | Authors/Copyright: RustCrypto Developers | Source: https://github.com/RustCrypto/utils
+ - cursor-icon v1.2.0 [Win-x64-MSVC] | SPDX: MIT OR Apache-2.0 OR Zlib | Authors/Copyright: Kirill Chibisov | Source: https://github.com/rust-windowing/cursor-icon
+ - deflate64 v0.1.12 [Win-x64-MSVC] | SPDX: MIT | Authors/Copyright: anatawa12 | Source: https://github.com/anatawa12/deflate64-rs
+ - deranged v0.5.9 [Win-x64-MSVC] | SPDX: MIT OR Apache-2.0 | Authors/Copyright: Jacob Pratt | Source: https://github.com/jhpratt/deranged
+ - digest v0.11.3 [Win-x64-MSVC] | SPDX: MIT OR Apache-2.0 | Authors/Copyright: RustCrypto Developers | Source: https://github.com/RustCrypto/traits
+ - dispatch v0.2.0 [Lockfile-Multiplatform] | SPDX: MIT | Authors/Copyright: Steven Sheldon | Source: http://github.com/SSheldon/rust-dispatch
+ - dispatch2 v0.3.1 [Lockfile-Multiplatform] | SPDX: Zlib OR Apache-2.0 OR MIT | Authors/Copyright: Mads Marquart, Mary | Source: https://github.com/madsmtm/objc2
+ - displaydoc v0.2.7 [Win-x64-MSVC] | SPDX: MIT OR Apache-2.0 | Authors/Copyright: Jane Lusby | Source: https://github.com/yaahc/displaydoc
+ - dlib v0.5.3 [Lockfile-Multiplatform] | SPDX: MIT | Authors/Copyright: Elinor Berger | Source: https://github.com/elinorbgr/dlib
+ - document-features v0.2.12 [Win-x64-MSVC] | SPDX: MIT OR Apache-2.0 | Authors/Copyright: Slint Developers | Source: https://github.com/slint-ui/document-features
+ - downcast-rs v1.2.1 [Lockfile-Multiplatform] | SPDX: MIT/Apache-2.0 | Authors/Copyright: Ashish Myles, Runji Wang | Source: https://github.com/marcianx/downcast-rs
+ - dpi v0.1.2 [Win-x64-MSVC] | SPDX: Apache-2.0 AND MIT | Authors/Copyright: Crate contributors (dpi) | Source: https://github.com/rust-windowing/winit
+ - ecolor v0.37.0 [Win-x64-MSVC] | SPDX: MIT OR Apache-2.0 | Authors/Copyright: Emil Ernerfeldt, Andreas Reich | Source: https://github.com/emilk/egui
+ - eframe v0.37.0 [Win-x64-MSVC] | SPDX: MIT OR Apache-2.0 | Authors/Copyright: Emil Ernerfeldt | Source: https://github.com/emilk/egui/tree/main/crates/eframe
+ - egui v0.37.0 [Win-x64-MSVC] | SPDX: MIT OR Apache-2.0 | Authors/Copyright: Emil Ernerfeldt | Source: https://github.com/emilk/egui
+ - egui_glow v0.37.0 [Lockfile-Multiplatform] | SPDX: MIT OR Apache-2.0 | Authors/Copyright: Emil Ernerfeldt | Source: https://github.com/emilk/egui/tree/main/crates/egui_glow
+ - egui_system_font_provider v0.37.0 [Win-x64-MSVC] | SPDX: MIT OR Apache-2.0 | Authors/Copyright: Emil Ernerfeldt | Source: https://github.com/emilk/egui/tree/main/crates/egui_system_font_provider
+ - egui-wgpu v0.37.0 [Win-x64-MSVC] | SPDX: MIT OR Apache-2.0 | Authors/Copyright: Nils Hasenbanck, embotech, Emil Ernerfeldt | Source: https://github.com/emilk/egui/tree/main/crates/egui-wgpu
+ - egui-winit v0.37.0 [Win-x64-MSVC] | SPDX: MIT OR Apache-2.0 | Authors/Copyright: Emil Ernerfeldt | Source: https://github.com/emilk/egui/tree/main/crates/egui-winit
+ - either v1.19.0 [Win-x64-MSVC] | SPDX: MIT OR Apache-2.0 | Authors/Copyright: Crate contributors (either) | Source: https://github.com/rayon-rs/either
+ - emath v0.37.0 [Win-x64-MSVC] | SPDX: MIT OR Apache-2.0 | Authors/Copyright: Emil Ernerfeldt | Source: https://github.com/emilk/egui/tree/main/crates/emath
+ - endi v1.1.1 [Lockfile-Multiplatform] | SPDX: MIT | Authors/Copyright: Zeeshan Ali Khan | Source: https://github.com/zeenix/endi
+ - enumflags2 v0.7.12 [Lockfile-Multiplatform] | SPDX: MIT OR Apache-2.0 | Authors/Copyright: maik klein, Maja Kądziołka | Source: https://github.com/meithecatte/enumflags2
+ - enumflags2_derive v0.7.12 [Lockfile-Multiplatform] | SPDX: MIT OR Apache-2.0 | Authors/Copyright: maik klein, Maja Kądziołka | Source: https://github.com/meithecatte/enumflags2
+ - epaint v0.37.0 [Win-x64-MSVC] | SPDX: MIT OR Apache-2.0 | Authors/Copyright: Emil Ernerfeldt | Source: https://github.com/emilk/egui/tree/main/crates/epaint
+ - epaint_default_fonts v0.37.0 [Win-x64-MSVC] | SPDX: (MIT OR Apache-2.0) AND OFL-1.1 AND Ubuntu-font-1.0 | Authors/Copyright: Emil Ernerfeldt | Source: https://github.com/emilk/egui/tree/main/crates/epaint_default_fonts
+ - equator v0.4.2 [Win-x64-MSVC] | SPDX: MIT | Authors/Copyright: sarah <> | Source: https://github.com/sarah-ek/equator/
+ - equator-macro v0.4.2 [Win-x64-MSVC] | SPDX: MIT | Authors/Copyright: sarah <> | Source: https://github.com/sarah-ek/equator/
+ - equivalent v1.0.3 [Win-x64-MSVC] | SPDX: Apache-2.0 OR MIT | Authors/Copyright: Crate contributors (equivalent) | Source: https://github.com/indexmap-rs/equivalent
+ - errno v0.3.14 [Lockfile-Multiplatform] | SPDX: MIT OR Apache-2.0 | Authors/Copyright: Chris Wong, Dan Gohman | Source: https://github.com/lambda-fairy/rust-errno
+ - error-code v3.4.0 [Win-x64-MSVC] | SPDX: BSL-1.0 | Authors/Copyright: Douman | Source: https://github.com/DoumanAsh/error-code
+ - euclid v0.22.14 [Win-x64-MSVC] | SPDX: MIT OR Apache-2.0 | Authors/Copyright: The Servo Project Developers | Source: https://github.com/servo/euclid
+ - event-listener v5.4.2 [Lockfile-Multiplatform] | SPDX: Apache-2.0 OR MIT | Authors/Copyright: Stjepan Glavina, John Nunley | Source: https://github.com/smol-rs/event-listener
+ - event-listener-strategy v0.5.4 [Lockfile-Multiplatform] | SPDX: Apache-2.0 OR MIT | Authors/Copyright: John Nunley | Source: https://github.com/smol-rs/event-listener-strategy
+ - exr v1.74.2 [Win-x64-MSVC] | SPDX: BSD-3-Clause | Authors/Copyright: johannesvollmer | Source: https://github.com/johannesvollmer/exrs
+ - fallible-iterator v0.3.0 [Win-x64-MSVC] | SPDX: MIT/Apache-2.0 | Authors/Copyright: Steven Fackler | Source: https://github.com/sfackler/rust-fallible-iterator
+ - fallible-streaming-iterator v0.1.9 [Win-x64-MSVC] | SPDX: MIT/Apache-2.0 | Authors/Copyright: Steven Fackler | Source: https://github.com/sfackler/fallible-streaming-iterator
+ - fastrand v2.5.0 [Lockfile-Multiplatform] | SPDX: Apache-2.0 OR MIT | Authors/Copyright: Stjepan Glavina | Source: https://github.com/smol-rs/fastrand
+ - fax v0.2.7 [Win-x64-MSVC] | SPDX: MIT | Authors/Copyright: Sebastian K | Source: https://github.com/pdf-rs/fax
+ - fdeflate v0.3.7 [Win-x64-MSVC] | SPDX: MIT OR Apache-2.0 | Authors/Copyright: The image-rs Developers | Source: https://github.com/image-rs/fdeflate
+ - fearless_simd v0.4.1 [Win-x64-MSVC] | SPDX: Apache-2.0 OR MIT | Authors/Copyright: Raph Levien | Source: https://github.com/linebender/fearless_simd
+ - find-msvc-tools v0.1.15 [Win-x64-MSVC] | SPDX: MIT OR Apache-2.0 | Authors/Copyright: Crate contributors (find-msvc-tools) | Source: https://github.com/rust-lang/cc-rs
+ - fixedbitset v0.5.7 [Lockfile-Multiplatform] | SPDX: MIT OR Apache-2.0 | Authors/Copyright: bluss | Source: https://github.com/petgraph/fixedbitset
+ - flate2 v1.1.10 [Win-x64-MSVC] | SPDX: MIT OR Apache-2.0 | Authors/Copyright: Alex Crichton, Josh Triplett | Source: https://github.com/rust-lang/flate2-rs
+ - foldhash v0.1.5 [Lockfile-Multiplatform] | SPDX: Zlib | Authors/Copyright: Orson Peters | Source: https://github.com/orlp/foldhash
+ - foldhash v0.2.0 [Win-x64-MSVC] | SPDX: Zlib | Authors/Copyright: Orson Peters | Source: https://github.com/orlp/foldhash
+ - fontique v0.11.1 [Win-x64-MSVC] | SPDX: Apache-2.0 OR MIT | Authors/Copyright: Crate contributors (fontique) | Source: https://github.com/linebender/parley
+ - font-types v0.12.7 [Win-x64-MSVC] | SPDX: MIT OR Apache-2.0 | Authors/Copyright: Crate contributors (font-types) | Source: https://github.com/googlefonts/fontations
+ - foreign-types v0.5.0 [Lockfile-Multiplatform] | SPDX: MIT/Apache-2.0 | Authors/Copyright: Steven Fackler | Source: https://github.com/sfackler/foreign-types
+ - foreign-types-macros v0.2.4 [Lockfile-Multiplatform] | SPDX: MIT/Apache-2.0 | Authors/Copyright: Steven Fackler | Source: https://github.com/sfackler/foreign-types
+ - foreign-types-shared v0.3.1 [Lockfile-Multiplatform] | SPDX: MIT/Apache-2.0 | Authors/Copyright: Steven Fackler | Source: https://github.com/sfackler/foreign-types
+ - form_urlencoded v1.2.2 [Win-x64-MSVC] | SPDX: MIT OR Apache-2.0 | Authors/Copyright: The rust-url developers | Source: https://github.com/servo/rust-url
+ - futures-core v0.3.34 [Lockfile-Multiplatform] | SPDX: MIT OR Apache-2.0 | Authors/Copyright: Crate contributors (futures-core) | Source: https://github.com/rust-lang/futures-rs
+ - futures-io v0.3.34 [Lockfile-Multiplatform] | SPDX: MIT OR Apache-2.0 | Authors/Copyright: Crate contributors (futures-io) | Source: https://github.com/rust-lang/futures-rs
+ - futures-lite v2.6.1 [Lockfile-Multiplatform] | SPDX: Apache-2.0 OR MIT | Authors/Copyright: Stjepan Glavina, Contributors to futures-rs | Source: https://github.com/smol-rs/futures-lite
+ - futures-macro v0.3.34 [Lockfile-Multiplatform] | SPDX: MIT OR Apache-2.0 | Authors/Copyright: Crate contributors (futures-macro) | Source: https://github.com/rust-lang/futures-rs
+ - futures-task v0.3.34 [Lockfile-Multiplatform] | SPDX: MIT OR Apache-2.0 | Authors/Copyright: Crate contributors (futures-task) | Source: https://github.com/rust-lang/futures-rs
+ - futures-util v0.3.34 [Lockfile-Multiplatform] | SPDX: MIT OR Apache-2.0 | Authors/Copyright: Crate contributors (futures-util) | Source: https://github.com/rust-lang/futures-rs
+ - gethostname v1.1.0 [Lockfile-Multiplatform] | SPDX: Apache-2.0 | Authors/Copyright: Sebastian Wiesner | Source: https://codeberg.org/swsnr/gethostname.rs.git
+ - getrandom v0.3.4 [Lockfile-Multiplatform] | SPDX: MIT OR Apache-2.0 | Authors/Copyright: The Rand Project Developers | Source: https://github.com/rust-random/getrandom
+ - getrandom v0.4.3 [Win-x64-MSVC] | SPDX: MIT OR Apache-2.0 | Authors/Copyright: The Rand Project Developers | Source: https://github.com/rust-random/getrandom
+ - gif v0.14.2 [Win-x64-MSVC] | SPDX: MIT OR Apache-2.0 | Authors/Copyright: The image-rs Developers | Source: https://github.com/image-rs/image-gif
+ - gl_generator v0.14.0 [Win-x64-MSVC] | SPDX: Apache-2.0 | Authors/Copyright: Brendan Zabarauskas, Corey Richardson, Arseny Kapoulkine | Source: https://github.com/brendanzab/gl-rs/
+ - glifo v0.3.0 [Win-x64-MSVC] | SPDX: Apache-2.0 OR MIT | Authors/Copyright: Crate contributors (glifo) | Source: https://github.com/linebender/vello
+ - glow v0.17.0 [Win-x64-MSVC] | SPDX: MIT OR Apache-2.0 OR Zlib | Authors/Copyright: Joshua Groves, Dzmitry Malyshau | Source: https://github.com/grovesNL/glow
+ - glutin v0.32.3 [Lockfile-Multiplatform] | SPDX: Apache-2.0 | Authors/Copyright: Kirill Chibisov | Source: https://github.com/rust-windowing/glutin
+ - glutin_egl_sys v0.7.1 [Lockfile-Multiplatform] | SPDX: Apache-2.0 | Authors/Copyright: Kirill Chibisov | Source: https://github.com/rust-windowing/glutin
+ - glutin_glx_sys v0.6.1 [Lockfile-Multiplatform] | SPDX: Apache-2.0 | Authors/Copyright: Kirill Chibisov | Source: https://github.com/rust-windowing/glutin
+ - glutin_wgl_sys v0.6.1 [Win-x64-MSVC] | SPDX: Apache-2.0 | Authors/Copyright: Kirill Chibisov | Source: https://github.com/rust-windowing/glutin
+ - glutin-winit v0.5.0 [Lockfile-Multiplatform] | SPDX: MIT | Authors/Copyright: Kirill Chibisov | Source: https://github.com/rust-windowing/glutin
+ - gpu-allocator v0.28.0 [Win-x64-MSVC] | SPDX: MIT OR Apache-2.0 | Authors/Copyright: Traverse Research | Source: https://github.com/Traverse-Research/gpu-allocator
+ - guillotiere v0.7.0 [Win-x64-MSVC] | SPDX: MIT/Apache-2.0 | Authors/Copyright: Nicolas Silva | Source: https://github.com/nical/guillotiere
+ - half v2.7.1 [Win-x64-MSVC] | SPDX: MIT OR Apache-2.0 | Authors/Copyright: Kathryn Long | Source: https://github.com/VoidStarKat/half-rs
+ - harfrust v0.12.0 [Win-x64-MSVC] | SPDX: MIT | Authors/Copyright: Crate contributors (harfrust) | Source: https://github.com/harfbuzz/harfrust
+ - hashbrown v0.15.5 [Lockfile-Multiplatform] | SPDX: MIT OR Apache-2.0 | Authors/Copyright: Amanieu d'Antras | Source: https://github.com/rust-lang/hashbrown
+ - hashbrown v0.16.1 [Win-x64-MSVC] | SPDX: MIT OR Apache-2.0 | Authors/Copyright: Amanieu d'Antras | Source: https://github.com/rust-lang/hashbrown
+ - hashbrown v0.17.1 [Win-x64-MSVC] | SPDX: MIT OR Apache-2.0 | Authors/Copyright: Crate contributors (hashbrown) | Source: https://github.com/rust-lang/hashbrown
+ - hashlink v0.12.2 [Win-x64-MSVC] | SPDX: MIT OR Apache-2.0 | Authors/Copyright: Crate contributors (hashlink) | Source: https://github.com/djc/hashlink
+ - hermit-abi v0.5.3 [Lockfile-Multiplatform] | SPDX: MIT OR Apache-2.0 | Authors/Copyright: Crate contributors (hermit-abi) | Source: https://github.com/hermit-os/hermit-rs
+ - hex v0.4.3 [Win-x64-MSVC] | SPDX: MIT OR Apache-2.0 | Authors/Copyright: KokaKiwi | Source: https://github.com/KokaKiwi/rust-hex
+ - hmac v0.13.0 [Win-x64-MSVC] | SPDX: MIT OR Apache-2.0 | Authors/Copyright: RustCrypto Developers | Source: https://github.com/RustCrypto/MACs
+ - hybrid-array v0.4.15 [Win-x64-MSVC] | SPDX: MIT OR Apache-2.0 | Authors/Copyright: RustCrypto Developers | Source: https://github.com/RustCrypto/hybrid-array
+ - iana-time-zone v0.1.65 [Lockfile-Multiplatform] | SPDX: MIT OR Apache-2.0 | Authors/Copyright: Andrew Straw, René Kijewski, Ryan Lopopolo | Source: https://github.com/strawlab/iana-time-zone
+ - iana-time-zone-haiku v0.1.2 [Lockfile-Multiplatform] | SPDX: MIT OR Apache-2.0 | Authors/Copyright: René Kijewski | Source: https://github.com/strawlab/iana-time-zone
+ - icu_collections v2.4.0 [Win-x64-MSVC] | SPDX: Unicode-3.0 | Authors/Copyright: The ICU4X Project Developers | Source: https://github.com/unicode-org/icu4x
+ - icu_locale_core v2.4.0 [Win-x64-MSVC] | SPDX: Unicode-3.0 | Authors/Copyright: The ICU4X Project Developers | Source: https://github.com/unicode-org/icu4x
+ - icu_normalizer v2.4.0 [Win-x64-MSVC] | SPDX: Unicode-3.0 | Authors/Copyright: The ICU4X Project Developers | Source: https://github.com/unicode-org/icu4x
+ - icu_normalizer_data v2.4.0 [Win-x64-MSVC] | SPDX: Unicode-3.0 | Authors/Copyright: The ICU4X Project Developers | Source: https://github.com/unicode-org/icu4x
+ - icu_properties v2.4.0 [Win-x64-MSVC] | SPDX: Unicode-3.0 | Authors/Copyright: The ICU4X Project Developers | Source: https://github.com/unicode-org/icu4x
+ - icu_properties_data v2.4.0 [Win-x64-MSVC] | SPDX: Unicode-3.0 | Authors/Copyright: The ICU4X Project Developers | Source: https://github.com/unicode-org/icu4x
+ - icu_provider v2.4.0 [Win-x64-MSVC] | SPDX: Unicode-3.0 | Authors/Copyright: The ICU4X Project Developers | Source: https://github.com/unicode-org/icu4x
+ - idna v1.1.0 [Win-x64-MSVC] | SPDX: MIT OR Apache-2.0 | Authors/Copyright: The rust-url developers | Source: https://github.com/servo/rust-url/
+ - idna_adapter v1.2.2 [Win-x64-MSVC] | SPDX: Apache-2.0 OR MIT | Authors/Copyright: The rust-url developers | Source: https://github.com/hsivonen/idna_adapter
+ - image v0.25.10 [Win-x64-MSVC] | SPDX: MIT OR Apache-2.0 | Authors/Copyright: The image-rs Developers | Source: https://github.com/image-rs/image
+ - image-webp v0.2.4 [Win-x64-MSVC] | SPDX: MIT OR Apache-2.0 | Authors/Copyright: Crate contributors (image-webp) | Source: https://github.com/image-rs/image-webp
+ - imgref v1.12.3 [Win-x64-MSVC] | SPDX: CC0-1.0 OR Apache-2.0 | Authors/Copyright: Kornel Lesiński | Source: https://github.com/kornelski/imgref
+ - indexmap v2.14.2 [Win-x64-MSVC] | SPDX: Apache-2.0 OR MIT | Authors/Copyright: Crate contributors (indexmap) | Source: https://github.com/indexmap-rs/indexmap
+ - inotify v0.11.5 [Lockfile-Multiplatform] | SPDX: ISC | Authors/Copyright: Crate contributors (inotify) | Source: https://github.com/hannobraun/inotify-rs
+ - inotify-sys v0.1.8 [Lockfile-Multiplatform] | SPDX: ISC | Authors/Copyright: Hanno Braun | Source: https://github.com/hannobraun/inotify-sys
+ - inout v0.2.5 [Win-x64-MSVC] | SPDX: MIT OR Apache-2.0 | Authors/Copyright: RustCrypto Developers | Source: https://github.com/RustCrypto/utils
+ - interpolate_name v0.2.4 [Lockfile-Multiplatform] | SPDX: MIT | Authors/Copyright: Luca Barbato | Source: https://github.com/lu-zero/interpolate_name
+ - itertools v0.14.0 [Win-x64-MSVC] | SPDX: MIT OR Apache-2.0 | Authors/Copyright: bluss | Source: https://github.com/rust-itertools/itertools
+ - itertools v0.15.0 [Win-x64-MSVC] | SPDX: MIT OR Apache-2.0 | Authors/Copyright: bluss | Source: https://github.com/rust-itertools/itertools
+ - itoa v1.0.18 [Win-x64-MSVC] | SPDX: MIT OR Apache-2.0 | Authors/Copyright: David Tolnay | Source: https://github.com/dtolnay/itoa
+ - jni v0.22.4 [Lockfile-Multiplatform] | SPDX: MIT OR Apache-2.0 | Authors/Copyright: jni team | Source: https://github.com/jni-rs/jni-rs
+ - jni-macros v0.22.4 [Lockfile-Multiplatform] | SPDX: MIT OR Apache-2.0 | Authors/Copyright: Crate contributors (jni-macros) | Source: https://github.com/jni-rs/jni-rs
+ - jni-sys v0.3.1 [Lockfile-Multiplatform] | SPDX: MIT OR Apache-2.0 | Authors/Copyright: Steven Fackler | Source: https://github.com/jni-rs/jni-sys
+ - jni-sys v0.4.1 [Lockfile-Multiplatform] | SPDX: MIT OR Apache-2.0 | Authors/Copyright: Steven Fackler, Robert Bragg | Source: https://github.com/jni-rs/jni-sys
+ - jni-sys-macros v0.4.1 [Lockfile-Multiplatform] | SPDX: MIT OR Apache-2.0 | Authors/Copyright: Robert Bragg | Source: https://github.com/jni-rs/jni-sys
+ - jobserver v0.1.35 [Win-x64-MSVC] | SPDX: MIT OR Apache-2.0 | Authors/Copyright: Alex Crichton | Source: https://github.com/rust-lang/jobserver-rs
+ - js-sys v0.3.106 [Lockfile-Multiplatform] | SPDX: MIT OR Apache-2.0 | Authors/Copyright: The wasm-bindgen Developers | Source: https://github.com/wasm-bindgen/wasm-bindgen/tree/master/crates/js-sys
+ - khronos_api v3.1.0 [Win-x64-MSVC] | SPDX: Apache-2.0 | Authors/Copyright: Brendan Zabarauskas, Corey Richardson, Arseny Kapoulkine, Pierre Krieger | Source: https://github.com/brendanzab/gl-rs/
+ - khronos-egl v6.0.0 [Win-x64-MSVC] | SPDX: MIT/Apache-2.0 | Authors/Copyright: Timothée Haudebourg, Sean Kerr | Source: https://github.com/timothee-haudebourg/khronos-egl
+ - kqueue v1.2.1 [Lockfile-Multiplatform] | SPDX: MIT | Authors/Copyright: William Orr | Source: https://gitlab.com/rust-kqueue/rust-kqueue
+ - kqueue-sys v1.1.2 [Lockfile-Multiplatform] | SPDX: MIT | Authors/Copyright: William Orr, Daniel (dmilith) Dettlaff | Source: https://gitlab.com/rust-kqueue/rust-kqueue-sys
+ - kurbo v0.13.1 [Win-x64-MSVC] | SPDX: Apache-2.0 OR MIT | Authors/Copyright: Crate contributors (kurbo) | Source: https://github.com/linebender/kurbo
+ - lebe v0.5.3 [Win-x64-MSVC] | SPDX: BSD-3-Clause | Authors/Copyright: johannesvollmer | Source: https://github.com/johannesvollmer/lebe
+ - libbz2-rs-sys v0.2.5 [Win-x64-MSVC] | SPDX: bzip2-1.0.6 | Authors/Copyright: Crate contributors (libbz2-rs-sys) | Source: https://github.com/trifectatechfoundation/libbzip2-rs
+ - libc v0.2.191 [Win-x64-MSVC] | SPDX: MIT OR Apache-2.0 | Authors/Copyright: Crate contributors (libc) | Source: https://github.com/rust-lang/libc
+ - libfuzzer-sys v0.4.13 [Lockfile-Multiplatform] | SPDX: (MIT OR Apache-2.0) AND NCSA | Authors/Copyright: The rust-fuzz Project Developers | Source: https://github.com/rust-fuzz/libfuzzer
+ - libloading v0.8.9 [Win-x64-MSVC] | SPDX: ISC | Authors/Copyright: Simonas Kazlauskas | Source: https://github.com/nagisa/rust_libloading/
+ - libm v0.2.16 [Win-x64-MSVC] | SPDX: MIT | Authors/Copyright: Alex Crichton, Amanieu d'Antras, Jorge Aparicio, Trevor Gross | Source: https://github.com/rust-lang/compiler-builtins
+ - libredox v0.1.25 [Lockfile-Multiplatform] | SPDX: MIT | Authors/Copyright: 4lDO2 | Source: https://gitlab.redox-os.org/redox-os/libredox.git
+ - libsqlite3-sys v0.39.1 [Win-x64-MSVC] | SPDX: MIT | Authors/Copyright: The rusqlite developers | Source: https://github.com/rusqlite/rusqlite
+ - linebender_resource_handle v0.1.1 [Win-x64-MSVC] | SPDX: Apache-2.0 OR MIT | Authors/Copyright: Crate contributors (linebender_resource_handle) | Source: https://github.com/linebender/raw_resource_handle
+ - linux-raw-sys v0.12.1 [Lockfile-Multiplatform] | SPDX: Apache-2.0 WITH LLVM-exception OR Apache-2.0 OR MIT | Authors/Copyright: Dan Gohman | Source: https://github.com/sunfishcode/linux-raw-sys
+ - linux-raw-sys v0.4.15 [Lockfile-Multiplatform] | SPDX: Apache-2.0 WITH LLVM-exception OR Apache-2.0 OR MIT | Authors/Copyright: Dan Gohman | Source: https://github.com/sunfishcode/linux-raw-sys
+ - litemap v0.8.3 [Win-x64-MSVC] | SPDX: Unicode-3.0 | Authors/Copyright: The ICU4X Project Developers | Source: https://github.com/unicode-org/icu4x
+ - litrs v1.0.1 [Win-x64-MSVC] | SPDX: MIT OR Apache-2.0 | Authors/Copyright: Lukas Kalbertodt | Source: https://github.com/LukasKalbertodt/litrs
+ - lock_api v0.4.14 [Win-x64-MSVC] | SPDX: MIT OR Apache-2.0 | Authors/Copyright: Amanieu d'Antras | Source: https://github.com/Amanieu/parking_lot
+ - lock_api v0.5.0 [Win-x64-MSVC] | SPDX: MIT OR Apache-2.0 | Authors/Copyright: Amanieu d'Antras | Source: https://github.com/Amanieu/parking_lot
+ - log v0.4.34 [Win-x64-MSVC] | SPDX: MIT OR Apache-2.0 | Authors/Copyright: The Rust Project Developers | Source: https://github.com/rust-lang/log
+ - loop9 v0.1.5 [Win-x64-MSVC] | SPDX: MIT | Authors/Copyright: Kornel | Source: https://gitlab.com/kornelski/loop9.git
+ - lzma-rust2 v0.23.0 [Win-x64-MSVC] | SPDX: Apache-2.0 | Authors/Copyright: Crate contributors (lzma-rust2) | Source: https://github.com/hasenbanck/lzma-rust2/
+ - maybe-rayon v0.1.1 [Win-x64-MSVC] | SPDX: MIT | Authors/Copyright: Crate contributors (maybe-rayon) | Source: https://github.com/shssoichiro/maybe-rayon
+ - md-5 v0.11.0 [Win-x64-MSVC] | SPDX: MIT OR Apache-2.0 | Authors/Copyright: RustCrypto Developers | Source: https://github.com/RustCrypto/hashes
+ - memchr v2.8.3 [Win-x64-MSVC] | SPDX: Unlicense OR MIT | Authors/Copyright: Andrew Gallant, bluss | Source: https://github.com/BurntSushi/memchr
+ - memmap2 v0.9.12 [Win-x64-MSVC] | SPDX: MIT OR Apache-2.0 | Authors/Copyright: Dan Burkert, Yevhenii Reizner, The Contributors | Source: https://github.com/RazrFalcon/memmap2-rs
+ - memoffset v0.9.1 [Lockfile-Multiplatform] | SPDX: MIT | Authors/Copyright: Gilad Naaman | Source: https://github.com/Gilnaa/memoffset
+ - miniz_oxide v0.8.9 [Win-x64-MSVC] | SPDX: MIT OR Zlib OR Apache-2.0 | Authors/Copyright: Frommi, oyvindln, Rich Geldreich richgel99@gmail.com | Source: https://github.com/Frommi/miniz_oxide/tree/master/miniz_oxide
+ - miniz_oxide v0.9.1 [Win-x64-MSVC] | SPDX: MIT OR Zlib OR Apache-2.0 | Authors/Copyright: Frommi, oyvindln, Rich Geldreich richgel99@gmail.com | Source: https://github.com/Frommi/miniz_oxide/tree/master/miniz_oxide
+ - mio v1.2.4 [Lockfile-Multiplatform] | SPDX: MIT | Authors/Copyright: Carl Lerche, Thomas de Zeeuw, Tokio Contributors | Source: https://github.com/tokio-rs/mio
+ - moxcms v0.8.1 [Win-x64-MSVC] | SPDX: BSD-3-Clause OR Apache-2.0 | Authors/Copyright: Radzivon Bartoshyk | Source: https://github.com/awxkee/moxcms.git
+ - naga v30.0.1 [Win-x64-MSVC] | SPDX: MIT OR Apache-2.0 | Authors/Copyright: gfx-rs developers | Source: https://github.com/gfx-rs/wgpu
+ - naga-types v30.0.1 [Win-x64-MSVC] | SPDX: MIT OR Apache-2.0 | Authors/Copyright: gfx-rs developers | Source: https://github.com/gfx-rs/wgpu
+ - ndk v0.9.0 [Lockfile-Multiplatform] | SPDX: MIT OR Apache-2.0 | Authors/Copyright: The Rust Mobile contributors | Source: https://github.com/rust-mobile/ndk
+ - ndk-context v0.1.1 [Lockfile-Multiplatform] | SPDX: MIT OR Apache-2.0 | Authors/Copyright: The Rust Windowing contributors | Source: https://github.com/rust-windowing/android-ndk-rs
+ - ndk-sys v0.6.0+11769913 [Lockfile-Multiplatform] | SPDX: MIT OR Apache-2.0 | Authors/Copyright: The Rust Windowing contributors | Source: https://github.com/rust-mobile/ndk
+ - new_debug_unreachable v1.0.6 [Win-x64-MSVC] | SPDX: MIT | Authors/Copyright: Matt Brubeck, Jonathan Reem | Source: https://github.com/mbrubeck/rust-debug-unreachable
+ - nix v0.31.3 [Lockfile-Multiplatform] | SPDX: MIT | Authors/Copyright: Crate contributors (nix) | Source: https://github.com/nix-rust/nix
+ - no_std_io2 v0.9.4 [Win-x64-MSVC] | SPDX: Apache-2.0 OR MIT | Authors/Copyright: Crate contributors (no_std_io2) | Source: https://github.com/wcampbell0x2a/no-std-io2
+ - nohash-hasher v0.2.0 [Win-x64-MSVC] | SPDX: Apache-2.0 OR MIT | Authors/Copyright: Parity Technologies | Source: https://github.com/paritytech/nohash-hasher
+ - nom v8.0.0 [Win-x64-MSVC] | SPDX: MIT | Authors/Copyright: contact@geoffroycouprie.com | Source: https://github.com/rust-bakery/nom
+ - noop_proc_macro v0.3.0 [Win-x64-MSVC] | SPDX: MIT | Authors/Copyright: Luca Barbato | Source: https://github.com/lu-zero/noop_proc_macro
+ - notify v8.2.1 [Win-x64-MSVC] | SPDX: CC0-1.0 | Authors/Copyright: Félix Saparelli, Daniel Faust, Aron Heinecke | Source: https://github.com/notify-rs/notify.git
+ - notify-types v2.1.0 [Win-x64-MSVC] | SPDX: MIT OR Apache-2.0 | Authors/Copyright: Daniel Faust | Source: https://github.com/notify-rs/notify.git
+ - num_enum v0.7.6 [Lockfile-Multiplatform] | SPDX: BSD-3-Clause OR MIT OR Apache-2.0 | Authors/Copyright: Daniel Wagner-Hall, Daniel Henry-Mantilla, Vincent Esche | Source: https://github.com/illicitonion/num_enum
+ - num_enum_derive v0.7.6 [Lockfile-Multiplatform] | SPDX: BSD-3-Clause OR MIT OR Apache-2.0 | Authors/Copyright: Daniel Wagner-Hall, Daniel Henry-Mantilla, Vincent Esche | Source: https://github.com/illicitonion/num_enum
+ - num-bigint v0.4.8 [Win-x64-MSVC] | SPDX: MIT OR Apache-2.0 | Authors/Copyright: The Rust Project Developers | Source: https://github.com/rust-num/num-bigint
+ - num-complex v0.4.6 [Win-x64-MSVC] | SPDX: MIT OR Apache-2.0 | Authors/Copyright: The Rust Project Developers | Source: https://github.com/rust-num/num-complex
+ - num-conv v0.2.2 [Win-x64-MSVC] | SPDX: MIT OR Apache-2.0 | Authors/Copyright: Jacob Pratt | Source: https://github.com/jhpratt/num-conv
+ - num-derive v0.4.2 [Win-x64-MSVC] | SPDX: MIT OR Apache-2.0 | Authors/Copyright: The Rust Project Developers | Source: https://github.com/rust-num/num-derive
+ - num-integer v0.1.47 [Win-x64-MSVC] | SPDX: MIT OR Apache-2.0 | Authors/Copyright: The Rust Project Developers | Source: https://github.com/rust-num/num-integer
+ - num-rational v0.4.2 [Win-x64-MSVC] | SPDX: MIT OR Apache-2.0 | Authors/Copyright: The Rust Project Developers | Source: https://github.com/rust-num/num-rational
+ - num-traits v0.2.19 [Win-x64-MSVC] | SPDX: MIT OR Apache-2.0 | Authors/Copyright: The Rust Project Developers | Source: https://github.com/rust-num/num-traits
+ - objc2 v0.5.3 [Lockfile-Multiplatform] | SPDX: MIT | Authors/Copyright: Steven Sheldon, Mads Marquart | Source: https://github.com/madsmtm/objc2
+ - objc2 v0.6.5 [Lockfile-Multiplatform] | SPDX: MIT | Authors/Copyright: Mads Marquart | Source: https://github.com/madsmtm/objc2
+ - objc2-app-kit v0.2.2 [Lockfile-Multiplatform] | SPDX: MIT | Authors/Copyright: Crate contributors (objc2-app-kit) | Source: https://github.com/madsmtm/objc2
+ - objc2-app-kit v0.3.2 [Lockfile-Multiplatform] | SPDX: Zlib OR Apache-2.0 OR MIT | Authors/Copyright: Crate contributors (objc2-app-kit) | Source: https://github.com/madsmtm/objc2
+ - objc2-cloud-kit v0.2.2 [Lockfile-Multiplatform] | SPDX: MIT | Authors/Copyright: Crate contributors (objc2-cloud-kit) | Source: https://github.com/madsmtm/objc2
+ - objc2-contacts v0.2.2 [Lockfile-Multiplatform] | SPDX: MIT | Authors/Copyright: Crate contributors (objc2-contacts) | Source: https://github.com/madsmtm/objc2
+ - objc2-core-data v0.2.2 [Lockfile-Multiplatform] | SPDX: MIT | Authors/Copyright: Crate contributors (objc2-core-data) | Source: https://github.com/madsmtm/objc2
+ - objc2-core-foundation v0.3.2 [Lockfile-Multiplatform] | SPDX: Zlib OR Apache-2.0 OR MIT | Authors/Copyright: Crate contributors (objc2-core-foundation) | Source: https://github.com/madsmtm/objc2
+ - objc2-core-graphics v0.3.2 [Lockfile-Multiplatform] | SPDX: Zlib OR Apache-2.0 OR MIT | Authors/Copyright: Crate contributors (objc2-core-graphics) | Source: https://github.com/madsmtm/objc2
+ - objc2-core-image v0.2.2 [Lockfile-Multiplatform] | SPDX: MIT | Authors/Copyright: Crate contributors (objc2-core-image) | Source: https://github.com/madsmtm/objc2
+ - objc2-core-location v0.2.2 [Lockfile-Multiplatform] | SPDX: MIT | Authors/Copyright: Crate contributors (objc2-core-location) | Source: https://github.com/madsmtm/objc2
+ - objc2-core-services v0.3.2 [Lockfile-Multiplatform] | SPDX: Zlib OR Apache-2.0 OR MIT | Authors/Copyright: Crate contributors (objc2-core-services) | Source: https://github.com/madsmtm/objc2
+ - objc2-core-text v0.3.2 [Lockfile-Multiplatform] | SPDX: Zlib OR Apache-2.0 OR MIT | Authors/Copyright: Crate contributors (objc2-core-text) | Source: https://github.com/madsmtm/objc2
+ - objc2-encode v4.1.0 [Lockfile-Multiplatform] | SPDX: MIT | Authors/Copyright: Mads Marquart | Source: https://github.com/madsmtm/objc2
+ - objc2-foundation v0.2.2 [Lockfile-Multiplatform] | SPDX: MIT | Authors/Copyright: Crate contributors (objc2-foundation) | Source: https://github.com/madsmtm/objc2
+ - objc2-foundation v0.3.2 [Lockfile-Multiplatform] | SPDX: MIT | Authors/Copyright: Crate contributors (objc2-foundation) | Source: https://github.com/madsmtm/objc2
+ - objc2-io-surface v0.3.2 [Lockfile-Multiplatform] | SPDX: Zlib OR Apache-2.0 OR MIT | Authors/Copyright: Crate contributors (objc2-io-surface) | Source: https://github.com/madsmtm/objc2
+ - objc2-link-presentation v0.2.2 [Lockfile-Multiplatform] | SPDX: MIT | Authors/Copyright: Crate contributors (objc2-link-presentation) | Source: https://github.com/madsmtm/objc2
+ - objc2-metal v0.2.2 [Lockfile-Multiplatform] | SPDX: MIT | Authors/Copyright: Crate contributors (objc2-metal) | Source: https://github.com/madsmtm/objc2
+ - objc2-metal v0.3.2 [Lockfile-Multiplatform] | SPDX: Zlib OR Apache-2.0 OR MIT | Authors/Copyright: Crate contributors (objc2-metal) | Source: https://github.com/madsmtm/objc2
+ - objc2-quartz-core v0.2.2 [Lockfile-Multiplatform] | SPDX: MIT | Authors/Copyright: Crate contributors (objc2-quartz-core) | Source: https://github.com/madsmtm/objc2
+ - objc2-quartz-core v0.3.2 [Lockfile-Multiplatform] | SPDX: Zlib OR Apache-2.0 OR MIT | Authors/Copyright: Crate contributors (objc2-quartz-core) | Source: https://github.com/madsmtm/objc2
+ - objc2-symbols v0.2.2 [Lockfile-Multiplatform] | SPDX: MIT | Authors/Copyright: Crate contributors (objc2-symbols) | Source: https://github.com/madsmtm/objc2
+ - objc2-ui-kit v0.2.2 [Lockfile-Multiplatform] | SPDX: MIT | Authors/Copyright: Crate contributors (objc2-ui-kit) | Source: https://github.com/madsmtm/objc2
+ - objc2-ui-kit v0.3.2 [Lockfile-Multiplatform] | SPDX: Zlib OR Apache-2.0 OR MIT | Authors/Copyright: Crate contributors (objc2-ui-kit) | Source: https://github.com/madsmtm/objc2
+ - objc2-uniform-type-identifiers v0.2.2 [Lockfile-Multiplatform] | SPDX: MIT | Authors/Copyright: Crate contributors (objc2-uniform-type-identifiers) | Source: https://github.com/madsmtm/objc2
+ - objc2-user-notifications v0.2.2 [Lockfile-Multiplatform] | SPDX: MIT | Authors/Copyright: Crate contributors (objc2-user-notifications) | Source: https://github.com/madsmtm/objc2
+ - objc-sys v0.3.5 [Lockfile-Multiplatform] | SPDX: MIT | Authors/Copyright: Mads Marquart | Source: https://github.com/madsmtm/objc2
+ - once_cell v1.21.4 [Win-x64-MSVC] | SPDX: MIT OR Apache-2.0 | Authors/Copyright: Aleksey Kladov | Source: https://github.com/matklad/once_cell
+ - orbclient v0.3.55 [Lockfile-Multiplatform] | SPDX: MIT | Authors/Copyright: Jeremy Soller | Source: https://gitlab.redox-os.org/redox-os/orbclient
+ - ordered-float v5.5.1 [Win-x64-MSVC] | SPDX: MIT | Authors/Copyright: Jonathan Reem, Matt Brubeck | Source: https://github.com/reem/rust-ordered-float
+ - ordered-stream v0.2.0 [Lockfile-Multiplatform] | SPDX: MIT OR Apache-2.0 | Authors/Copyright: Daniel De Graaf, Zeeshan Ali Khan | Source: https://github.com/danieldg/ordered-stream
+ - os_pipe v1.2.3 [Lockfile-Multiplatform] | SPDX: MIT | Authors/Copyright: Jack O'Connor | Source: https://github.com/oconnor663/os_pipe.rs
+ - owned_ttf_parser v0.25.1 [Lockfile-Multiplatform] | SPDX: Apache-2.0 | Authors/Copyright: Alex Butler | Source: https://github.com/alexheretic/owned-ttf-parser
+ - parking v2.2.1 [Lockfile-Multiplatform] | SPDX: Apache-2.0 OR MIT | Authors/Copyright: Stjepan Glavina, The Rust Project Developers | Source: https://github.com/smol-rs/parking
+ - parking_lot v0.12.5 [Win-x64-MSVC] | SPDX: MIT OR Apache-2.0 | Authors/Copyright: Amanieu d'Antras | Source: https://github.com/Amanieu/parking_lot
+ - parking_lot v0.13.0 [Win-x64-MSVC] | SPDX: MIT OR Apache-2.0 | Authors/Copyright: Amanieu d'Antras | Source: https://github.com/Amanieu/parking_lot
+ - parking_lot_core v0.10.0 [Win-x64-MSVC] | SPDX: MIT OR Apache-2.0 | Authors/Copyright: Amanieu d'Antras | Source: https://github.com/Amanieu/parking_lot
+ - parking_lot_core v0.9.12 [Win-x64-MSVC] | SPDX: MIT OR Apache-2.0 | Authors/Copyright: Amanieu d'Antras | Source: https://github.com/Amanieu/parking_lot
+ - parlance v0.1.1 [Win-x64-MSVC] | SPDX: Apache-2.0 OR MIT | Authors/Copyright: Crate contributors (parlance) | Source: https://github.com/linebender/parley
+ - paste v1.0.15 [Win-x64-MSVC] | SPDX: MIT OR Apache-2.0 | Authors/Copyright: David Tolnay | Source: https://github.com/dtolnay/paste
+ - pastey v0.1.1 [Win-x64-MSVC] | SPDX: MIT OR Apache-2.0 | Authors/Copyright: Aditya Kumar, David Tolnay | Source: https://github.com/as1100k/pastey
+ - pbkdf2 v0.13.0 [Win-x64-MSVC] | SPDX: MIT OR Apache-2.0 | Authors/Copyright: RustCrypto Developers | Source: https://github.com/RustCrypto/password-hashes
+ - peniko v0.6.1 [Win-x64-MSVC] | SPDX: Apache-2.0 OR MIT | Authors/Copyright: Crate contributors (peniko) | Source: https://github.com/linebender/peniko
+ - percent-encoding v2.3.2 [Win-x64-MSVC] | SPDX: MIT OR Apache-2.0 | Authors/Copyright: The rust-url developers | Source: https://github.com/servo/rust-url/
+ - petgraph v0.8.3 [Lockfile-Multiplatform] | SPDX: MIT OR Apache-2.0 | Authors/Copyright: bluss, mitchmindtree | Source: https://github.com/petgraph/petgraph
+ - phf v0.14.0 [Lockfile-Multiplatform] | SPDX: MIT | Authors/Copyright: Steven Fackler | Source: https://github.com/rust-phf/rust-phf
+ - phf_generator v0.14.0 [Lockfile-Multiplatform] | SPDX: MIT | Authors/Copyright: Steven Fackler | Source: https://github.com/rust-phf/rust-phf
+ - phf_macros v0.14.0 [Lockfile-Multiplatform] | SPDX: MIT | Authors/Copyright: Steven Fackler | Source: https://github.com/rust-phf/rust-phf
+ - phf_shared v0.14.0 [Lockfile-Multiplatform] | SPDX: MIT | Authors/Copyright: Steven Fackler | Source: https://github.com/rust-phf/rust-phf
+ - pin-project v1.1.13 [Lockfile-Multiplatform] | SPDX: Apache-2.0 OR MIT | Authors/Copyright: Crate contributors (pin-project) | Source: https://github.com/taiki-e/pin-project
+ - pin-project-internal v1.1.13 [Lockfile-Multiplatform] | SPDX: Apache-2.0 OR MIT | Authors/Copyright: Crate contributors (pin-project-internal) | Source: https://github.com/taiki-e/pin-project
+ - pin-project-lite v0.2.17 [Win-x64-MSVC] | SPDX: Apache-2.0 OR MIT | Authors/Copyright: Crate contributors (pin-project-lite) | Source: https://github.com/taiki-e/pin-project-lite
+ - piper v0.2.5 [Lockfile-Multiplatform] | SPDX: MIT OR Apache-2.0 | Authors/Copyright: Stjepan Glavina, John Nunley | Source: https://github.com/smol-rs/piper
+ - pkg-config v0.3.34 [Win-x64-MSVC] | SPDX: MIT OR Apache-2.0 | Authors/Copyright: Alex Crichton | Source: https://github.com/rust-lang/pkg-config-rs
+ - plain v0.2.3 [Lockfile-Multiplatform] | SPDX: MIT/Apache-2.0 | Authors/Copyright: jzr | Source: https://github.com/randomites/plain
+ - png v0.18.1 [Win-x64-MSVC] | SPDX: MIT OR Apache-2.0 | Authors/Copyright: The image-rs Developers | Source: https://github.com/image-rs/image-png
+ - polling v3.11.0 [Lockfile-Multiplatform] | SPDX: Apache-2.0 OR MIT | Authors/Copyright: Stjepan Glavina, John Nunley | Source: https://github.com/smol-rs/polling
+ - poll-promise v0.3.0 [Win-x64-MSVC] | SPDX: MIT OR Apache-2.0 | Authors/Copyright: Embark | Source: https://github.com/EmbarkStudios/poll-promise
+ - pollster v0.4.0 [Lockfile-Multiplatform] | SPDX: Apache-2.0/MIT | Authors/Copyright: Joshua Barretto | Source: https://github.com/zesterer/pollster
+ - pollster v1.0.1 [Win-x64-MSVC] | SPDX: Apache-2.0/MIT | Authors/Copyright: Joshua Barretto | Source: https://github.com/zesterer/pollster
+ - polycool v0.4.0 [Win-x64-MSVC] | SPDX: MIT OR Apache-2.0 | Authors/Copyright: Crate contributors (polycool) | Source: https://github.com/linebender/kurbo
+ - portable-atomic v1.15.0 [Lockfile-Multiplatform] | SPDX: Apache-2.0 OR MIT | Authors/Copyright: Crate contributors (portable-atomic) | Source: https://github.com/taiki-e/portable-atomic
+ - portable-atomic-util v0.2.8 [Lockfile-Multiplatform] | SPDX: Apache-2.0 OR MIT | Authors/Copyright: Crate contributors (portable-atomic-util) | Source: https://github.com/taiki-e/portable-atomic-util
+ - potential_utf v0.1.6 [Win-x64-MSVC] | SPDX: Unicode-3.0 | Authors/Copyright: The ICU4X Project Developers | Source: https://github.com/unicode-org/icu4x
+ - powerfmt v0.2.1 [Win-x64-MSVC] | SPDX: MIT OR Apache-2.0 | Authors/Copyright: Jacob Pratt | Source: https://github.com/jhpratt/powerfmt
+ - ppmd-rust v1.5.2 [Win-x64-MSVC] | SPDX: CC0-1.0 OR MIT-0 | Authors/Copyright: Crate contributors (ppmd-rust) | Source: https://github.com/hasenbanck/ppmd-rust
+ - ppv-lite86 v0.2.21 [Lockfile-Multiplatform] | SPDX: MIT OR Apache-2.0 | Authors/Copyright: The CryptoCorrosion Contributors | Source: https://github.com/cryptocorrosion/cryptocorrosion
+ - presser v0.3.1 [Win-x64-MSVC] | SPDX: MIT OR Apache-2.0 | Authors/Copyright: Embark, Gray Olson <gray@grayolson.com | Source: https://github.com/EmbarkStudios/presser
+ - proc-macro2 v1.0.107 [Win-x64-MSVC] | SPDX: MIT OR Apache-2.0 | Authors/Copyright: David Tolnay, Alex Crichton | Source: https://github.com/dtolnay/proc-macro2
+ - proc-macro-crate v3.5.0 [Lockfile-Multiplatform] | SPDX: MIT OR Apache-2.0 | Authors/Copyright: Bastian Köcher | Source: https://github.com/bkchr/proc-macro-crate
+ - profiling v1.0.18 [Win-x64-MSVC] | SPDX: MIT OR Apache-2.0 | Authors/Copyright: Philip Degarmo | Source: https://github.com/aclysma/profiling
+ - profiling-procmacros v1.0.18 [Win-x64-MSVC] | SPDX: MIT OR Apache-2.0 | Authors/Copyright: Philip Degarmo | Source: https://github.com/aclysma/profiling
+ - pulp v0.22.3 [Win-x64-MSVC] | SPDX: MIT | Authors/Copyright: sarah quiñones | Source: https://github.com/sarah-quinones/pulp/
+ - pulp-wasm-simd-flag v0.1.1 [Win-x64-MSVC] | SPDX: MIT | Authors/Copyright: sarah quiñones | Source: https://github.com/sarah-quinones/pulp/
+ - pxfm v0.1.30 [Win-x64-MSVC] | SPDX: BSD-3-Clause OR Apache-2.0 | Authors/Copyright: Radzivon Bartoshyk | Source: https://github.com/awxkee/pxfm
+ - qoi v0.4.1 [Win-x64-MSVC] | SPDX: MIT/Apache-2.0 | Authors/Copyright: Ivan Smirnov | Source: https://github.com/aldanor/qoi-rust
+ - quick-error v2.0.1 [Win-x64-MSVC] | SPDX: MIT/Apache-2.0 | Authors/Copyright: Paul Colomiets, Colin Kiegel | Source: http://github.com/tailhook/quick-error
+ - quick-xml v0.41.0 [Lockfile-Multiplatform] | SPDX: MIT | Authors/Copyright: Crate contributors (quick-xml) | Source: https://github.com/tafia/quick-xml
+ - quick-xml v0.42.0 [Win-x64-MSVC] | SPDX: MIT | Authors/Copyright: Crate contributors (quick-xml) | Source: https://github.com/tafia/quick-xml
+ - quote v1.0.47 [Win-x64-MSVC] | SPDX: MIT OR Apache-2.0 | Authors/Copyright: David Tolnay | Source: https://github.com/dtolnay/quote
+ - rand v0.9.5 [Lockfile-Multiplatform] | SPDX: MIT OR Apache-2.0 | Authors/Copyright: The Rand Project Developers, The Rust Project Developers | Source: https://github.com/rust-random/rand
+ - rand_chacha v0.9.0 [Lockfile-Multiplatform] | SPDX: MIT OR Apache-2.0 | Authors/Copyright: The Rand Project Developers, The Rust Project Developers, The CryptoCorrosion Cont... | Source: https://github.com/rust-random/rand
+ - rand_core v0.9.5 [Lockfile-Multiplatform] | SPDX: MIT OR Apache-2.0 | Authors/Copyright: The Rand Project Developers, The Rust Project Developers | Source: https://github.com/rust-random/rand
+ - range-alloc v0.1.5 [Win-x64-MSVC] | SPDX: MIT OR Apache-2.0 | Authors/Copyright: the gfx-rs Developers | Source: https://github.com/gfx-rs/range-alloc
+ - rav1e v0.8.1 [Win-x64-MSVC] | SPDX: BSD-2-Clause | Authors/Copyright: Thomas Daede | Source: https://github.com/xiph/rav1e/
+ - ravif v0.13.0 [Win-x64-MSVC] | SPDX: BSD-3-Clause | Authors/Copyright: Kornel Lesiński | Source: https://github.com/kornelski/cavif-rs
+ - raw-cpuid v11.6.0 [Win-x64-MSVC] | SPDX: MIT | Authors/Copyright: Gerd Zellweger | Source: https://github.com/gz/rust-cpuid
+ - raw-window-handle v0.6.2 [Win-x64-MSVC] | SPDX: MIT OR Apache-2.0 OR Zlib | Authors/Copyright: Osspial | Source: https://github.com/rust-windowing/raw-window-handle
+ - raw-window-metal v1.1.0 [Lockfile-Multiplatform] | SPDX: MIT OR Apache-2.0 | Authors/Copyright: Crate contributors (raw-window-metal) | Source: https://github.com/rust-windowing/raw-window-metal
+ - rayon v1.12.0 [Win-x64-MSVC] | SPDX: MIT OR Apache-2.0 | Authors/Copyright: Crate contributors (rayon) | Source: https://github.com/rayon-rs/rayon
+ - rayon-core v1.13.0 [Win-x64-MSVC] | SPDX: MIT OR Apache-2.0 | Authors/Copyright: Crate contributors (rayon-core) | Source: https://github.com/rayon-rs/rayon
+ - read-fonts v0.41.0 [Win-x64-MSVC] | SPDX: MIT OR Apache-2.0 | Authors/Copyright: Crate contributors (read-fonts) | Source: https://github.com/googlefonts/fontations
+ - reborrow v0.5.5 [Win-x64-MSVC] | SPDX: MIT | Authors/Copyright: sarah <> | Source: https://github.com/sarah-ek/reborrow/
+ - redox_syscall v0.4.1 [Lockfile-Multiplatform] | SPDX: MIT | Authors/Copyright: Jeremy Soller | Source: https://gitlab.redox-os.org/redox-os/syscall
+ - redox_syscall v0.5.18 [Lockfile-Multiplatform] | SPDX: MIT | Authors/Copyright: Jeremy Soller | Source: https://gitlab.redox-os.org/redox-os/syscall
+ - redox_syscall v0.9.5 [Lockfile-Multiplatform] | SPDX: MIT | Authors/Copyright: Jeremy Soller | Source: https://gitlab.redox-os.org/redox-os/kernel
+ - r-efi v5.3.0 [Lockfile-Multiplatform] | SPDX: MIT OR Apache-2.0 OR LGPL-2.1-or-later | Authors/Copyright: Crate contributors (r-efi) | Source: https://github.com/r-efi/r-efi
+ - r-efi v6.0.0 [Lockfile-Multiplatform] | SPDX: MIT OR Apache-2.0 OR LGPL-2.1-or-later | Authors/Copyright: Crate contributors (r-efi) | Source: https://github.com/r-efi/r-efi
+ - renderdoc-sys v1.1.0 [Win-x64-MSVC] | SPDX: MIT OR Apache-2.0 | Authors/Copyright: Eyal Kalderon | Source: https://github.com/ebkalderon/renderdoc-rs
+ - rfd v0.17.2 [Win-x64-MSVC] | SPDX: MIT | Authors/Copyright: Poly | Source: https://github.com/PolyMeilex/rfd
+ - rgb v0.8.53 [Win-x64-MSVC] | SPDX: MIT | Authors/Copyright: Kornel Lesiński, James Forster | Source: https://github.com/kornelski/rust-rgb
+ - roxmltree v0.21.2 [Lockfile-Multiplatform] | SPDX: MIT OR Apache-2.0 | Authors/Copyright: Yevhenii Reizner | Source: https://github.com/RazrFalcon/roxmltree
+ - rsqlite-vfs v0.2.0 [Lockfile-Multiplatform] | SPDX: MIT | Authors/Copyright: Crate contributors (rsqlite-vfs) | Source: https://github.com/Spxg/sqlite-wasm-rs
+ - rusqlite v0.41.0 [Win-x64-MSVC] | SPDX: MIT | Authors/Copyright: The rusqlite developers | Source: https://github.com/rusqlite/rusqlite
+ - rustc_version v0.4.1 [Lockfile-Multiplatform] | SPDX: MIT OR Apache-2.0 | Authors/Copyright: Crate contributors (rustc_version) | Source: https://github.com/djc/rustc-version-rs
+ - rustc-hash v1.1.0 [Win-x64-MSVC] | SPDX: Apache-2.0/MIT | Authors/Copyright: The Rust Project Developers | Source: https://github.com/rust-lang-nursery/rustc-hash
+ - rustc-hash v2.1.3 [Win-x64-MSVC] | SPDX: Apache-2.0 OR MIT | Authors/Copyright: The Rust Project Developers | Source: https://github.com/rust-lang/rustc-hash
+ - rustix v0.38.44 [Lockfile-Multiplatform] | SPDX: Apache-2.0 WITH LLVM-exception OR Apache-2.0 OR MIT | Authors/Copyright: Dan Gohman, Jakub Konka | Source: https://github.com/bytecodealliance/rustix
+ - rustix v1.1.5 [Lockfile-Multiplatform] | SPDX: Apache-2.0 WITH LLVM-exception OR Apache-2.0 OR MIT | Authors/Copyright: Dan Gohman, Jakub Konka | Source: https://github.com/bytecodealliance/rustix
+ - rustversion v1.0.23 [Win-x64-MSVC] | SPDX: MIT OR Apache-2.0 | Authors/Copyright: David Tolnay | Source: https://github.com/dtolnay/rustversion
+ - same-file v1.0.6 [Win-x64-MSVC] | SPDX: Unlicense/MIT | Authors/Copyright: Andrew Gallant | Source: https://github.com/BurntSushi/same-file
+ - scoped-tls v1.0.1 [Lockfile-Multiplatform] | SPDX: MIT/Apache-2.0 | Authors/Copyright: Alex Crichton | Source: https://github.com/alexcrichton/scoped-tls
+ - scopeguard v1.2.0 [Win-x64-MSVC] | SPDX: MIT OR Apache-2.0 | Authors/Copyright: bluss | Source: https://github.com/bluss/scopeguard
+ - sctk-adwaita v0.10.1 [Lockfile-Multiplatform] | SPDX: MIT | Authors/Copyright: Poly | Source: https://github.com/PolyMeilex/sctk-adwaita
+ - self_cell v1.3.0 [Win-x64-MSVC] | SPDX: Apache-2.0 OR GPL-2.0-only | Authors/Copyright: Lukas Bergdoll | Source: https://github.com/Voultapher/self_cell
+ - semver v1.0.28 [Lockfile-Multiplatform] | SPDX: MIT OR Apache-2.0 | Authors/Copyright: David Tolnay | Source: https://github.com/dtolnay/semver
+ - send_wrapper v0.6.0 [Lockfile-Multiplatform] | SPDX: MIT/Apache-2.0 | Authors/Copyright: Thomas Keh | Source: https://github.com/thk1/send_wrapper
+ - serde v1.0.229 [Win-x64-MSVC] | SPDX: MIT OR Apache-2.0 | Authors/Copyright: Erick Tryzelaar, David Tolnay | Source: https://github.com/serde-rs/serde
+ - serde_core v1.0.229 [Win-x64-MSVC] | SPDX: MIT OR Apache-2.0 | Authors/Copyright: Erick Tryzelaar, David Tolnay | Source: https://github.com/serde-rs/serde
+ - serde_derive v1.0.229 [Win-x64-MSVC] | SPDX: MIT OR Apache-2.0 | Authors/Copyright: Erick Tryzelaar, David Tolnay | Source: https://github.com/serde-rs/serde
+ - serde_json v1.0.154 [Win-x64-MSVC] | SPDX: MIT OR Apache-2.0 | Authors/Copyright: Crate contributors (serde_json) | Source: https://github.com/serde-rs/json
+ - serde_repr v0.1.21 [Lockfile-Multiplatform] | SPDX: MIT OR Apache-2.0 | Authors/Copyright: David Tolnay | Source: https://github.com/dtolnay/serde-repr
+ - sha1 v0.11.0 [Win-x64-MSVC] | SPDX: MIT OR Apache-2.0 | Authors/Copyright: RustCrypto Developers | Source: https://github.com/RustCrypto/hashes
+ - sha2 v0.11.1 [Win-x64-MSVC] | SPDX: MIT OR Apache-2.0 | Authors/Copyright: RustCrypto Developers | Source: https://github.com/RustCrypto/hashes
+ - shlex v2.0.1 [Win-x64-MSVC] | SPDX: MIT OR Apache-2.0 | Authors/Copyright: comex, Fenhl, Adrian Taylor, Alex Touchet, Daniel Parks, Garrett Berg | Source: https://github.com/comex/rust-shlex
+ - signal-hook-registry v1.4.8 [Lockfile-Multiplatform] | SPDX: MIT OR Apache-2.0 | Authors/Copyright: Michal 'vorner' Vaner, Masaki Hara | Source: https://github.com/vorner/signal-hook
+ - simd_cesu8 v1.2.0 [Lockfile-Multiplatform] | SPDX: Apache-2.0 OR MIT | Authors/Copyright: Sean C. Roach | Source: https://github.com/seancroach/simd_cesu8
+ - simd_helpers v0.1.0 [Win-x64-MSVC] | SPDX: MIT | Authors/Copyright: Luca Barbato | Source: https://github.com/lu-zero/simd_helpers
+ - simd-adler32 v0.3.10 [Win-x64-MSVC] | SPDX: MIT | Authors/Copyright: Marvin Countryman | Source: https://github.com/mcountryman/simd-adler32
+ - simdutf8 v0.1.5 [Lockfile-Multiplatform] | SPDX: MIT OR Apache-2.0 | Authors/Copyright: Hans Kratz | Source: https://github.com/rusticstuff/simdutf8
+ - siphasher v1.0.4 [Lockfile-Multiplatform] | SPDX: MIT OR Apache-2.0 | Authors/Copyright: Frank Denis | Source: https://github.com/jedisct1/rust-siphash
+ - skrifa v0.44.0 [Win-x64-MSVC] | SPDX: MIT OR Apache-2.0 | Authors/Copyright: Crate contributors (skrifa) | Source: https://github.com/googlefonts/fontations
+ - slab v0.4.12 [Lockfile-Multiplatform] | SPDX: MIT | Authors/Copyright: Carl Lerche | Source: https://github.com/tokio-rs/slab
+ - slotmap v1.1.1 [Lockfile-Multiplatform] | SPDX: Zlib | Authors/Copyright: Orson Peters | Source: https://github.com/orlp/slotmap
+ - smallvec v1.16.4 [Win-x64-MSVC] | SPDX: MIT OR Apache-2.0 | Authors/Copyright: The Servo Project Developers | Source: https://github.com/servo/rust-smallvec
+ - smithay-client-toolkit v0.19.2 [Lockfile-Multiplatform] | SPDX: MIT | Authors/Copyright: Elinor Berger, i509VCB, Ashley Wulber | Source: https://github.com/smithay/client-toolkit
+ - smithay-client-toolkit v0.20.0 [Lockfile-Multiplatform] | SPDX: MIT | Authors/Copyright: Elinor Berger, i509VCB, Ashley Wulber | Source: https://github.com/smithay/client-toolkit
+ - smithay-clipboard v0.7.3 [Lockfile-Multiplatform] | SPDX: MIT | Authors/Copyright: Kirill Chibisov, Elinor Berger | Source: https://github.com/smithay/smithay-clipboard
+ - smol_str v0.2.2 [Win-x64-MSVC] | SPDX: MIT OR Apache-2.0 | Authors/Copyright: Aleksey Kladov | Source: https://github.com/rust-analyzer/smol_str
+ - spirv v0.4.0+sdk-1.4.341.0 [Win-x64-MSVC] | SPDX: Apache-2.0 | Authors/Copyright: Lei Zhang | Source: https://github.com/gfx-rs/rspirv
+ - sqlite-wasm-rs v0.6.2 [Lockfile-Multiplatform] | SPDX: MIT | Authors/Copyright: Spxg | Source: https://github.com/Spxg/sqlite-wasm-rs
+ - stable_deref_trait v1.2.1 [Win-x64-MSVC] | SPDX: MIT OR Apache-2.0 | Authors/Copyright: Robert Grosse | Source: https://github.com/storyyeller/stable_deref_trait
+ - static_assertions v1.1.0 [Win-x64-MSVC] | SPDX: MIT OR Apache-2.0 | Authors/Copyright: Nikolai Vazquez | Source: https://github.com/nvzqz/static-assertions-rs
+ - strict-num v0.1.1 [Lockfile-Multiplatform] | SPDX: MIT | Authors/Copyright: Yevhenii Reizner | Source: https://github.com/RazrFalcon/strict-num
+ - syn v2.0.119 [Win-x64-MSVC] | SPDX: MIT OR Apache-2.0 | Authors/Copyright: David Tolnay | Source: https://github.com/dtolnay/syn
+ - syn v3.0.9 [Win-x64-MSVC] | SPDX: MIT OR Apache-2.0 | Authors/Copyright: David Tolnay | Source: https://github.com/dtolnay/syn
+ - synstructure v0.14.0 [Win-x64-MSVC] | SPDX: MIT | Authors/Copyright: Nika Layzell | Source: https://github.com/mystor/synstructure
+ - sys-locale v0.3.2 [Win-x64-MSVC] | SPDX: MIT OR Apache-2.0 | Authors/Copyright: 1Password | Source: https://github.com/1Password/sys-locale
+ - tempfile v3.27.0 [Lockfile-Multiplatform] | SPDX: MIT OR Apache-2.0 | Authors/Copyright: Steven Allen, The Rust Project Developers, Ashley Mannix, Jason White | Source: https://github.com/Stebalien/tempfile
+ - termcolor v1.4.1 [Lockfile-Multiplatform] | SPDX: Unlicense OR MIT | Authors/Copyright: Andrew Gallant | Source: https://github.com/BurntSushi/termcolor
+ - thiserror v1.0.69 [Lockfile-Multiplatform] | SPDX: MIT OR Apache-2.0 | Authors/Copyright: David Tolnay | Source: https://github.com/dtolnay/thiserror
+ - thiserror v2.0.21 [Win-x64-MSVC] | SPDX: MIT OR Apache-2.0 | Authors/Copyright: David Tolnay | Source: https://github.com/dtolnay/thiserror
+ - thiserror-impl v1.0.69 [Lockfile-Multiplatform] | SPDX: MIT OR Apache-2.0 | Authors/Copyright: David Tolnay | Source: https://github.com/dtolnay/thiserror
+ - thiserror-impl v2.0.21 [Win-x64-MSVC] | SPDX: MIT OR Apache-2.0 | Authors/Copyright: David Tolnay | Source: https://github.com/dtolnay/thiserror
+ - tiff v0.11.3 [Win-x64-MSVC] | SPDX: MIT | Authors/Copyright: The image-rs Developers | Source: https://github.com/image-rs/image-tiff
+ - time v0.3.55 [Win-x64-MSVC] | SPDX: MIT OR Apache-2.0 | Authors/Copyright: Jacob Pratt, Time contributors | Source: https://github.com/time-rs/time
+ - time-core v0.1.9 [Win-x64-MSVC] | SPDX: MIT OR Apache-2.0 | Authors/Copyright: Jacob Pratt, Time contributors | Source: https://github.com/time-rs/time
+ - tiny-skia v0.11.4 [Lockfile-Multiplatform] | SPDX: BSD-3-Clause | Authors/Copyright: Yevhenii Reizner | Source: https://github.com/RazrFalcon/tiny-skia
+ - tiny-skia-path v0.11.4 [Lockfile-Multiplatform] | SPDX: BSD-3-Clause | Authors/Copyright: Yevhenii Reizner | Source: https://github.com/RazrFalcon/tiny-skia/tree/master/path
+ - tinystr v0.8.5 [Win-x64-MSVC] | SPDX: Unicode-3.0 | Authors/Copyright: The ICU4X Project Developers | Source: https://github.com/unicode-org/icu4x
+ - tokio v1.54.1 [Lockfile-Multiplatform] | SPDX: MIT | Authors/Copyright: Tokio Contributors | Source: https://github.com/tokio-rs/tokio
+ - toml v0.5.11 [Win-x64-MSVC] | SPDX: MIT/Apache-2.0 | Authors/Copyright: Alex Crichton | Source: https://github.com/toml-rs/toml
+ - toml_datetime v1.1.2+spec-1.1.0 [Lockfile-Multiplatform] | SPDX: MIT OR Apache-2.0 | Authors/Copyright: Crate contributors (toml_datetime) | Source: https://github.com/toml-rs/toml
+ - toml_edit v0.25.17+spec-1.1.0 [Lockfile-Multiplatform] | SPDX: MIT OR Apache-2.0 | Authors/Copyright: Crate contributors (toml_edit) | Source: https://github.com/toml-rs/toml
+ - toml_parser v1.1.5+spec-1.1.0 [Lockfile-Multiplatform] | SPDX: MIT OR Apache-2.0 | Authors/Copyright: Crate contributors (toml_parser) | Source: https://github.com/toml-rs/toml
+ - tracing v0.1.44 [Win-x64-MSVC] | SPDX: MIT | Authors/Copyright: Eliza Weisman, Tokio Contributors | Source: https://github.com/tokio-rs/tracing
+ - tracing-attributes v0.1.31 [Lockfile-Multiplatform] | SPDX: MIT | Authors/Copyright: Tokio Contributors, Eliza Weisman, David Barsky | Source: https://github.com/tokio-rs/tracing
+ - tracing-core v0.1.36 [Win-x64-MSVC] | SPDX: MIT | Authors/Copyright: Tokio Contributors | Source: https://github.com/tokio-rs/tracing
+ - tree_magic_mini v3.2.2 [Lockfile-Multiplatform] | SPDX: MIT | Authors/Copyright: Matt Brubeck, Allison Hancock | Source: https://github.com/mbrubeck/tree_magic/
+ - ttf-parser v0.25.1 [Lockfile-Multiplatform] | SPDX: MIT OR Apache-2.0 | Authors/Copyright: Caleb Maclennan, Laurenz Stampfl, Yevhenii Reizner, خالد حسني (Khaled Hosny) | Source: https://github.com/harfbuzz/ttf-parser
+ - typed-path v0.13.0 [Win-x64-MSVC] | SPDX: MIT OR Apache-2.0 | Authors/Copyright: Chip Senkbeil | Source: https://github.com/chipsenkbeil/typed-path
+ - type-map v0.5.1 [Win-x64-MSVC] | SPDX: MIT/Apache-2.0 | Authors/Copyright: Jacob Brown | Source: https://github.com/kardeiz/type-map
+ - typenum v1.20.1 [Win-x64-MSVC] | SPDX: MIT OR Apache-2.0 | Authors/Copyright: Crate contributors (typenum) | Source: https://github.com/paholg/typenum
+ - uds_windows v1.2.1 [Lockfile-Multiplatform] | SPDX: MIT | Authors/Copyright: Azure IoT Edge Devs, Harald Hoyer | Source: https://github.com/haraldh/rust_uds_windows
+ - unicode-general-category v1.1.0 [Win-x64-MSVC] | SPDX: Apache-2.0 | Authors/Copyright: YesLogic Pty. Ltd. | Source: https://github.com/yeslogic/unicode-general-category
+ - unicode-ident v1.0.27 [Win-x64-MSVC] | SPDX: (MIT OR Apache-2.0) AND Unicode-3.0 | Authors/Copyright: David Tolnay | Source: https://github.com/dtolnay/unicode-ident
+ - unicode-properties v0.1.4 [Win-x64-MSVC] | SPDX: MIT/Apache-2.0 | Authors/Copyright: Charles Lew, Manish Goregaokar | Source: https://github.com/unicode-rs/unicode-properties
+ - unicode-script v0.5.8 [Win-x64-MSVC] | SPDX: MIT OR Apache-2.0 | Authors/Copyright: Manish Goregaokar | Source: https://github.com/unicode-rs/unicode-script
+ - unicode-segmentation v1.13.3 [Win-x64-MSVC] | SPDX: MIT OR Apache-2.0 | Authors/Copyright: kwantam, Manish Goregaokar | Source: https://github.com/unicode-rs/unicode-segmentation
+ - unicode-width v0.2.2 [Win-x64-MSVC] | SPDX: MIT OR Apache-2.0 | Authors/Copyright: kwantam, Manish Goregaokar | Source: https://github.com/unicode-rs/unicode-width
+ - url v2.5.8 [Win-x64-MSVC] | SPDX: MIT OR Apache-2.0 | Authors/Copyright: The rust-url developers | Source: https://github.com/servo/rust-url
+ - utf8_iter v1.0.4 [Win-x64-MSVC] | SPDX: Apache-2.0 OR MIT | Authors/Copyright: Henri Sivonen | Source: https://github.com/hsivonen/utf8_iter
+ - uuid v1.29.0 [Win-x64-MSVC] | SPDX: Apache-2.0 OR MIT | Authors/Copyright: Ashley Mannix, Dylan DPC, Hunar Roop Kahlon | Source: https://github.com/uuid-rs/uuid
+ - v_frame v0.3.9 [Win-x64-MSVC] | SPDX: BSD-2-Clause | Authors/Copyright: Luca Barbato | Source: https://github.com/rust-av/v_frame
+ - vcpkg v0.2.15 [Win-x64-MSVC] | SPDX: MIT/Apache-2.0 | Authors/Copyright: Jim McGrath | Source: https://github.com/mcgoo/vcpkg-rs
+ - vello_common v0.2.0 [Win-x64-MSVC] | SPDX: Apache-2.0 OR MIT | Authors/Copyright: Crate contributors (vello_common) | Source: https://github.com/linebender/vello
+ - vello_cpu v0.2.0 [Win-x64-MSVC] | SPDX: Apache-2.0 OR MIT | Authors/Copyright: Crate contributors (vello_cpu) | Source: https://github.com/linebender/vello
+ - version_check v0.9.5 [Win-x64-MSVC] | SPDX: MIT/Apache-2.0 | Authors/Copyright: Sergio Benitez | Source: https://github.com/SergioBenitez/version_check
+ - walkdir v2.5.0 [Win-x64-MSVC] | SPDX: Unlicense/MIT | Authors/Copyright: Andrew Gallant | Source: https://github.com/BurntSushi/walkdir
+ - wasi v0.11.1+wasi-snapshot-preview1 [Lockfile-Multiplatform] | SPDX: Apache-2.0 WITH LLVM-exception OR Apache-2.0 OR MIT | Authors/Copyright: The Cranelift Project Developers | Source: https://github.com/bytecodealliance/wasi
+ - wasip2 v1.0.4+wasi-0.2.12 [Lockfile-Multiplatform] | SPDX: Apache-2.0 WITH LLVM-exception OR Apache-2.0 OR MIT | Authors/Copyright: Crate contributors (wasip2) | Source: https://github.com/bytecodealliance/wasi-rs
+ - wasm-bindgen v0.2.129 [Lockfile-Multiplatform] | SPDX: MIT OR Apache-2.0 | Authors/Copyright: The wasm-bindgen Developers | Source: https://github.com/wasm-bindgen/wasm-bindgen
+ - wasm-bindgen-futures v0.4.79 [Lockfile-Multiplatform] | SPDX: MIT OR Apache-2.0 | Authors/Copyright: The wasm-bindgen Developers | Source: https://github.com/wasm-bindgen/wasm-bindgen/tree/master/crates/futures
+ - wasm-bindgen-macro v0.2.129 [Lockfile-Multiplatform] | SPDX: MIT OR Apache-2.0 | Authors/Copyright: The wasm-bindgen Developers | Source: https://github.com/wasm-bindgen/wasm-bindgen/tree/master/crates/macro
+ - wasm-bindgen-macro-support v0.2.129 [Lockfile-Multiplatform] | SPDX: MIT OR Apache-2.0 | Authors/Copyright: The wasm-bindgen Developers | Source: https://github.com/wasm-bindgen/wasm-bindgen/tree/main/crates/macro-support
+ - wasm-bindgen-shared v0.2.129 [Lockfile-Multiplatform] | SPDX: MIT OR Apache-2.0 | Authors/Copyright: The wasm-bindgen Developers | Source: https://github.com/wasm-bindgen/wasm-bindgen/tree/master/crates/shared
+ - wayland-backend v0.3.17 [Lockfile-Multiplatform] | SPDX: MIT | Authors/Copyright: Elinor Berger | Source: https://github.com/smithay/wayland-rs
+ - wayland-client v0.31.15 [Lockfile-Multiplatform] | SPDX: MIT | Authors/Copyright: Elinor Berger | Source: https://github.com/smithay/wayland-rs
+ - wayland-csd-frame v0.3.0 [Lockfile-Multiplatform] | SPDX: MIT | Authors/Copyright: Kirill Chibisov | Source: https://github.com/rust-windowing/wayland-csd-frame
+ - wayland-cursor v0.31.14 [Lockfile-Multiplatform] | SPDX: MIT | Authors/Copyright: Elinor Berger | Source: https://github.com/smithay/wayland-rs
+ - wayland-protocols v0.32.13 [Lockfile-Multiplatform] | SPDX: MIT | Authors/Copyright: Elinor Berger | Source: https://github.com/smithay/wayland-rs
+ - wayland-protocols-experimental v20250721.0.1 [Lockfile-Multiplatform] | SPDX: MIT | Authors/Copyright: Elinor Berger | Source: https://github.com/smithay/wayland-rs
+ - wayland-protocols-misc v0.3.12 [Lockfile-Multiplatform] | SPDX: MIT | Authors/Copyright: Elinor Berger | Source: https://github.com/smithay/wayland-rs
+ - wayland-protocols-plasma v0.3.12 [Lockfile-Multiplatform] | SPDX: MIT | Authors/Copyright: Elinor Berger | Source: https://github.com/smithay/wayland-rs
+ - wayland-protocols-wlr v0.3.12 [Lockfile-Multiplatform] | SPDX: MIT | Authors/Copyright: Elinor Berger | Source: https://github.com/smithay/wayland-rs
+ - wayland-scanner v0.31.11 [Lockfile-Multiplatform] | SPDX: MIT | Authors/Copyright: Elinor Berger | Source: https://github.com/smithay/wayland-rs
+ - wayland-sys v0.31.11 [Lockfile-Multiplatform] | SPDX: MIT | Authors/Copyright: Elinor Berger | Source: https://github.com/smithay/wayland-rs
+ - webbrowser v1.2.5 [Win-x64-MSVC] | SPDX: MIT OR Apache-2.0 | Authors/Copyright: Amod Malviya @amodm | Source: https://github.com/amodm/webbrowser-rs
+ - web-sys v0.3.106 [Lockfile-Multiplatform] | SPDX: MIT OR Apache-2.0 | Authors/Copyright: The wasm-bindgen Developers | Source: https://github.com/wasm-bindgen/wasm-bindgen/tree/master/crates/web-sys
+ - web-time v1.1.0 [Win-x64-MSVC] | SPDX: MIT OR Apache-2.0 | Authors/Copyright: Crate contributors (web-time) | Source: https://github.com/daxpedda/web-time
+ - weezl v0.1.12 [Win-x64-MSVC] | SPDX: MIT OR Apache-2.0 | Authors/Copyright: The image-rs Developers | Source: https://github.com/image-rs/weezl
+ - wgpu v30.0.1 [Win-x64-MSVC] | SPDX: MIT OR Apache-2.0 | Authors/Copyright: gfx-rs developers | Source: https://github.com/gfx-rs/wgpu
+ - wgpu-core v30.0.1 [Win-x64-MSVC] | SPDX: MIT OR Apache-2.0 | Authors/Copyright: gfx-rs developers | Source: https://github.com/gfx-rs/wgpu
+ - wgpu-core-deps-apple v30.0.1 [Lockfile-Multiplatform] | SPDX: MIT OR Apache-2.0 | Authors/Copyright: gfx-rs developers | Source: https://github.com/gfx-rs/wgpu
+ - wgpu-core-deps-emscripten v30.0.1 [Lockfile-Multiplatform] | SPDX: MIT OR Apache-2.0 | Authors/Copyright: gfx-rs developers | Source: https://github.com/gfx-rs/wgpu
+ - wgpu-core-deps-wasm v30.0.1 [Lockfile-Multiplatform] | SPDX: MIT OR Apache-2.0 | Authors/Copyright: gfx-rs developers | Source: https://github.com/gfx-rs/wgpu
+ - wgpu-core-deps-windows-linux-android v30.0.1 [Win-x64-MSVC] | SPDX: MIT OR Apache-2.0 | Authors/Copyright: gfx-rs developers | Source: https://github.com/gfx-rs/wgpu
+ - wgpu-hal v30.0.1 [Win-x64-MSVC] | SPDX: MIT OR Apache-2.0 | Authors/Copyright: gfx-rs developers | Source: https://github.com/gfx-rs/wgpu
+ - wgpu-naga-bridge v30.0.1 [Win-x64-MSVC] | SPDX: MIT OR Apache-2.0 | Authors/Copyright: gfx-rs developers | Source: https://github.com/gfx-rs/wgpu
+ - wgpu-types v30.0.1 [Win-x64-MSVC] | SPDX: MIT OR Apache-2.0 | Authors/Copyright: gfx-rs developers | Source: https://github.com/gfx-rs/wgpu
+ - winapi-util v0.1.11 [Win-x64-MSVC] | SPDX: Unlicense OR MIT | Authors/Copyright: Andrew Gallant | Source: https://github.com/BurntSushi/winapi-util
+ - windows v0.62.2 [Win-x64-MSVC] | SPDX: MIT OR Apache-2.0 | Authors/Copyright: Crate contributors (windows) | Source: https://github.com/microsoft/windows-rs
+ - windows_aarch64_gnullvm v0.52.6 [Lockfile-Multiplatform] | SPDX: MIT OR Apache-2.0 | Authors/Copyright: Microsoft | Source: https://github.com/microsoft/windows-rs
+ - windows_aarch64_msvc v0.52.6 [Lockfile-Multiplatform] | SPDX: MIT OR Apache-2.0 | Authors/Copyright: Microsoft | Source: https://github.com/microsoft/windows-rs
+ - windows_i686_gnu v0.52.6 [Lockfile-Multiplatform] | SPDX: MIT OR Apache-2.0 | Authors/Copyright: Microsoft | Source: https://github.com/microsoft/windows-rs
+ - windows_i686_gnullvm v0.52.6 [Lockfile-Multiplatform] | SPDX: MIT OR Apache-2.0 | Authors/Copyright: Microsoft | Source: https://github.com/microsoft/windows-rs
+ - windows_i686_msvc v0.52.6 [Lockfile-Multiplatform] | SPDX: MIT OR Apache-2.0 | Authors/Copyright: Microsoft | Source: https://github.com/microsoft/windows-rs
+ - windows_x86_64_gnu v0.52.6 [Lockfile-Multiplatform] | SPDX: MIT OR Apache-2.0 | Authors/Copyright: Microsoft | Source: https://github.com/microsoft/windows-rs
+ - windows_x86_64_gnullvm v0.52.6 [Lockfile-Multiplatform] | SPDX: MIT OR Apache-2.0 | Authors/Copyright: Microsoft | Source: https://github.com/microsoft/windows-rs
+ - windows_x86_64_msvc v0.52.6 [Win-x64-MSVC] | SPDX: MIT OR Apache-2.0 | Authors/Copyright: Microsoft | Source: https://github.com/microsoft/windows-rs
+ - windows-collections v0.3.2 [Win-x64-MSVC] | SPDX: MIT OR Apache-2.0 | Authors/Copyright: Crate contributors (windows-collections) | Source: https://github.com/microsoft/windows-rs
+ - windows-core v0.62.2 [Win-x64-MSVC] | SPDX: MIT OR Apache-2.0 | Authors/Copyright: Crate contributors (windows-core) | Source: https://github.com/microsoft/windows-rs
+ - windows-future v0.3.2 [Win-x64-MSVC] | SPDX: MIT OR Apache-2.0 | Authors/Copyright: Crate contributors (windows-future) | Source: https://github.com/microsoft/windows-rs
+ - windows-implement v0.60.2 [Win-x64-MSVC] | SPDX: MIT OR Apache-2.0 | Authors/Copyright: Crate contributors (windows-implement) | Source: https://github.com/microsoft/windows-rs
+ - windows-interface v0.59.3 [Win-x64-MSVC] | SPDX: MIT OR Apache-2.0 | Authors/Copyright: Crate contributors (windows-interface) | Source: https://github.com/microsoft/windows-rs
+ - windows-link v0.2.1 [Win-x64-MSVC] | SPDX: MIT OR Apache-2.0 | Authors/Copyright: Crate contributors (windows-link) | Source: https://github.com/microsoft/windows-rs
+ - windows-numerics v0.3.1 [Win-x64-MSVC] | SPDX: MIT OR Apache-2.0 | Authors/Copyright: Crate contributors (windows-numerics) | Source: https://github.com/microsoft/windows-rs
+ - windows-result v0.4.1 [Win-x64-MSVC] | SPDX: MIT OR Apache-2.0 | Authors/Copyright: Crate contributors (windows-result) | Source: https://github.com/microsoft/windows-rs
+ - windows-strings v0.5.1 [Win-x64-MSVC] | SPDX: MIT OR Apache-2.0 | Authors/Copyright: Crate contributors (windows-strings) | Source: https://github.com/microsoft/windows-rs
+ - windows-sys v0.52.0 [Win-x64-MSVC] | SPDX: MIT OR Apache-2.0 | Authors/Copyright: Microsoft | Source: https://github.com/microsoft/windows-rs
+ - windows-sys v0.59.0 [Lockfile-Multiplatform] | SPDX: MIT OR Apache-2.0 | Authors/Copyright: Microsoft | Source: https://github.com/microsoft/windows-rs
+ - windows-sys v0.61.2 [Win-x64-MSVC] | SPDX: MIT OR Apache-2.0 | Authors/Copyright: Crate contributors (windows-sys) | Source: https://github.com/microsoft/windows-rs
+ - windows-targets v0.52.6 [Win-x64-MSVC] | SPDX: MIT OR Apache-2.0 | Authors/Copyright: Microsoft | Source: https://github.com/microsoft/windows-rs
+ - windows-threading v0.2.1 [Win-x64-MSVC] | SPDX: MIT OR Apache-2.0 | Authors/Copyright: Crate contributors (windows-threading) | Source: https://github.com/microsoft/windows-rs
+ - winit v0.30.13 [Win-x64-MSVC] | SPDX: Apache-2.0 | Authors/Copyright: The winit contributors, Pierre Krieger | Source: https://github.com/rust-windowing/winit
+ - winnow v1.0.4 [Lockfile-Multiplatform] | SPDX: MIT | Authors/Copyright: Crate contributors (winnow) | Source: https://github.com/winnow-rs/winnow
+ - winres v0.1.12 [Win-x64-MSVC] | SPDX: MIT | Authors/Copyright: Max Resch | Source: https://github.com/mxre/winres
+ - wit-bindgen v0.57.1 [Lockfile-Multiplatform] | SPDX: Apache-2.0 WITH LLVM-exception OR Apache-2.0 OR MIT | Authors/Copyright: Alex Crichton | Source: https://github.com/bytecodealliance/wit-bindgen
+ - wl-clipboard-rs v0.9.5 [Lockfile-Multiplatform] | SPDX: MIT OR Apache-2.0 | Authors/Copyright: Ivan Molodetskikh | Source: https://github.com/YaLTeR/wl-clipboard-rs
+ - writeable v0.6.4 [Win-x64-MSVC] | SPDX: Unicode-3.0 | Authors/Copyright: The ICU4X Project Developers | Source: https://github.com/unicode-org/icu4x
+ - x11-dl v2.21.0 [Lockfile-Multiplatform] | SPDX: MIT | Authors/Copyright: daggerbot, Erle Pereira, AltF02 | Source: https://github.com/AltF02/x11-rs.git
+ - x11rb v0.13.2 [Lockfile-Multiplatform] | SPDX: MIT OR Apache-2.0 | Authors/Copyright: Uli Schlachter, Eduardo Sánchez Muñoz, notgull | Source: https://github.com/psychon/x11rb
+ - x11rb-protocol v0.13.2 [Lockfile-Multiplatform] | SPDX: MIT OR Apache-2.0 | Authors/Copyright: Uli Schlachter, Eduardo Sánchez Muñoz, notgull | Source: https://github.com/psychon/x11rb
+ - xcursor v0.3.11 [Lockfile-Multiplatform] | SPDX: MIT | Authors/Copyright: Samuele Esposito | Source: https://github.com/esposm03/xcursor-rs
+ - xkbcommon-dl v0.4.2 [Lockfile-Multiplatform] | SPDX: MIT | Authors/Copyright: Francesca Frangipane | Source: https://github.com/rust-windowing/xkbcommon-dl
+ - xkeysym v0.2.1 [Lockfile-Multiplatform] | SPDX: MIT OR Apache-2.0 OR Zlib | Authors/Copyright: John Nunley | Source: https://github.com/notgull/xkeysym
+ - xml-rs v0.8.29 [Win-x64-MSVC] | SPDX: MIT | Authors/Copyright: Vladimir Matveev | Source: https://github.com/kornelski/xml-rs
+ - y4m v0.8.0 [Win-x64-MSVC] | SPDX: MIT | Authors/Copyright: Kagami Hiiragi | Source: https://github.com/image-rs/y4m.git
+ - yeslogic-fontconfig-sys v6.0.1 [Lockfile-Multiplatform] | SPDX: MIT | Authors/Copyright: Austin Bonander, The Servo Project Developers, YesLogic Pty. Ltd. | Source: https://github.com/yeslogic/fontconfig-rs
+ - yoke v0.8.4 [Win-x64-MSVC] | SPDX: Unicode-3.0 | Authors/Copyright: Manish Goregaokar | Source: https://github.com/unicode-org/icu4x
+ - yoke-derive v0.8.4 [Win-x64-MSVC] | SPDX: Unicode-3.0 | Authors/Copyright: Manish Goregaokar | Source: https://github.com/unicode-org/icu4x
+ - zbus v5.19.0 [Lockfile-Multiplatform] | SPDX: MIT | Authors/Copyright: Zeeshan Ali Khan | Source: https://github.com/z-galaxy/zbus/
+ - zbus_macros v5.19.0 [Lockfile-Multiplatform] | SPDX: MIT | Authors/Copyright: Marc-André Lureau, Zeeshan Ali Khan | Source: https://github.com/z-galaxy/zbus/
+ - zbus_names v4.3.5 [Lockfile-Multiplatform] | SPDX: MIT | Authors/Copyright: Zeeshan Ali Khan | Source: https://github.com/z-galaxy/zbus/
+ - zbus_xml v5.2.1 [Lockfile-Multiplatform] | SPDX: MIT | Authors/Copyright: Zeeshan Ali Khan | Source: https://github.com/z-galaxy/zbus/
+ - zbus-lockstep v0.5.2 [Lockfile-Multiplatform] | SPDX: MIT | Authors/Copyright: Luuk van der Duim, Tait Hoyem | Source: https://github.com/luukvanderduim/zbus-lockstep
+ - zbus-lockstep-macros v0.5.2 [Lockfile-Multiplatform] | SPDX: MIT | Authors/Copyright: Luuk van der Duim | Source: https://github.com/luukvanderduim/zbus-lockstep
+ - zcheapstr v1.1.0 [Lockfile-Multiplatform] | SPDX: MIT | Authors/Copyright: Zeeshan Ali Khan | Source: https://github.com/z-galaxy/zcheapstr/
+ - zerocopy v0.8.63 [Win-x64-MSVC] | SPDX: BSD-2-Clause OR Apache-2.0 OR MIT | Authors/Copyright: Crate contributors (zerocopy) | Source: https://github.com/google/zerocopy
+ - zerocopy-derive v0.8.63 [Win-x64-MSVC] | SPDX: BSD-2-Clause OR Apache-2.0 OR MIT | Authors/Copyright: Crate contributors (zerocopy-derive) | Source: https://github.com/google/zerocopy
+ - zerofrom v0.1.8 [Win-x64-MSVC] | SPDX: Unicode-3.0 | Authors/Copyright: The ICU4X Project Developers | Source: https://github.com/unicode-org/icu4x
+ - zerofrom-derive v0.1.8 [Win-x64-MSVC] | SPDX: Unicode-3.0 | Authors/Copyright: Manish Goregaokar | Source: https://github.com/unicode-org/icu4x
+ - zeroize v1.9.1 [Win-x64-MSVC] | SPDX: Apache-2.0 OR MIT | Authors/Copyright: The RustCrypto Project Developers | Source: https://github.com/RustCrypto/utils
+ - zerotrie v0.2.5 [Win-x64-MSVC] | SPDX: Unicode-3.0 | Authors/Copyright: The ICU4X Project Developers | Source: https://github.com/unicode-org/icu4x
+ - zerovec v0.11.9 [Win-x64-MSVC] | SPDX: Unicode-3.0 | Authors/Copyright: The ICU4X Project Developers | Source: https://github.com/unicode-org/icu4x
+ - zerovec-derive v0.11.7 [Win-x64-MSVC] | SPDX: Unicode-3.0 | Authors/Copyright: Manish Goregaokar | Source: https://github.com/unicode-org/icu4x
+ - zip v9.1.2 [Win-x64-MSVC] | SPDX: MIT | Authors/Copyright: Mathijs van de Nes, Marli Frost, Ryan Levick, Chris Hennick | Source: https://github.com/zip-rs/zip2
+ - zlib-rs v0.6.8 [Win-x64-MSVC] | SPDX: Zlib | Authors/Copyright: Crate contributors (zlib-rs) | Source: https://github.com/trifectatechfoundation/zlib-rs
+ - zmij v1.0.23 [Win-x64-MSVC] | SPDX: MIT | Authors/Copyright: David Tolnay | Source: https://github.com/dtolnay/zmij
+ - zopfli v0.8.4 [Win-x64-MSVC] | SPDX: Apache-2.0 | Authors/Copyright: Crate contributors (zopfli) | Source: https://github.com/zopfli-rs/zopfli
+ - zstd v0.14.3 [Win-x64-MSVC] | SPDX: BSD-3-Clause | Authors/Copyright: Alexandre Bury | Source: https://github.com/gyscos/zstd-rs
+ - zstd-safe v8.2.0 [Win-x64-MSVC] | SPDX: BSD-3-Clause | Authors/Copyright: Alexandre Bury | Source: https://github.com/gyscos/zstd-rs
+ - zstd-sys v2.1.2+zstd.1.5.7 [Win-x64-MSVC] | SPDX: BSD-3-Clause | Authors/Copyright: Alexandre Bury | Source: https://github.com/gyscos/zstd-rs
+ - zune-core v0.5.3 [Win-x64-MSVC] | SPDX: MIT OR Apache-2.0 OR Zlib | Authors/Copyright: Crate contributors (zune-core) | Source: https://github.com/etemesi254/zune-image
+ - zune-inflate v0.2.54 [Win-x64-MSVC] | SPDX: MIT OR Apache-2.0 OR Zlib | Authors/Copyright: Crate contributors (zune-inflate) | Source: https://github.com/etemesi254/zune-image/tree/main/zune-inflate
+ - zune-jpeg v0.5.15 [Win-x64-MSVC] | SPDX: MIT OR Apache-2.0 OR Zlib | Authors/Copyright: caleb | Source: https://github.com/etemesi254/zune-image/tree/dev/crates/zune-jpeg
+ - zvariant v5.15.1 [Lockfile-Multiplatform] | SPDX: MIT | Authors/Copyright: Zeeshan Ali Khan | Source: https://github.com/z-galaxy/zbus/
+ - zvariant_derive v5.15.1 [Lockfile-Multiplatform] | SPDX: MIT | Authors/Copyright: Zeeshan Ali Khan | Source: https://github.com/z-galaxy/zbus/
+ - zvariant_utils v4.2.0 [Lockfile-Multiplatform] | SPDX: MIT | Authors/Copyright: Zeeshan Ali Khan, turbocooler | Source: https://github.com/z-galaxy/zbus/
+
+================================================================================
+6. FULL TEXT OF THIRD-PARTY LICENSES
+The full texts of all 14 applicable licenses are shipped under 'src/assets/LICENSES/' and accessible in the 'Licenses' tab of the 'About' dialog:
+- GNU AFFERO GENERAL PUBLIC LICENSE Version3.txt (AGPL-3.0-only)
+- MIT License.txt (MIT)
+- Apache License Version 2.0.txt (Apache-2.0)
+- BSD License Clause-2.txt (BSD-2-Clause)
+- BSD License Clause-3.txt (BSD-3-Clause)
+- ISC LICENSE.txt (ISC)
+- SQLite Is Public Domain.txt (Public Domain)
+- SIL Open Font License 1.1.txt (OFL-1.1)
+- Ubuntu Font License 1.0.txt (Ubuntu-font-1.0)
+- Unicode License v3.txt (Unicode-3.0)
+- Boost Software License 1.0.txt (BSL-1.0)
+- Zlib License.txt (Zlib)
+- bzip2-1.0.6 License.txt (bzip2-1.0.6)
+- CC0 1.0 Universal.txt (CC0-1.0)
+
+All copyrights and trademarks remain the property of their respective upstream authors and maintainers.

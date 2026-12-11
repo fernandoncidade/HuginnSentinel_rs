@@ -1,0 +1,62 @@
+Política de Privacidad de Huginn Sentinel
+Última actualización: 1 de diciembre de 2026
+Versión: 2026.12.1.0
+
+Su privacidad es fundamental para nosotros. Esta Política de Privacidad explica qué información procesa localmente Huginn Sentinel ("Software"), su función como Responsable del Tratamiento y cómo operan los informes de errores de la plataforma en Microsoft Store.
+
+Al utilizar Huginn Sentinel, usted acepta las prácticas aquí descritas.
+
+1. Principio Fundamental: Privacidad Local (Local-First)
+
+Huginn Sentinel ha sido diseñado bajo la privacidad soberana local. Todos los eventos, metadatos, hashes SHA-256, líneas base y archivos en cuarentena se procesan y almacenan exclusivamente en su equipo local. El programa no realiza conexiones de red salientes ni envía datos auditados al desarrollador o a terceros.
+
+2. Datos Procesados Localmente por el Software
+
+Para cumplir sus funciones, el Software accede y procesa localmente:
+- Datos de Monitorización y Auditoría: Metadatos de archivos y carpetas en los directorios elegidos por usted (nombres, rutas, fechas, tamaños, atributos Win32, firmas Authenticode, entropía y hashes SHA-256/SHA-1/MD5).
+- Cuarentena y Línea Base: Archivos aislados con extensión ".quar" en %LOCALAPPDATA%\HuginnSentinel\quarantine\ y registros en %LOCALAPPDATA%\HuginnSentinel\security\.
+- Preferencias y Aceptación Legal: Ajustes de interfaz, idioma y registro local de aceptación de términos (legal_acceptance.json) en %LOCALAPPDATA%\HuginnSentinel\.
+- Registros Técnicos Locales: Logs locales de diagnóstico almacenados en su disco sin envío automático.
+
+3. Usuario como Único Responsable del Tratamiento (RGPD Art. 4(7) / LGPD Art. 5, VI)
+
+Cuando usted o su organización emplean Huginn Sentinel para auditar directorios o equipos que contengan nombres, documentos corporativos o datos personales de terceros, USTED (o su organización) actúa exclusivamente como Responsable del Tratamiento conforme al RGPD (Art. 4(7)) y la LGPD (Art. 5, VI).
+
+El desarrollador (Fernando Nillsson Cidade) no tiene acceso ni visibilidad sobre los archivos o bases SQLite locales de su dispositivo y no efectúa transferencias internacionales de datos.
+
+4. Finalidad del Procesamiento Local
+
+La información local se utiliza exclusivamente para:
+- Monitorizar cambios y ejecutar análisis recursivos deterministas solicitados por usted;
+- Evaluar reglas heurísticas locales (SEC-R01 a SEC-R06) y generar gráficos en la GPU;
+- Permitir filtrado, búsqueda, cuarentena confirmada por el usuario y exportaciones locales bajo su control.
+
+5. Distribución en Microsoft Store e Informes de Errores (ADA Sección 9.b / Política 10.5.1)
+
+El binario de Huginn Sentinel no incluye telemetría propia, rastreadores de uso ni envío automático de archivos.
+
+No obstante, cuando se adquiere o ejecuta mediante Microsoft Store en Windows:
+- Microsoft Corporation puede recopilar datos de instalación, diagnósticos de plataforma e informes de fallos (App Analytics / Error Reporting Data) conforme a su configuración de privacidad de Windows y la Declaración de Privacidad de Microsoft (https://privacy.microsoft.com).
+- El desarrollador accede únicamente a métricas agregadas y anonimizadas en Partner Center para corregir errores técnicos y mejorar la estabilidad (ADA Sección 9.b).
+
+6. Almacenamiento, Control Total y Derechos del Interesado (RGPD Arts. 15–17)
+
+Usted conserva control total sobre los datos en %LOCALAPPDATA%\HuginnSentinel\:
+- Elegir carpetas y detener la monitorización cuando lo desee;
+- Exportar datos o purgar selectivamente la tabla, la base de eventos o la de seguridad mediante el Sistema de Limpieza;
+- Eliminar manualmente la carpeta local tras desinstalar la aplicación.
+
+Si nos contacta voluntariamente por correo electrónico (linceu_lighthouse@outlook.com), sus datos se usarán únicamente para atender su consulta.
+
+7. Privacidad de Menores
+
+Huginn Sentinel es una herramienta técnica dirigida a adultos y profesionales de TI, no destinada a menores de 13 años (o edad aplicable bajo el RGPD Art. 8).
+
+8. Actualizaciones de esta Política
+
+La versión pública canónica de esta Política se mantiene en docs/privacy-policy.md dentro del repositorio oficial.
+
+9. Contacto de Privacidad
+
+Fernando Nillsson Cidade
+Correo electrónico: linceu_lighthouse@outlook.com

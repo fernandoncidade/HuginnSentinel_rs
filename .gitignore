@@ -1,0 +1,11 @@
+/target
+/build
+/builds
+/build_*
+.vscode/
+/library/
+/library
+/scripts/
+/scripts
+
+/rascunho.rs
